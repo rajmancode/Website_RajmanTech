@@ -4,7 +4,9 @@
   "use strict";
 
   var SITE = window.SITE || { contact: {}, links: {} };
-  var APPS = (window.APPS || []).slice();
+  var ALL = (window.APPS || []).slice();
+  var APPS = ALL.filter(function (a) { return a.section !== "gaming"; });
+  var GAMES = ALL.filter(function (a) { return a.section === "gaming"; });
 
   function el(tag, attrs, children) {
     var node = document.createElement(tag);
@@ -32,7 +34,7 @@
   }
 
   /* ---------- Apps ---------- */
-  var STATUS_ORDER = { "Available": 0, "Beta": 1, "In development": 2, "Coming soon": 3 };
+  var STATUS_ORDER = { "Available": 0, "Beta": 0, "In development": 2, "Coming soon": 3 };
   APPS.sort(function (a, b) {
     if (!!b.featured - !!a.featured) return !!b.featured - !!a.featured;
     return (STATUS_ORDER[a.status] || 9) - (STATUS_ORDER[b.status] || 9);
@@ -120,15 +122,69 @@
   });
 
   // Hero numbers
-  var appCountEl = document.querySelector('[data-count="apps"]');
-  if (appCountEl) appCountEl.textContent = String(APPS.length);
-  var platCountEl = document.querySelector('[data-count="platforms"]');
-  if (platCountEl) platCountEl.textContent = String(platforms.length);
+  function setCount(key, n, one, many) {
+    var dt = document.querySelector('[data-count="' + key + '"]');
+    if (!dt) return;
+    dt.textContent = String(n);
+    var dd = dt.nextElementSibling;
+    if (dd) dd.textContent = (n === 1 ? one : many) + (ALL.every(function (a) { return a.status === "Beta"; }) ? " in beta" : "");
+  }
+  setCount("apps", APPS.length, "app", "apps");
+  setCount("games", GAMES.length, "game", "games");
+
+  /* ---------- Games (RajmanTech Gaming) ---------- */
+  function gameCard(g) {
+    var shots = g.screenshots || (g.screenshot ? [{ src: g.screenshot, caption: "" }] : []);
+    var stage = el("figure", { class: "game-stage" });
+    var main = el("img", { src: shots.length ? shots[0].src : "", alt: g.name + " screenshot" });
+    var cap = el("figcaption", { text: shots.length ? shots[0].caption || "" : "" });
+    stage.appendChild(main); stage.appendChild(cap);
+    var thumbs = el("div", { class: "game-thumbs", role: "group", "aria-label": g.name + " screenshots" });
+    shots.forEach(function (sh, i) {
+      var t = el("button", { type: "button", class: "game-thumb", "aria-pressed": i === 0 ? "true" : "false", "aria-label": "Show screenshot " + (i + 1) }, [
+        el("img", { src: sh.src, alt: "", loading: "lazy" })
+      ]);
+      t.addEventListener("click", function () {
+        main.src = sh.src; cap.textContent = sh.caption || "";
+        thumbs.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", b === t ? "true" : "false"); });
+      });
+      thumbs.appendChild(t);
+    });
+
+    var actions = el("div", { class: "app-actions" });
+    (g.links || []).forEach(function (l) {
+      actions.appendChild(el("a", { class: "btn " + (l.primary ? "btn-gold" : "btn-ghost"), href: l.url, rel: "noopener", target: "_blank", text: l.label }));
+    });
+    actions.appendChild(el("a", { class: "btn btn-gold", href: "#contact", "data-topic": g.name, text: "Join the beta" }));
+
+    return el("article", { class: "game", id: "app-" + g.id }, [
+      el("div", { class: "game-media" }, [stage, shots.length > 1 ? thumbs : null]),
+      el("div", { class: "game-info" }, [
+        el("div", { class: "game-title" }, [
+          el("img", { class: "game-logo", src: g.icon, alt: "", width: 88, height: 88 }),
+          el("div", null, [
+            el("h3", { text: g.name }),
+            g.tagline ? el("p", { class: "game-tagline", text: g.tagline }) : null
+          ])
+        ]),
+        el("div", { class: "game-meta" }, [
+          el("span", { class: "status status-" + slug(g.status), text: g.status }),
+          el("span", { class: "game-meta-item", text: g.category }),
+          el("span", { class: "game-meta-item", text: (g.platform || []).join(" · ") })
+        ]),
+        el("p", { class: "app-summary", text: g.summary }),
+        el("ul", { class: "features features-gold" }, (g.features || []).map(function (f) { return el("li", { text: f }); })),
+        actions
+      ])
+    ]);
+  }
+  var gameList = document.getElementById("game-list");
+  if (gameList) GAMES.forEach(function (g) { gameList.appendChild(gameCard(g)); });
 
   // Hero honeycomb of app icons
   var comb = document.getElementById("honeycomb");
   if (comb) {
-    var icons = [{ icon: "assets/img/brand/rajmantech-mark.svg", name: "RajmanTech", brand: true }].concat(APPS);
+    var icons = [{ icon: "assets/img/brand/rajmantech-mark.svg", name: "RajmanTech", brand: true }].concat(APPS, GAMES);
     icons.slice(0, 7).forEach(function (a, i) {
       comb.appendChild(el("div", { class: "cell cell-" + i + (a.brand ? " cell-brand" : ""), style: "--d:" + (i * 0.12) + "s" }, [
         el("img", { src: a.icon, alt: "" })
@@ -169,7 +225,7 @@
 
   // Topics for the form
   var topic = document.getElementById("cf-topic");
-  ["General enquiry", "Work on site", "Custom app"].concat(APPS.map(function (a) { return a.name; }))
+  ["General enquiry", "Work on site", "Custom app", "RajmanTech Gaming"].concat(ALL.map(function (a) { return a.name; }))
     .forEach(function (t) { topic.appendChild(el("option", { value: t, text: t })); });
 
   // "Ask about early access" buttons pre-select the app in the form

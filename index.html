@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>RajmanTech: apps and field tools for networks, CCTV and sites</title>
-  <meta name="description" content="RajmanTech builds Android and web apps for network, CCTV and site survey work: ScanIP, SurveyMap, ScanMesh, SamAssist and more.">
+  <meta name="description" content="RajmanTech builds Android and web apps for network, CCTV and site survey work (ScanIP, SurveyMap, ScanMesh, SamAssist) and games under RajmanTech Gaming, starting with Logiheim.">
   <meta name="theme-color" content="#0B1624">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="RajmanTech">
@@ -12,7 +12,7 @@
   <meta property="og:image" content="assets/img/brand/rajmantech-mark.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -29,6 +29,7 @@
       </button>
       <nav id="nav" class="nav">
         <a href="#apps">Apps</a>
+        <a href="#gaming">Gaming</a>
         <a href="#services">Services</a>
         <a href="#about">About</a>
         <a href="#contact" class="nav-cta">Contact</a>
@@ -43,14 +44,14 @@
         <div class="hero-copy">
           <p class="eyebrow"><span class="dot"></span>Made in Kerry, Ireland</p>
           <h1>Tools built on site, for people who work on site.</h1>
-          <p class="lede">RajmanTech makes Android and web apps for network, CCTV and site survey work, plus a few projects just for the love of building them.</p>
+          <p class="lede">RajmanTech makes Android and web apps for network, CCTV and site survey work, and builds games under RajmanTech Gaming.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#apps">See the apps</a>
             <a class="btn btn-ghost" href="#contact">Get in touch</a>
           </div>
           <dl class="hero-stats">
-            <div><dt data-count="apps">5</dt><dd>apps and counting</dd></div>
-            <div><dt data-count="platforms">3</dt><dd>platforms</dd></div>
+            <div><dt data-count="apps">4</dt><dd>apps in beta</dd></div>
+            <div><dt data-count="games">1</dt><dd>game in beta</dd></div>
             <div><dt>100%</dt><dd>built in-house</dd></div>
           </dl>
         </div>
@@ -68,6 +69,7 @@
           <h2>The apps</h2>
           <p class="section-sub">Each one started as a problem on a real job. More are on the way.</p>
         </div>
+        <p class="beta-note"><span class="status status-beta">Beta</span> All RajmanTech apps are in beta. They work and are used on real jobs, but expect changes, and please report anything that goes wrong.</p>
         <div class="filters" role="toolbar" aria-label="Filter apps by platform" id="filters"></div>
         <div class="app-grid" id="app-grid"></div>
         <div class="app-next">
@@ -80,11 +82,33 @@
       </div>
     </section>
 
+    <!-- RajmanTech Gaming -->
+    <section class="section gaming" id="gaming">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker kicker-gold">02 / Gaming</p>
+          <div class="gaming-brand">
+            <img src="assets/img/brand/rajmantech-gaming-mark.svg" alt="" width="56" height="56">
+            <h2><span class="w1">RajmanTech</span> <span class="w2">Gaming</span></h2>
+          </div>
+          <p class="section-sub">The games side of RajmanTech: worlds built with the same care as the tools.</p>
+        </div>
+        <div id="game-list"></div>
+        <div class="app-next app-next-gold">
+          <div class="hex-outline" aria-hidden="true">+</div>
+          <div>
+            <h3>More games in the forge</h3>
+            <p>New games will be announced here first. Want to playtest? <a href="#contact" data-topic="RajmanTech Gaming">Join the testers list.</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Services -->
     <section class="section section-alt" id="services">
       <div class="wrap">
         <div class="section-head">
-          <p class="kicker">02 / Services</p>
+          <p class="kicker">03 / Services</p>
           <h2>Out on site</h2>
           <p class="section-sub">The apps come from day-to-day field work. That work is available too.</p>
         </div>
@@ -117,12 +141,12 @@
     <section class="section" id="about">
       <div class="wrap about">
         <div class="section-head">
-          <p class="kicker">03 / About</p>
+          <p class="kicker">04 / About</p>
           <h2>Small studio, practical tools</h2>
         </div>
         <div class="about-body">
           <p>RajmanTech is an independent developer and field technician based in County Kerry. Most days are spent on site with networks, CCTV and wireless links, and when the existing tools get in the way, a new one gets built.</p>
-          <p>That's how ScanIP, SurveyMap and ScanMesh started. SamAssist and Logiheim came from simple curiosity. Everything is designed to work offline where it can, keep your data on your device, and do one job well.</p>
+          <p>That's how ScanIP, SurveyMap and ScanMesh started. SamAssist came from curiosity, and Logiheim from a love of strategy games, which is where RajmanTech Gaming began. Everything is designed to work offline where it can, keep your data on your device, and do one job well.</p>
           <ul class="principles">
             <li><strong>Offline first.</strong> Works on site, with or without signal.</li>
             <li><strong>Your data stays yours.</strong> On your device, not someone's server.</li>
@@ -137,9 +161,9 @@
       <div class="wrap contact">
         <div class="contact-info">
           <div class="section-head">
-            <p class="kicker">04 / Contact</p>
+            <p class="kicker">05 / Contact</p>
             <h2>Get in touch</h2>
-            <p class="section-sub">Questions about an app, a job on site, or an idea for a new tool. I'll get back to you.</p>
+            <p class="section-sub">Questions about an app or game, a job on site, or an idea for a new tool. I'll get back to you.</p>
           </div>
           <ul class="contact-list" id="contact-list"></ul>
         </div>
@@ -176,6 +200,7 @@
       </a>
       <nav class="footer-nav" aria-label="Footer">
         <a href="#apps">Apps</a>
+        <a href="#gaming">Gaming</a>
         <a href="#services">Services</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>

@@ -1,18 +1,22 @@
 /*
- * RajmanTech apps.
+ * RajmanTech apps and games.
  *
- * To add a new app, copy one block below, paste it into the list and change the values.
- * The site builds the app cards, filters and counts from this list automatically.
+ * To add a new app or game, copy one block below, paste it into the list and change the values.
+ * The site builds the cards, filters and counts from this list automatically.
+ *
+ *   section     "apps" (default) or "gaming". Games appear under RajmanTech Gaming.
  *
  *   id          short unique name, no spaces (used in the page address, e.g. #app-scanip)
  *   name        app name shown on the card
  *   icon        path to a square icon (SVG or PNG) in assets/img/apps/
  *   platform    one or more of: "Android", "Web", "PC"   (these become the filter buttons)
  *   category    short label, e.g. "Networking", "Assistant", "Game"
- *   status      "Available", "Beta", "In development" or "Coming soon"
+ *   status      "Beta", "Available", "In development" or "Coming soon"
  *   summary     one or two sentences for the card
  *   features    a short list of bullet points
  *   screenshot  (optional) wide image shown on the card, in assets/img/shots/
+ *   screenshots (games) list of { src, caption } shown in the game's gallery
+ *   tagline     (games) one short line under the game's name
  *   links       (optional) buttons: { label, url }. Leave empty for private apps.
  *   featured    (optional) true to show the app larger at the top of the list
  */
@@ -23,7 +27,7 @@ window.APPS = [
     icon: "assets/img/apps/scanip.svg",
     platform: ["Android"],
     category: "Networking",
-    status: "Available",
+    status: "Beta",
     summary:
       "A network scanner for Android. Sweep your Wi-Fi or Ethernet subnet and see every device, with names, manufacturer, MAC and running services.",
     features: [
@@ -95,20 +99,27 @@ window.APPS = [
   },
   {
     id: "logiheim",
+    section: "gaming",
     name: "Logiheim",
     icon: "assets/img/apps/logiheim.svg",
     platform: ["PC"],
-    category: "Game",
-    status: "In development",
+    category: "Strategy game",
+    status: "Beta",
+    tagline: "Raise a clan. Settle the north.",
     summary:
-      "A Norse settlement and strategy game on a hex map. Raise a clan's town on realistic terrain and watch it live and work in real time.",
+      "A Norse settlement and strategy game on a hex map. Land your clan on a wild northern coast, raise a hall and longhouses, and watch your town live and work in real time.",
     features: [
-      "Realistic hex terrain with rivers and sea",
-      "Living town: trades, goods and day and night",
-      "Design your own clan banner",
-      "Built with Godot 4"
+      "Realistic hex terrain with carved rivers, coasts and sea",
+      "A living town: villagers at their trades, goods, day and night",
+      "Mead halls, a Hof, a smithy, farms, jetties and working boats",
+      "Wonders built in stages across seven hexes",
+      "Design your chieftain's banner, colours and charge",
+      "Weather, caves to explore and borders that grow"
     ],
-    screenshot: "assets/img/shots/logiheim-island.jpg",
+    screenshots: [
+      { src: "assets/img/shots/logiheim-island.jpg", caption: "Beaches, forests and a river in its carved channel" },
+      { src: "assets/img/shots/logiheim-first-project.jpg", caption: "Grassland, rock and rivers on soft hex terraces" }
+    ],
     links: []
   }
 ];

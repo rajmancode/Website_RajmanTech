@@ -10,12 +10,24 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000.
 
-## Add a new app
+## Add a new app or game
 
-1. Put a square icon (SVG or PNG) in `assets/img/apps/`. Optional: a wide screenshot in `assets/img/shots/`.
-2. Open `assets/js/apps.js`, copy one app block, paste it into the list and change the values.
+1. Put a square icon (SVG or PNG) in `assets/img/apps/`. Optional: screenshots in `assets/img/shots/`.
+2. Open `assets/js/apps.js`, copy one block, paste it into the list and change the values.
+   - Apps go in the Apps section.
+   - Add `section: "gaming"` and the game appears under **RajmanTech Gaming**, with its screenshot gallery (copy the Logiheim block).
 
 The cards, platform filters, counts and the contact form's topic list update by themselves. A new platform name (for example `"iOS"`) becomes a new filter button.
+
+All apps are marked `status: "Beta"` for now. When one is ready, change it to `"Available"`.
+
+## Logos
+
+| File | What |
+|---|---|
+| `assets/img/brand/rajmantech-mark.svg` | RajmanTech mark |
+| `assets/img/brand/rajmantech-gaming-mark.svg` | RajmanTech Gaming mark (ember-gold version of the R mark) |
+| `assets/img/brand/logiheim-logo.svg` | Logiheim logo: a Norse longhouse with crossed gable boards and the hearth fire of Logi in the doorway |
 
 ## Change contact details
 
@@ -32,6 +44,23 @@ Edit `assets/js/site-config.js`. Leave a value as `""` to hide it.
 | `assets/js/main.js` | Builds the cards, filters and contact section |
 | `assets/img/` | Logo, app icons, screenshots |
 
-## Hosting
+## Self-hosting
 
-Any static host works: GitHub Pages, Netlify or Cloudflare Pages. Serve the repository root.
+The site is plain static files, so any web server can serve it: no database, no build step, nothing to install. Copy the repository's files (everything except `.git`) into the server's web root.
+
+Example with nginx:
+
+```nginx
+server {
+    listen 80;
+    server_name rajmantech.example;    # your domain
+    root /var/www/rajmantech;          # where you copied the files
+    index index.html;
+
+    location ~* \.(css|js|svg|jpg|png)$ { expires 7d; }
+}
+```
+
+Apache, Caddy or IIS work the same way: point the site's root folder at these files. Add HTTPS (for example with Let's Encrypt) once the domain is set up.
+
+The page loads its fonts from Google Fonts. To serve everything from your own server, download the fonts and point the `<link>` in `index.html` at your copies; the site falls back to system fonts if they're missing.
