@@ -35,6 +35,11 @@ def inject(scripts):
         tags += "\n<script>/* %s */\n%s</script>" % (name, code)
     return app.replace(anchor, anchor + tags, 1)
 
+# Also keep the scripts as files: browsers may hold an older demo.html (cached up to 10 minutes on
+# GitHub Pages) that still loads them by name.
+for f in ("open.js", "demo-shim.js", "demo-site.js"):
+    shutil.copy(os.path.join(here, f), os.path.join(out, f))
+
 open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(inject(["open.js"]))
 demo = inject(["demo-site.js", "demo-shim.js"]).replace("<title>SurveyMap", "<title>SurveyMap demo", 1)
 open(os.path.join(out, "demo.html"), "w", encoding="utf-8").write(demo)
