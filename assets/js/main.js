@@ -63,22 +63,10 @@
     var feats = el("ul", { class: "features" },
       (app.features || []).map(function (f) { return el("li", { text: f }); }));
 
-    var actions = el("div", { class: "app-actions" });
-    if (app.links && app.links.length) {
-      app.links.forEach(function (l) {
-        actions.appendChild(el("a", {
-          class: "btn btn-sm " + (l.primary ? "btn-primary" : "btn-ghost"),
-          href: l.url, rel: "noopener", target: /^https?:/.test(l.url) ? "_blank" : null,
-          text: l.label
-        }));
-      });
-    } else {
-      actions.appendChild(el("a", {
-        class: "btn btn-sm btn-ghost",
-        href: "#contact", "data-topic": app.name,
-        text: app.status === "Coming soon" || app.status === "In development" ? "Ask to be notified" : "Ask about early access"
-      }));
-    }
+    var actions = appActions(app);
+    var more = el("button", { type: "button", class: "btn btn-sm btn-ghost more-btn", "aria-haspopup": "dialog", text: "More info" });
+    more.addEventListener("click", function () { openDetail(app); });
+    actions.appendChild(more);
 
     var models = app.models || [];
     var media = models.length ? modelViewer(app, models) :
@@ -94,6 +82,11 @@
       media,
       el("div", { class: "app-body" }, [head, el("p", { class: "app-summary", text: app.summary }), chips, feats, actions])
     ]);
+    // Clicking anywhere on the card (except its buttons and 3D viewer) opens more info.
+    card.addEventListener("click", function (e) {
+      if (e.target.closest("a, button, .app-models")) return;
+      openDetail(app);
+    });
     return card;
   }
 
@@ -123,6 +116,72 @@
       picks.appendChild(b);
     });
     return el("div", { class: "app-models" }, [mv, hint, cap, models.length > 1 ? picks : null]);
+  }
+
+  function appActions(app) {
+    var actions = el("div", { class: "app-actions" });
+    var links = app.links || [];
+    var hasPrimary = links.some(function (l) { return l.primary; });
+    if (!hasPrimary) {
+      actions.appendChild(el("a", {
+        class: "btn btn-sm btn-primary",
+        href: "#contact", "data-topic": app.name,
+        text: app.status === "Coming soon" || app.status === "In development" ? "Ask to be notified" : "Ask about early access"
+      }));
+    }
+    links.forEach(function (l) {
+      actions.appendChild(el("a", {
+        class: "btn btn-sm " + (l.primary ? "btn-primary" : "btn-ghost"),
+        href: l.url, rel: "noopener", target: /^https?:/.test(l.url) ? "_blank" : null,
+        text: l.label
+      }));
+    });
+    return actions;
+  }
+
+  /* ---------- More info (dialog) ---------- */
+  var dlg = el("dialog", { class: "app-detail", "aria-labelledby": "detail-title" });
+  document.body.appendChild(dlg);
+  dlg.addEventListener("click", function (e) {
+    if (e.target === dlg) closeDetail();                      // click on the dimmed backdrop
+    else if (e.target.closest('a[href^="#"]')) closeDetail();  // e.g. "Ask about early access"
+  });
+  function closeDetail() { if (dlg.open) { if (dlg.close) dlg.close(); else dlg.removeAttribute("open"); } }
+
+  function openDetail(app) {
+    dlg.textContent = "";
+    var close = el("button", { type: "button", class: "detail-close", "aria-label": "Close", text: "\u00d7" });
+    close.addEventListener("click", closeDetail);
+
+    var media = null;
+    if (app.models && app.models.length) media = modelViewer(app, app.models);
+    else if (app.screenshot) media = el("div", { class: "app-shot" }, [el("img", { src: app.screenshot, alt: app.name + " screenshot" })]);
+
+    var list = app.more && app.more.length ? app.more : (app.features || []);  // "more" is the fuller list
+    dlg.appendChild(el("div", { class: "detail-inner" }, [
+      close,
+      el("div", { class: "detail-head" }, [
+        el("img", { class: "app-icon", src: app.icon, alt: "", width: 72, height: 72 }),
+        el("div", { class: "app-title" }, [
+          el("h2", { id: "detail-title", text: app.name }),
+          el("p", { class: "app-cat", text: app.category })
+        ]),
+        el("span", { class: "status status-" + slug(app.status), text: app.status })
+      ]),
+      media,
+      el("div", { class: "detail-body" }, [
+        el("div", { class: "detail-about" }, (app.about && app.about.length ? app.about : [app.summary]).map(function (t) {
+          return el("p", { text: t });
+        })),
+        el("h3", { text: "What it does" }),
+        el("ul", { class: "features" }, list.map(function (f) { return el("li", { text: f }); })),
+        app.needs ? el("p", { class: "detail-needs" }, [el("strong", { text: "Needs: " }), app.needs]) : null,
+        el("ul", { class: "chips", "aria-label": "Platforms" }, (app.platform || []).map(function (p) { return el("li", { text: p }); })),
+        appActions(app)
+      ])
+    ]));
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
+    close.focus();
   }
 
   var grid = document.getElementById("app-grid");
@@ -164,33 +223,15 @@
   setCount("apps", APPS.length, "app", "apps");
   setCount("games", GAMES.length, "game", "games");
 
-  /* ---------- Games (RajmanTech Gaming) ---------- */
-  function gameCard(g) {
-    var shots = g.screenshots || (g.screenshot ? [{ src: g.screenshot, caption: "" }] : []);
-    var stage = el("figure", { class: "game-stage" });
-    var main = el("img", { src: shots.length ? shots[0].src : "", alt: g.name + " screenshot" });
-    var cap = el("figcaption", { text: shots.length ? shots[0].caption || "" : "" });
-    stage.appendChild(main); stage.appendChild(cap);
-    var thumbs = el("div", { class: "game-thumbs", role: "group", "aria-label": g.name + " screenshots" });
-    shots.forEach(function (sh, i) {
-      var t = el("button", { type: "button", class: "game-thumb", "aria-pressed": i === 0 ? "true" : "false", "aria-label": "Show screenshot " + (i + 1) }, [
-        el("img", { src: sh.src, alt: "", loading: "lazy" })
-      ]);
-      t.addEventListener("click", function () {
-        main.src = sh.src; cap.textContent = sh.caption || "";
-        thumbs.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", b === t ? "true" : "false"); });
-      });
-      thumbs.appendChild(t);
-    });
-
-    var actions = el("div", { class: "app-actions" });
-    (g.links || []).forEach(function (l) {
-      actions.appendChild(el("a", { class: "btn " + (l.primary ? "btn-gold" : "btn-ghost"), href: l.url, rel: "noopener", target: "_blank", text: l.label }));
-    });
-    actions.appendChild(el("a", { class: "btn btn-gold", href: "#contact", "data-topic": g.name, text: "Join the beta" }));
-
-    return el("article", { class: "game", id: "app-" + g.id }, [
-      el("div", { class: "game-media" }, [stage, shots.length > 1 ? thumbs : null]),
+  /* ---------- Games: a teaser here, the full page is gaming.html ---------- */
+  function gameTeaser(g) {
+    var shot = (g.screenshots && g.screenshots[0]) || (g.screenshot ? { src: g.screenshot } : null);
+    var newest = g.builds && g.builds.length ? g.builds[g.builds.length - 1] : null;
+    var href = "gaming.html#app-" + g.id;
+    return el("article", { class: "game game-teaser" }, [
+      el("a", { class: "game-media", href: href, tabindex: "-1", "aria-hidden": "true" }, [
+        el("figure", { class: "game-stage" }, [shot ? el("img", { src: shot.src, alt: "" }) : null])
+      ]),
       el("div", { class: "game-info" }, [
         el("div", { class: "game-title" }, [
           el("img", { class: "game-logo", src: g.icon, alt: "", width: 88, height: 88 }),
@@ -202,16 +243,22 @@
         el("div", { class: "game-meta" }, [
           el("span", { class: "status status-" + slug(g.status), text: g.status }),
           el("span", { class: "game-meta-item", text: g.category }),
-          el("span", { class: "game-meta-item", text: (g.platform || []).join(" · ") })
+          el("span", { class: "game-meta-item", text: (g.platform || []).join(" \u00b7 ") })
         ]),
         el("p", { class: "app-summary", text: g.summary }),
-        el("ul", { class: "features features-gold" }, (g.features || []).map(function (f) { return el("li", { text: f }); })),
-        actions
+        newest ? el("p", { class: "game-newest" }, [
+          el("span", { class: "newest-tag", text: "Newest build" }),
+          newest.date + ": " + newest.title
+        ]) : null,
+        el("div", { class: "app-actions" }, [
+          el("a", { class: "btn btn-gold", href: href, text: "See the game, its builds and screenshots" }),
+          el("a", { class: "btn btn-ghost", href: "#contact", "data-topic": g.name, text: "Join the beta" })
+        ])
       ])
     ]);
   }
   var gameList = document.getElementById("game-list");
-  if (gameList) GAMES.forEach(function (g) { gameList.appendChild(gameCard(g)); });
+  if (gameList) GAMES.forEach(function (g) { gameList.appendChild(gameTeaser(g)); });
 
   // Hero honeycomb of app icons
   var comb = document.getElementById("honeycomb");
@@ -259,6 +306,11 @@
   var topic = document.getElementById("cf-topic");
   ["General enquiry", "Work on site", "Custom app", "RajmanTech Gaming"].concat(ALL.map(function (a) { return a.name; }))
     .forEach(function (t) { topic.appendChild(el("option", { value: t, text: t })); });
+
+  try {
+    var handed = sessionStorage.getItem("rt-topic");
+    if (handed) { topic.value = handed; sessionStorage.removeItem("rt-topic"); }
+  } catch (e) {}
 
   // "Ask about early access" buttons pre-select the app in the form
   document.addEventListener("click", function (e) {

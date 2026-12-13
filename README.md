@@ -76,8 +76,13 @@ Also served from here:
 | Path | What |
 |---|---|
 | `surveymap/` | The SurveyMap web app (test site), copied from `Site-Topology-Creator/surveymap/`. It holds no site data. Copy it again after SurveyMap changes. |
-| `downloads/SurveyMap-1.0.apk` | The SurveyMap Android APK. Replace it (and the link in `apps.js`) for a new version. |
 | `assets/models/` | ScanMesh example models (.glb), listed under `models` in `apps.js`. |
 
-ScanIP, SamAssist and ScanMesh APKs are built by GitHub Actions in their own repos and linked from
-each repo's latest release.
+App downloads are private for now: there are no APKs in this repo, and the app cards show
+"Ask about early access" instead. ScanIP, SamAssist and ScanMesh APKs are built by GitHub Actions
+in their own repos as **draft** releases, which only repo collaborators can see. To offer a public
+download later, publish a release on GitHub and add
+`{ label: "Download APK", url: "https://github.com/rajmancode/<Repo>/releases/latest/download/<App>.apk", primary: true }`
+to that app's `links` in `apps.js`.
+
+Clicking a card opens more info about the app (`about`, `more` and `needs` in `apps.js`).

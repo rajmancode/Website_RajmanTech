@@ -19,7 +19,13 @@
  *   tagline     (games) one short line under the game's name
  *   models      (optional) 3D models shown in a viewer you can spin: list of { src, label, caption },
  *               .glb files in assets/models/
- *   links       (optional) buttons: { label, url, primary }. Leave empty for private apps.
+ *   about       (optional) paragraphs shown when a visitor opens the app for more info
+ *   more        (optional) extra bullet points for the info view
+ *   needs       (optional) one line on what the app needs to run
+ *   builds      (games) development stages, oldest first: { date, title, points }
+ *   buildings   (games) building renders for the game page: { src, name }
+ *   links       (optional) buttons: { label, url, primary }. Without a primary link the card
+ *               shows "Ask about early access" first.
  *   featured    (optional) true to show the app larger at the top of the list
  */
 window.APPS = [
@@ -38,8 +44,20 @@ window.APPS = [
       "SNMP, VLAN discovery and a zoomable network map",
       "Port scan, Wake-on-LAN and CSV export"
     ],
+    about: [
+      "ScanIP works like a desktop IP scanner, in your pocket. It reads the range from your Wi-Fi or Ethernet connection, or takes ranges you type in, and sweeps up to 4,096 addresses.",
+      "Devices that ignore ping, like Windows PCs on a public network, are still found and tagged as firewalled. With SNMP it reads switches and routers too, and draws a map of which device is plugged into which port."
+    ],
+    more: [
+      "Device names from reverse DNS, NetBIOS, mDNS/Bonjour and UPnP",
+      "Manufacturer from the MAC address, with private MACs labelled",
+      "HTTP, SSH, RDP, SMB, VNC and other service badges, plus a 70-port scan",
+      "Find VLANs and scan several subnets at once",
+      "SNMP v1/v2c: interfaces, ARP and MAC tables, LLDP neighbours",
+      "Open a device's web page, Wake-on-LAN, ping again, share as CSV"
+    ],
+    needs: "An Android phone on the network you want to scan. No root needed.",
     links: [
-      { label: "Download APK", url: "https://github.com/rajmancode/ScanIP/releases/latest/download/ScanIP.apk", primary: true },
       { label: "Source on GitHub", url: "https://github.com/rajmancode/ScanIP" }
     ],
     featured: true
@@ -59,9 +77,21 @@ window.APPS = [
       "Several sites, backups and CSV export",
       "Installs as an app on phone or PC"
     ],
+    about: [
+      "SurveyMap is for site surveys: drop a pin on live satellite imagery wherever there's hardware, list what's there, and draw how it all connects.",
+      "Each pin holds its devices with type, IP address and notes. Links show how sites talk to each other, by wireless bridge, Ethernet or fibre, with a key that builds itself. Your sites stay on your own device, with backups you can move between phone and PC."
+    ],
+    more: [
+      "Search for an address or place to jump straight to a site",
+      "Device types for CCTV, NVRs, switches, access points and bridges, plus your own",
+      "Link types: Ubiquiti M5, Ruijie, other wireless, Ethernet, fibre, unconfirmed",
+      "Copy a site as text, export CSV, or save a full backup",
+      "Dark and light themes",
+      "Works in the browser or as an Android app"
+    ],
+    needs: "A web browser on phone or PC, or the Android app.",
     links: [
-      { label: "Try the web app", url: "https://rajmancode.github.io/Website_RajmanTech/surveymap/", primary: true },
-      { label: "Download APK", url: "https://rajmancode.github.io/Website_RajmanTech/downloads/SurveyMap-1.0.apk" }
+      { label: "Try the web app", url: "https://rajmancode.github.io/Website_RajmanTech/surveymap/" }
     ]
   },
   {
@@ -79,11 +109,26 @@ window.APPS = [
       "Export GLB, PLY or OBJ for Blender, MeshLab or CAD",
       "Import models from other scanners"
     ],
+    about: [
+      "ScanMesh builds a 3D model of a room or site as you walk around it. The mesh grows over the camera view, coloured from what the camera sees, so you can tell straight away what's been covered.",
+      "When you're done, measure between any two points, then export the model for Blender, MeshLab, CloudCompare or CAD. The scans above were made with it."
+    ],
+    more: [
+      "Three detail levels: fine for objects, standard for rooms, large for buildings and outdoors",
+      "Pause, resume or reset at any time",
+      "Distances split into horizontal and vertical parts",
+      "Colour kept in GLB, PLY and OBJ exports, in metres with Y up",
+      "Every scan saved on the phone to open again later"
+    ],
+    needs: "An Android 8+ phone with ARCore Depth support. Phones with a ToF sensor give the best results.",
     // Example scans: add exported .glb files to assets/models/ and list them here.
     // e.g. { src: "assets/models/office.glb", label: "Office", caption: "A small office, scanned in 2 minutes" }
-    models: [],
+    models: [
+      { src: "assets/models/scan-20-nov-2026-1020.glb", label: "Scan 1", caption: "Scanned with ScanMesh, 20 Nov 2026, 10:20" },
+      { src: "assets/models/scan-20-nov-2026-1132.glb", label: "Scan 2", caption: "Scanned with ScanMesh, 20 Nov 2026, 11:32" },
+      { src: "assets/models/scan-20-nov-2026-1416.glb", label: "Scan 3", caption: "Scanned with ScanMesh, 20 Nov 2026, 14:16" }
+    ],
     links: [
-      { label: "Download APK", url: "https://github.com/rajmancode/CameraMapper3D/releases/latest/download/ScanMesh.apk", primary: true },
       { label: "Source on GitHub", url: "https://github.com/rajmancode/CameraMapper3D" }
     ]
   },
@@ -102,8 +147,20 @@ window.APPS = [
       "Asks before sending, paying or deleting",
       "Open apps, tap, scroll, play music, set timers"
     ],
+    about: [
+      "SamAssist is a voice assistant that keeps everything on your phone. Speech is recognised offline, simple commands run instantly, and anything else goes to Google's Gemma 4 AI running on the phone itself.",
+      "Sam reads the screen and works through a task step by step: \u201cmessage Mum on WhatsApp saying I'm on my way\u201d. It always asks out loud before sending, paying, buying, deleting or calling."
+    ],
+    more: [
+      "Ask in your own words, and follow up with \u201cno, the other one\u201d",
+      "Ask questions about what's on screen",
+      "\u201cShow numbers\u201d to tap anything by number",
+      "Media, volume, torch, timers, screenshots and swipes by voice",
+      "Reads the screen aloud",
+      "\u201cSam, stop\u201d cancels at any time"
+    ],
+    needs: "A 64-bit Android 8+ phone. 8 GB of RAM recommended for the AI, which is a one-time 2.6 GB download over Wi-Fi.",
     links: [
-      { label: "Download APK", url: "https://github.com/rajmancode/SamAssist/releases/latest/download/SamAssist.apk", primary: true },
       { label: "Source on GitHub", url: "https://github.com/rajmancode/SamAssist" }
     ]
   },
@@ -125,6 +182,100 @@ window.APPS = [
       "Wonders built in stages across seven hexes",
       "Design your chieftain's banner, colours and charge",
       "Weather, caves to explore and borders that grow"
+    ],
+    about: [
+      "Logiheim is a Norse settlement game on a hex map. Land your clan on a wild northern coast and build a town that lives and works in real time: villagers at their trades, boats on the water, smoke from the hall, and the sound of every axe and hammer.",
+      "The land is real terrain with carved rivers, beaches, cliffs and a moving sea. Your borders grow with your influence, and a grown town can raise one of four great wonders."
+    ],
+    more: [
+      "Production chains from timber and ore to ale, jewellery and finery",
+      "Neighbouring buildings boost each other, and you can see why",
+      "A full in-game guide, set like a book",
+      "Creative mode with free, instant building"
+    ],
+    needs: "A Windows PC.",
+    // Development stages, oldest first. The last one is the newest build.
+    builds: [
+      {
+        date: "19 Nov 2026", title: "The first map",
+        points: [
+          "Terrain from Gaea turned into stepped 3D hexes in Godot 4",
+          "Rivers routed over the real ground, sized by how much land drains into them, with lakes",
+          "Swaying trees, drifting clouds and weather",
+          "A soft-stepped landscape with textured ground and a sea"
+        ]
+      },
+      {
+        date: "20\u201321 Nov 2026", title: "A wild northern land",
+        points: [
+          "Norse resources and animals with real anatomy, fur and animations",
+          "Fjords, waterfalls, winding river valleys and a volcano with basalt fields",
+          "36 photo-scanned ground textures, picked for each spot by slope, height and moisture",
+          "Caves to explore, a trail network with bridges, and a 3D sea with surf"
+        ]
+      },
+      {
+        date: "22 Nov 2026", title: "Coasts and rivers",
+        points: [
+          "Estuaries and river mouths that blend into the sea",
+          "Caves set into the hillside under rock knolls",
+          "Rivers that meet lakes properly, and trails that follow the ground"
+        ]
+      },
+      {
+        date: "27 Nov 2026", title: "Landfall",
+        points: [
+          "A loading screen of burning chart pages and a gilded title",
+          "Choose where your clan lands",
+          "The first settlements: buildings, territory, and construction you can watch"
+        ]
+      },
+      {
+        date: "28 Nov 2026", title: "The town comes alive",
+        points: [
+          "A full economy: 38 buildings and 39 goods, with tools, wants and contentment",
+          "Buildings in real geometry: boards, laid stone, thatch and shingles",
+          "Villagers sculpted, rigged and dressed for their trades",
+          "Torches, forges and hearths, with windows that glow after dark",
+          "Roads, bridges, clan emblems and flags",
+          "Sound effects, ambience and six pieces of Norse music",
+          "Lore and research trees"
+        ]
+      },
+      {
+        date: "29 Nov 2026", title: "Wonders and the guide",
+        points: [
+          "A title screen over a living settlement, with a banner and chieftain editor",
+          "Improved and Grand upgrades for buildings",
+          "Working boats, jetties, river fish and leaping salmon",
+          "Borders that grow with your influence",
+          "Four wonders that rise in stages across seven hexes",
+          "An in-game guide set like a book, a graphics menu and Creative mode"
+        ]
+      },
+      {
+        date: "30 Nov 2026", title: "Three peoples",
+        points: [
+          "Graphics overhaul: cobbled roads, villagers in every trade, trees and seasons",
+          "Unique upgrades, stores and neighbour dressing for every building",
+          "Three peoples to play, each with its own chieftain"
+        ]
+      }
+    ],
+    // Renders of the game's own building models.
+    buildings: [
+      { src: "assets/img/logiheim/buildings/longhouse.webp", name: "Longhouse" },
+      { src: "assets/img/logiheim/buildings/town_hall.webp", name: "Town hall" },
+      { src: "assets/img/logiheim/buildings/hof.webp", name: "Hof" },
+      { src: "assets/img/logiheim/buildings/smithy.webp", name: "Smithy" },
+      { src: "assets/img/logiheim/buildings/brewery.webp", name: "Brewery" },
+      { src: "assets/img/logiheim/buildings/jetty.webp", name: "Jetty" },
+      { src: "assets/img/logiheim/buildings/shipyard.webp", name: "Shipyard" },
+      { src: "assets/img/logiheim/buildings/watchtower.webp", name: "Watchtower" },
+      { src: "assets/img/logiheim/buildings/trading_post.webp", name: "Trading post" },
+      { src: "assets/img/logiheim/buildings/valholl.webp", name: "Valh\u00f6ll (wonder)" },
+      { src: "assets/img/logiheim/buildings/yggdrasil.webp", name: "Yggdrasil's Grove (wonder)" },
+      { src: "assets/img/logiheim/buildings/thing_mound.webp", name: "The Thing Mound (wonder)" }
     ],
     screenshots: [
       { src: "assets/img/shots/logiheim-island.jpg", caption: "Beaches, forests and a river in its carved channel" },
