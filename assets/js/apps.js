@@ -58,6 +58,10 @@ window.APPS = [
       "SNMP v1/v2c: interfaces, ARP and MAC tables, LLDP neighbours",
       "Open a device's web page, Wake-on-LAN, ping again, share as CSV"
     ],
+    screenshots: [
+      { src: "assets/img/shots/apps/scanip-devices.jpg", caption: "Scanning: your network's details, then every device as it's found, with vendor and services" },
+      { src: "assets/img/shots/apps/scanip-networks.jpg", caption: "Networks: add subnets and VLANs to scan, and switch on SNMP for managed switches" }
+    ],
     needs: "An Android phone on the network you want to scan. No root needed.",
     links: [
       { label: "Source on GitHub", url: "https://github.com/rajmancode/ScanIP" }
@@ -90,6 +94,14 @@ window.APPS = [
       "Copy a site as text, export CSV, or save a full backup",
       "Dark and light themes",
       "Works in the browser or as an Android app"
+    ],
+    screenshots: [
+      { src: "assets/img/shots/apps/surveymap-map.jpg", caption: "A real survey: pins, wireless and cable links, and a marked building (client details blurred)" },
+      { src: "assets/img/shots/apps/surveymap-pins.jpg", caption: "Each location lists its devices, with type, IP, status, notes, photos and files" },
+      { src: "assets/img/shots/apps/surveymap-data.jpg", caption: "Data: create a site report, copy the list, export CSV or back up (client details blurred)" },
+      { src: "assets/img/shots/apps/surveymap-report.jpg", caption: "The site report: totals, the site map and a hardware register, ready to print or save as PDF" },
+      { src: "assets/img/shots/apps/surveymap-help.jpg", caption: "Built-in help for pins, devices, links, zones, floors and keyboard shortcuts" },
+      { src: "assets/img/shots/apps/surveymap-settings.jpg", caption: "Settings: pin sizes, your logo on reports, and device categories you can extend" }
     ],
     needs: "A web browser on phone or PC, or the Android app.",
     links: [
@@ -160,6 +172,12 @@ window.APPS = [
       "Media, volume, torch, timers, screenshots and swipes by voice",
       "Reads the screen aloud",
       "\u201cSam, stop\u201d cancels at any time"
+    ],
+    screenshots: [
+      { src: "assets/img/shots/apps/samassist-home.jpg", caption: "Home: tap to start Sam, or type a request" },
+      { src: "assets/img/shots/apps/samassist-commands.jpg", caption: "What you can say, from simple commands to requests in your own words" },
+      { src: "assets/img/shots/apps/samassist-ai.jpg", caption: "The AI brain: pick Gemma 4 E2B or the smarter E4B, downloaded once over Wi-Fi" },
+      { src: "assets/img/shots/apps/samassist-voice.jpg", caption: "Sam's voice: choose the voice, speed and pitch" }
     ],
     needs: "A 64-bit Android 8+ phone. 8 GB of RAM recommended for the AI, which is a one-time 2.6 GB download over Wi-Fi.",
     links: [
