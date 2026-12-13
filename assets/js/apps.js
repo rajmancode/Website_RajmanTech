@@ -26,6 +26,8 @@
  *   needs       (optional) one line on what the app needs to run
  *   builds      (games) development stages, oldest first: { date, title, points }
  *   buildings   (games) building renders for the game page: { src, name }
+ *   demo        (optional) name of a working demo shown on the app's page: "surveymap" or "scanip"
+ *               (assets/js/demos/<name>-demo.js)
  *   links       (optional) buttons: { label, url, primary }. Without a primary link the card
  *               shows "Ask about early access" first.
  *   featured    (optional) true to show the app larger at the top of the list
@@ -62,6 +64,7 @@ window.APPS = [
       { src: "assets/img/shots/apps/scanip-devices.jpg", caption: "Scanning: your network's details, then every device as it's found, with vendor and services" },
       { src: "assets/img/shots/apps/scanip-networks.jpg", caption: "Networks: add subnets and VLANs to scan, and switch on SNMP for managed switches" }
     ],
+    demo: "scanip",
     needs: "An Android phone on the network you want to scan. No root needed.",
     links: [
       { label: "Source on GitHub", url: "https://github.com/rajmancode/ScanIP" }
@@ -103,9 +106,10 @@ window.APPS = [
       { src: "assets/img/shots/apps/surveymap-help.jpg", caption: "Built-in help for pins, devices, links, zones, floors and keyboard shortcuts" },
       { src: "assets/img/shots/apps/surveymap-settings.jpg", caption: "Settings: pin sizes, your logo on reports, and device categories you can extend" }
     ],
+    demo: "surveymap",
     needs: "A web browser on phone or PC, or the Android app.",
     links: [
-      { label: "Try the web app", url: "https://rajmancode.github.io/Website_RajmanTech/surveymap/" }
+      { label: "Open SurveyMap on the web", url: "https://rajmancode.github.io/Website_RajmanTech/surveymap/" }
     ]
   },
   {

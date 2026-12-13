@@ -69,6 +69,23 @@
       ])
     ]));
 
+    var demo = app.demo && window.RTDemos && window.RTDemos[app.demo];
+    if (demo) {
+      var demoHost = el("div", { class: "ap-demo" });
+      var webLink = (app.links || []).filter(function (l) { return /on the web/i.test(l.label); })[0];
+      root.appendChild(el("section", { class: "ap-media", id: "demo" }, [el("div", { class: "wrap" }, [
+        el("h2", { class: "ap-h", text: "Try it here" }),
+        el("p", { class: "ap-demo-note" }, [
+          "A working demo with made-up sample data. Nothing you do here is saved.",
+          webLink ? " " : null,
+          webLink ? el("a", { href: webLink.url, rel: "noopener", target: "_blank", text: "Open the full SurveyMap on the web" }) : null,
+          webLink ? " for live satellite maps, your own sites and reports." : null
+        ]),
+        demoHost
+      ])]));
+      demo(demoHost, el);
+    }
+
     if (models.length) {
       root.appendChild(el("section", { class: "ap-media" }, [el("div", { class: "wrap" }, [
         el("h2", { class: "ap-h", text: "Example scans" }),
