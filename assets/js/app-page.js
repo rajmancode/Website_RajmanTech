@@ -84,8 +84,7 @@
       var webLink = (app.links || []).filter(function (l) { return /on the web/i.test(l.label); })[0];
       var webA = webLink ? el("a", { href: webLink.url, rel: "noopener", target: "_blank", text: "Open " + app.name + " on the web" }) : null;
       var note = frameSrc ?
-        ["This is the real " + app.name + ", running a made-up sample site in a Dublin park. Try anything: nothing is saved, and it can't see or change anyone's own sites.",
-          webA ? " " : null, webA, webA ? " to use it for your own sites." : null] :
+        ["This is the real " + app.name + ", running a made-up sample site in a Dublin park. Try anything: nothing is saved, and it can't see or change anyone's own sites."] :
         ["A working demo with made-up sample data. Nothing you do here is saved.",
           webA ? " " : null, webA, webA ? " for live satellite maps, your own sites and reports." : null];
       root.appendChild(el("section", { class: "ap-media", id: "demo" }, [el("div", { class: "wrap" }, [
