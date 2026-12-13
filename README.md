@@ -75,7 +75,7 @@ Also served from here:
 
 | Path | What |
 |---|---|
-| `surveymap/` | The SurveyMap web app, copied from `Site-Topology-Creator/surveymap/` (branch `claude/youthful-tesla-tcbw3c`, SurveyMap 1.15). It holds no site data. Copy the folder again after SurveyMap changes. |
+| `surveymap/` | SurveyMap for the website, built from `Site-Topology-Creator/surveymap/` (SurveyMap 1.15) by `surveymap-web/build.py`: `index.html` is your app, opening without the login screen; `demo.html` is the demo, your app running the made-up sample site from `surveymap-web/demo-site.js`, walled off from real data. Holds no site data. After SurveyMap changes, run `python3 surveymap-web/build.py <path to Site-Topology-Creator/surveymap>`. |
 | `assets/models/` | ScanMesh example models (.glb), listed under `models` in `apps.js`. |
 
 App downloads are private for now: there are no APKs in this repo, and the app cards show

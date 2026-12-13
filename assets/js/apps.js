@@ -28,6 +28,8 @@
  *   buildings   (games) building renders for the game page: { src, name }
  *   demo        (optional) name of a working demo shown on the app's page: "surveymap" or "scanip"
  *               (assets/js/demos/<name>-demo.js)
+ *   demoFrame   (optional) page of the real app to show as the demo instead, in a walled-off frame
+ *               (SurveyMap: surveymap/demo.html). The drawn demo is used where the frame can't run.
  *   links       (optional) buttons: { label, url, primary }. Without a primary link the card
  *               shows "Ask about early access" first.
  *   featured    (optional) true to show the app larger at the top of the list
@@ -107,6 +109,7 @@ window.APPS = [
       { src: "assets/img/shots/apps/surveymap-settings.jpg", caption: "Settings: pin sizes, your logo on reports, and device categories you can extend" }
     ],
     demo: "surveymap",
+    demoFrame: "surveymap/demo.html",
     needs: "A web browser on phone or PC, or the Android app.",
     links: [
       { label: "Open SurveyMap on the web", url: "https://rajmancode.github.io/Website_RajmanTech/surveymap/" }

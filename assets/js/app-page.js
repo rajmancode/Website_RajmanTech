@@ -69,21 +69,38 @@
       ])
     ]));
 
+    // The demo: the real app in a walled-off frame where it can run, otherwise the drawn demo.
+    // (The Claude-hosted copy of the site can't load map tiles, so it sets SITE.claudePage and uses the drawn one.)
     var demo = app.demo && window.RTDemos && window.RTDemos[app.demo];
-    if (demo) {
+    var frameSrc = app.demoFrame && !(window.SITE && window.SITE.claudePage) ? app.demoFrame : null;
+    if (frameSrc || demo) {
       var demoHost = el("div", { class: "ap-demo" });
       var webLink = (app.links || []).filter(function (l) { return /on the web/i.test(l.label); })[0];
+      var webA = webLink ? el("a", { href: webLink.url, rel: "noopener", target: "_blank", text: "Open " + app.name + " on the web" }) : null;
+      var note = frameSrc ?
+        ["This is the real " + app.name + ", running a made-up sample site in a Dublin park. Try anything: nothing is saved, and it can't see or change anyone's own sites.",
+          webA ? " " : null, webA, webA ? " to use it for your own sites." : null] :
+        ["A working demo with made-up sample data. Nothing you do here is saved.",
+          webA ? " " : null, webA, webA ? " for live satellite maps, your own sites and reports." : null];
       root.appendChild(el("section", { class: "ap-media", id: "demo" }, [el("div", { class: "wrap" }, [
         el("h2", { class: "ap-h", text: "Try it here" }),
-        el("p", { class: "ap-demo-note" }, [
-          "A working demo with made-up sample data. Nothing you do here is saved.",
-          webLink ? " " : null,
-          webLink ? el("a", { href: webLink.url, rel: "noopener", target: "_blank", text: "Open the full SurveyMap on the web" }) : null,
-          webLink ? " for live satellite maps, your own sites and reports." : null
-        ]),
+        el("p", { class: "ap-demo-note" }, note),
         demoHost
       ])]));
-      demo(demoHost, el);
+      if (frameSrc) {
+        demoHost.appendChild(el("iframe", {
+          class: "ap-frame", src: frameSrc, title: app.name + " demo with a sample site", loading: "lazy",
+          // No allow-same-origin: the demo gets an origin of its own, so it can never reach a real SurveyMap's data.
+          sandbox: "allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox allow-modals allow-downloads",
+          allow: "clipboard-write; fullscreen"
+        }));
+        demoHost.appendChild(el("p", { class: "ap-frame-tip" }, [
+          "Tip: tap a pin to see its devices, try the Links, Zones and Site tabs, or create a report from the Data tab. ",
+          el("a", { href: frameSrc, target: "_blank", rel: "noopener", text: "Open the demo full screen" })
+        ]));
+      } else {
+        demo(demoHost, el);
+      }
     }
 
     if (models.length) {

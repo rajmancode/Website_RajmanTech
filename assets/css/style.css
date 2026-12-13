@@ -692,3 +692,9 @@ p { margin: 0; }
   .smd-map { min-width: 760px; touch-action: pan-x pan-y; }
   .smd-hint { position: static; transform: none; display: block; width: auto; max-width: none; margin: 0; border-radius: 0; background: #0f1f30; text-align: left; padding: 10px 14px; }
 }
+
+/* Real app demo (SurveyMap in a walled-off frame) */
+.ap-frame { display: block; width: 100%; height: min(820px, 86vh); min-height: 560px; border: 1px solid var(--line); border-radius: var(--radius); background: #0b1724; }
+.ap-frame-tip { margin: 12px 0 0; color: var(--ink-2); font-size: 15px; }
+.ap-frame-tip a { color: var(--teal); }
+@media (max-width: 600px) { .ap-frame { height: 80vh; min-height: 520px; } }
