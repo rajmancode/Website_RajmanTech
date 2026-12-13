@@ -106,8 +106,22 @@
     return actions;
   }
 
+  // A YouTube video (privacy-enhanced embed). Claude-hosted pages can't show other sites in a frame, so they get a link.
+  function videoBlock(v) {
+    var url = "https://www.youtube.com/watch?v=" + encodeURIComponent(v.id);
+    if (window.SITE && window.SITE.claudePage) {
+      return el("p", { class: "ap-video-link" }, [el("a", { href: url, target: "_blank", rel: "noopener", text: "\u25B6 Watch \u201c" + v.title + "\u201d on YouTube" })]);
+    }
+    return el("div", { class: "ap-video" }, [el("iframe", {
+      src: "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(v.id) + "?rel=0",
+      title: v.title, loading: "lazy", allowfullscreen: "",
+      allow: "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share",
+      referrerpolicy: "strict-origin-when-cross-origin"
+    })]);
+  }
+
   // Each app has its own page: app.html#<id>
   function appPage(app) { return "app.html#" + app.id; }
 
-  window.RT = { el: el, slug: slug, assetUrl: assetUrl, modelViewer: modelViewer, shotRow: shotRow, shotStrip: shotStrip, appActions: appActions, appPage: appPage };
+  window.RT = { el: el, slug: slug, assetUrl: assetUrl, modelViewer: modelViewer, shotRow: shotRow, shotStrip: shotStrip, appActions: appActions, appPage: appPage, videoBlock: videoBlock };
 })();

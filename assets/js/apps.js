@@ -30,6 +30,7 @@
  *               (assets/js/demos/<name>-demo.js)
  *   demoFrame   (optional) page of the real app to show as the demo instead, in a walled-off frame
  *               (SurveyMap: surveymap/demo.html). The drawn demo is used where the frame can't run.
+ *   video       (optional) YouTube video: { id, title } shown on the app's or game's page
  *   links       (optional) buttons: { label, url, primary }. Without a primary link the card
  *               shows "Ask about early access" first.
  *   featured    (optional) true to show the app larger at the top of the list
@@ -108,6 +109,7 @@ window.APPS = [
       { src: "assets/img/shots/apps/surveymap-help.jpg", caption: "Built-in help for pins, devices, links, zones, floors and keyboard shortcuts" },
       { src: "assets/img/shots/apps/surveymap-settings.jpg", caption: "Settings: pin sizes, your logo on reports, and device categories you can extend" }
     ],
+    video: { id: "6RmTOGPRb7U", title: "SurveyMap: how it works" },
     demo: "surveymap",
     demoFrame: "surveymap/demo.html",
     needs: "A web browser on phone or PC, or the Android app.",
@@ -200,6 +202,7 @@ window.APPS = [
     category: "Strategy game",
     status: "Beta",
     tagline: "Raise a clan. Settle the north.",
+    video: { id: "NBzf2JWQQHU", title: "Logiheim: early days" },
     summary:
       "A Norse settlement and strategy game on a hex map. Land your clan on a wild northern coast, raise a hall and longhouses, and watch your town live and work in real time.",
     features: [

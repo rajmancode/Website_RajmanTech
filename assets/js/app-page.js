@@ -69,6 +69,12 @@
       ])
     ]));
 
+    if (app.video) {
+      root.appendChild(el("section", { class: "ap-media", id: "video" }, [el("div", { class: "wrap" }, [
+        el("h2", { class: "ap-h", text: "Watch how it works" }), RT.videoBlock(app.video)
+      ])]));
+    }
+
     // The demo: the real app in a walled-off frame where it can run, otherwise the drawn demo.
     // (The Claude-hosted copy of the site can't load map tiles, so it sets SITE.claudePage and uses the drawn one.)
     var demo = app.demo && window.RTDemos && window.RTDemos[app.demo];

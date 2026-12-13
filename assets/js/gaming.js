@@ -95,6 +95,7 @@
           ])
         ]),
         gallery(g),
+        g.video && window.RT ? el("section", { class: "gp-block gp-video" }, [el("h3", { class: "gp-h", text: "Watch " + g.name }), window.RT.videoBlock(g.video)]) : null,
         el("div", { class: "gp-cols" }, [
           el("div", { class: "gp-about" }, (g.about && g.about.length ? g.about : [g.summary]).map(function (t) { return el("p", { text: t }); }).concat([
             g.needs ? el("p", { class: "detail-needs" }, [el("strong", { text: "Needs: " }), g.needs]) : null,
