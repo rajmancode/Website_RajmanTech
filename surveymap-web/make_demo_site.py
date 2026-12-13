@@ -51,7 +51,7 @@ pins = [
         [dev("CCTV camera", "10.20.0.21", "Entrance, looking into the park", fov={"dir": bearing(1, -1.3), "ang": 80, "rng": 40}),
          dev("Ruijie V310", "10.20.0.43", "Link back to the office"),
          dev("CCTV camera", "", "Old analogue camera", status="remove")]),
-    pin("bandstand", "Bandstand pole", 156, 49, "Pole beside the bandstand",
+    pin("bandstand", "Bandstand pole", 133, 62, "Pole beside the bandstand",
         [dev("PTZ camera", "10.20.0.22", "Covers the south lawns", fov={"dir": 0, "ang": 360, "rng": 50}),
          dev("Wi-Fi access point", "10.20.0.31", "Public Wi-Fi"), dev("Ubiquiti M5", "10.20.0.41", "Hub for the east side")]),
     pin("lake", "Lakeside shelter", 214, 200, "Pavilion on the north side of the lake",
@@ -77,9 +77,9 @@ links = [
     {"id": "l6", "from": "bandstand", "to": "lawn", "type": "Wireless – other", "note": "", "status": "proposed"},
 ]
 
-# Zone names sit at the zone's centre, so keep them clear of pin labels.
+# Zone names sit at the zone's centre and pin dots carry no names at park zoom: keep zone centres clear of pins.
 zones = [
-    {"id": "z2", "name": "Maintenance yard", "type": "Compound / yard", "note": "Staff vehicles only", "pts": box(44, 13, 13, 9)},
+    {"id": "z2", "name": "Maintenance yard", "type": "Compound / yard", "note": "Staff vehicles only", "pts": box(30, 45, 13, 9)},
     {"id": "z3", "name": "Bandstand", "type": "Building", "note": "Events and summer concerts", "pts": octagon(142, 42, 7)},
 ]
 
