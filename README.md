@@ -64,3 +64,20 @@ server {
 Apache, Caddy or IIS work the same way: point the site's root folder at these files. Add HTTPS (for example with Let's Encrypt) once the domain is set up.
 
 The page loads its fonts from Google Fonts. To serve everything from your own server, download the fonts and point the `<link>` in `index.html` at your copies; the site falls back to system fonts if they're missing.
+
+## Hosting (GitHub Pages)
+
+The site is meant to be served by GitHub Pages at https://rajmancode.github.io/Website_RajmanTech/.
+To turn it on: make the repo public, then **Settings > Pages > Deploy from a branch**, pick the
+default branch and `/ (root)`.
+
+Also served from here:
+
+| Path | What |
+|---|---|
+| `surveymap/` | The SurveyMap web app (test site), copied from `Site-Topology-Creator/surveymap/`. It holds no site data. Copy it again after SurveyMap changes. |
+| `downloads/SurveyMap-1.0.apk` | The SurveyMap Android APK. Replace it (and the link in `apps.js`) for a new version. |
+| `assets/models/` | ScanMesh example models (.glb), listed under `models` in `apps.js`. |
+
+ScanIP, SamAssist and ScanMesh APKs are built by GitHub Actions in their own repos and linked from
+each repo's latest release.

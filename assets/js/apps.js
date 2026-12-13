@@ -17,7 +17,9 @@
  *   screenshot  (optional) wide image shown on the card, in assets/img/shots/
  *   screenshots (games) list of { src, caption } shown in the game's gallery
  *   tagline     (games) one short line under the game's name
- *   links       (optional) buttons: { label, url }. Leave empty for private apps.
+ *   models      (optional) 3D models shown in a viewer you can spin: list of { src, label, caption },
+ *               .glb files in assets/models/
+ *   links       (optional) buttons: { label, url, primary }. Leave empty for private apps.
  *   featured    (optional) true to show the app larger at the top of the list
  */
 window.APPS = [
@@ -57,7 +59,10 @@ window.APPS = [
       "Several sites, backups and CSV export",
       "Installs as an app on phone or PC"
     ],
-    links: []
+    links: [
+      { label: "Try the web app", url: "https://rajmancode.github.io/Website_RajmanTech/surveymap/", primary: true },
+      { label: "Download APK", url: "https://rajmancode.github.io/Website_RajmanTech/downloads/SurveyMap-1.0.apk" }
+    ]
   },
   {
     id: "scanmesh",
@@ -74,7 +79,11 @@ window.APPS = [
       "Export GLB, PLY or OBJ for Blender, MeshLab or CAD",
       "Import models from other scanners"
     ],
+    // Example scans: add exported .glb files to assets/models/ and list them here.
+    // e.g. { src: "assets/models/office.glb", label: "Office", caption: "A small office, scanned in 2 minutes" }
+    models: [],
     links: [
+      { label: "Download APK", url: "https://github.com/rajmancode/CameraMapper3D/releases/latest/download/ScanMesh.apk", primary: true },
       { label: "Source on GitHub", url: "https://github.com/rajmancode/CameraMapper3D" }
     ]
   },
@@ -94,6 +103,7 @@ window.APPS = [
       "Open apps, tap, scroll, play music, set timers"
     ],
     links: [
+      { label: "Download APK", url: "https://github.com/rajmancode/SamAssist/releases/latest/download/SamAssist.apk", primary: true },
       { label: "Source on GitHub", url: "https://github.com/rajmancode/SamAssist" }
     ]
   },

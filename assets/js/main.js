@@ -80,17 +80,49 @@
       }));
     }
 
+    var models = app.models || [];
+    var media = models.length ? modelViewer(app, models) :
+      app.screenshot ? el("div", { class: "app-shot" }, [
+        el("img", { src: app.screenshot, alt: app.name + " screenshot", loading: "lazy" })
+      ]) : null;
+
     var card = el("article", {
-      class: "app-card" + (app.featured ? " is-featured" : "") + (app.screenshot ? " has-shot" : ""),
+      class: "app-card" + (app.featured ? " is-featured" : "") + (media ? " has-shot" : ""),
       id: "app-" + app.id,
       "data-platforms": (app.platform || []).join("|")
     }, [
-      app.screenshot ? el("div", { class: "app-shot" }, [
-        el("img", { src: app.screenshot, alt: app.name + " screenshot", loading: "lazy" })
-      ]) : null,
+      media,
       el("div", { class: "app-body" }, [head, el("p", { class: "app-summary", text: app.summary }), chips, feats, actions])
     ]);
     return card;
+  }
+
+  // 3D models (e.g. ScanMesh scans): a viewer you can spin and zoom, with buttons to switch model.
+  var MODEL_VIEWER = "https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js";
+  function modelViewer(app, models) {
+    if (!document.querySelector('script[data-model-viewer]')) {
+      var s = el("script", { type: "module", src: MODEL_VIEWER, "data-model-viewer": "1" });
+      document.head.appendChild(s);
+    }
+    var mv = el("model-viewer", {
+      src: models[0].src, alt: app.name + " 3D model: " + (models[0].caption || ""),
+      "camera-controls": "", "auto-rotate": "", "touch-action": "pan-y",
+      "shadow-intensity": "0.6", exposure: "1", loading: "lazy"
+    });
+    var cap = el("p", { class: "model-cap", text: models[0].caption || "" });
+    var hint = el("p", { class: "model-hint", text: "Drag to turn, pinch or scroll to zoom" });
+    var picks = el("div", { class: "model-picks", role: "group", "aria-label": app.name + " example models" });
+    models.forEach(function (m, i) {
+      var b = el("button", { type: "button", class: "model-pick", "aria-pressed": i === 0 ? "true" : "false", text: m.label || ("Model " + (i + 1)) });
+      b.addEventListener("click", function () {
+        mv.setAttribute("src", m.src);
+        mv.setAttribute("alt", app.name + " 3D model: " + (m.caption || ""));
+        cap.textContent = m.caption || "";
+        picks.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      });
+      picks.appendChild(b);
+    });
+    return el("div", { class: "app-models" }, [mv, hint, cap, models.length > 1 ? picks : null]);
   }
 
   var grid = document.getElementById("app-grid");

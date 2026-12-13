@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SurveyMap · RajmanTech</title>
+<meta name="theme-color" content="#0B1724">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;800&display=swap" rel="stylesheet">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SurveyMap">
+<script>try{const t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{--bg:#F3F6F8;--card:#fff;--text:#0F2A44;--muted:#5B6B7A;--border:#D6DEE5;--accent:#0D9488;--pin:#F59E0B;--brand:#0F2A44;--teal:#0D9488}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0B1724;--card:#112236;--text:#E6EDF3;--muted:#93A4B4;--border:#24384D;--accent:#2DC9B4;--pin:#F59E0B;--brand:#FFFFFF;--teal:#2DC9B4}}
+:root[data-theme="dark"]{--bg:#0B1724;--card:#112236;--text:#E6EDF3;--muted:#93A4B4;--border:#24384D;--accent:#2DC9B4;--pin:#F59E0B;--brand:#FFFFFF;--teal:#2DC9B4}
+.brand{display:flex;align-items:center;gap:9px;margin-right:10px}
+.brand img{width:36px;height:36px;display:block}
+.wm{font:800 17px/1.05 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:-.2px}
+.wm .r{color:var(--brand)}.wm .t{color:var(--teal)}
+.themebtn{min-width:96px}
+.appname{font:600 13px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--teal)}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 "Plus Jakarta Sans",system-ui,Segoe UI,sans-serif;padding:12px 16px;display:flex;flex-direction:column}
+.top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px;position:relative;z-index:10}
+.top h1{font-size:18px;font-weight:500;margin:0 8px 0 0}
+.search{position:relative;flex:1;min-width:240px;display:flex;gap:6px}
+.results{position:absolute;top:40px;left:0;right:0;z-index:1000;background:var(--card);border:1px solid var(--border);border-radius:8px;max-height:260px;overflow:auto;display:none}
+.results button{display:block;width:100%;white-space:normal;text-align:left;border:0;border-bottom:1px solid var(--border);border-radius:0;font-size:13px;padding:8px 10px}
+.wrap{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(340px,1fr);gap:16px}
+@media (max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}#map{height:60vh}}
+#map{border:1px solid var(--border);border-radius:10px;min-height:420px;cursor:crosshair;position:relative;z-index:0}
+#map.linking{cursor:pointer}
+.panel{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:12px;display:flex;flex-direction:column;min-height:0}
+.tabs{display:flex;gap:4px;margin-bottom:10px;border-bottom:1px solid var(--border)}
+.tabs button{border:0;border-bottom:2px solid transparent;border-radius:0;background:none;padding:6px 12px}
+.tabs button.on{border-bottom-color:var(--accent);color:var(--accent);font-weight:500}
+.scroll{flex:1;min-height:160px;overflow-y:auto;padding-right:4px}
+.loc{border:1px solid var(--border);border-radius:8px;padding:8px;margin-bottom:8px}
+.loc.hl{border-color:var(--accent)}
+.lochead{display:grid;grid-template-columns:28px minmax(0,1fr) 28px 28px;gap:6px;align-items:center}
+.num{font-weight:500;color:var(--pin)}
+.dev{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) 28px;gap:6px;align-items:center;margin:8px 0 0 34px;padding-top:8px;border-top:1px dashed var(--border)}
+.dev .note{grid-column:1 / 3}
+.iperr{grid-column:1 / 3;color:#A32D2D;font-size:12px;margin-top:-2px}
+input.bad{border-color:#E24B4A}
+.adddev{margin:6px 0 0 34px;padding:4px 10px;font-size:13px}
+.link{border:1px solid var(--border);border-radius:8px;padding:8px;margin-bottom:8px;display:grid;grid-template-columns:14px minmax(0,1fr) 18px minmax(0,1fr) 28px;gap:6px;align-items:center}
+.link .sw{width:14px;height:4px;border-radius:2px}
+.link .arrow{color:var(--muted);text-align:center}
+.link .ltype,.link .note{grid-column:2 / 5}
+.linkbar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.hint{color:var(--muted);font-size:13px;margin:0 0 8px}
+select,input{width:100%;padding:6px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text);font:inherit;font-size:14px}
+.top select{width:auto;max-width:280px}
+.lochead input{font-weight:500}
+button{padding:7px 12px;border:1px solid var(--border);border-radius:6px;background:var(--card);color:var(--text);font:inherit;font-size:14px;cursor:pointer;white-space:nowrap}
+button:hover{border-color:var(--accent)}
+button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.del,.goto{padding:2px;width:28px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.addtype{display:flex;gap:8px;margin-top:10px}
+.addtype input{flex:1}
+textarea{width:100%;height:100px;margin-top:10px;font:12px/1.4 Consolas,monospace;padding:8px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text);resize:vertical}
+.empty{color:var(--muted);font-size:14px}
+.status{color:var(--muted);font-size:13px;align-self:center}
+.err{color:#A32D2D;font-size:13px}
+.newsite{display:none;gap:6px}
+.pinicon{background:var(--pin);color:#0F2A44;border:2px solid #fff;border-radius:13px;font:800 13px/22px "Plus Jakarta Sans",system-ui;text-align:center;white-space:nowrap;box-shadow:0 1px 3px rgba(0,0,0,.5);padding:0 5px;min-width:26px;height:26px;transform:translate(-50%,-50%);position:absolute;left:0;top:0}
+.pinicon.pick{outline:3px solid #fff;background:#2DC9B4}
+.pinicon small{font-size:10px}
+.legend{background:var(--card);color:var(--text);border:1px solid var(--border);opacity:.95;padding:6px 8px;border-radius:6px;font-size:12px;line-height:1.6}
+.lg-h{font-weight:500;cursor:pointer;user-select:none}
+.lg-h::after{content:" ▾"}
+.legend.closed .lg-b{display:none}
+.legend.closed .lg-h::after{content:" ▸"}
+.legend i{display:inline-block;width:22px;height:0;border-top:3px solid;vertical-align:middle;margin-right:6px}
+.leaflet-container{font:13px system-ui,sans-serif}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="brand"><img src="rajmantech-mark.png" alt="RajmanTech"><div><h1 class="wm" style="margin:0"><span class="r">Rajman</span><span class="t">Tech</span></h1><div class="appname">SurveyMap</div></div></div>
+  <select id="site" aria-label="Site"></select>
+  <button id="newsiteBtn">New site</button>
+  <button id="delSite">Delete site</button>
+  <span class="newsite" id="newsite"><input id="newsiteName" placeholder="Site name, e.g. Tralee office"><button id="newsiteOk">Create</button></span>
+  <button id="theme" class="themebtn" aria-label="Switch theme" title="Switch theme"></button>
+  <div class="search">
+    <input id="q" placeholder="Search a place, address or lat, lng" aria-label="Search for a location">
+    <button id="go">Search</button>
+    <div class="results" id="results"></div>
+  </div>
+</div>
+<div class="err" id="toperr"></div>
+<div class="wrap">
+  <div id="map"></div>
+  <div class="panel">
+    <div class="tabs"><button id="tabLoc" class="on">Locations</button><button id="tabLink">Links</button></div>
+    <div class="scroll" id="list"></div>
+    <div class="scroll" id="links" style="display:none"></div>
+    <div class="actions">
+      <button id="copy">Copy list</button>
+      <button id="csv">Download CSV</button>
+      <button id="fit">Show all pins</button>
+      <span class="status" id="status"></span>
+    </div>
+    <div class="actions">
+      <button id="backup">Export backup</button>
+      <button id="restoreBtn">Import backup</button>
+      <input type="file" id="restore" accept=".json,application/json" style="display:none">
+    </div>
+    <div class="addtype"><input id="newtype" placeholder="Add a device type, e.g. Ubiquiti LiteBeam AC"><button id="addtype">Add type</button></div>
+    <div class="err" id="typeerr"></div>
+    <textarea id="out" readonly placeholder="Your pin list appears here"></textarea>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const BASE=["Ubiquiti M5","Ruijie V310","Wi-Fi access point","CCTV camera","Comms cabinet / rack","Network switch","Recorder / NVR","Router / firewall","Cable / fibre entry","Ducting / external run","Satellite / antenna","Power / UPS","New building / extension","Other"];
+const LINKTYPES=[
+  {name:"Wireless – Ubiquiti M5",color:"#378ADD",dash:"10 7"},
+  {name:"Wireless – Ruijie V310",color:"#9A92EA",dash:"10 7"},
+  {name:"Wireless – other",color:"#5DCAA5",dash:"10 7"},
+  {name:"Ethernet cable",color:"#1D9E75",dash:null},
+  {name:"Fibre",color:"#EF9F27",dash:null},
+  {name:"Other / unconfirmed",color:"#B4B2A9",dash:"2 6"}];
+const lt=n=>LINKTYPES.find(t=>t.name===n)||LINKTYPES[LINKTYPES.length-1];
+function load(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function store(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+const uid=()=>Math.random().toString(36).slice(2,10);
+let custom=load("customTypes",[]);
+const types=()=>[...BASE,...custom.filter(t=>!BASE.includes(t))];
+const r6=n=>+n.toFixed(6);
+
+const DEFAULT_SITE="My first site";
+function emptyState(){return{current:DEFAULT_SITE,sites:{[DEFAULT_SITE]:{pins:[],links:[],view:{lat:53.35,lng:-7.7,z:7}}}}}
+let state=load("sitepinmap",null);
+if(!state){state=emptyState()}
+function normalise(){Object.entries(state.sites).forEach(([n,s])=>{s.pins=s.pins||[];s.links=s.links||[];s.pins.forEach(p=>{if(!p.id)p.id=uid();p.devices=p.devices||[]})});}
+normalise();store("sitepinmap",state);
+const site=()=>state.sites[state.current];
+function save(){store("sitepinmap",state)}
+const pinNo=id=>site().pins.findIndex(p=>p.id===id);
+const pinLabel=id=>{const i=pinNo(id);if(i<0)return"?";const p=site().pins[i];return`${i+1} ${p.name||"Location "+(i+1)}`};
+
+const map=L.map("map",{maxZoom:21});
+const sat=L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxNativeZoom:19,maxZoom:21,attribution:"Imagery © Esri, Maxar, Earthstar Geographics"});
+const labels=L.layerGroup([L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}",{maxNativeZoom:19,maxZoom:21}),L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",{maxNativeZoom:19,maxZoom:21})]);
+const street=L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxNativeZoom:19,maxZoom:21,attribution:"© OpenStreetMap contributors"});
+sat.addTo(map);labels.addTo(map);
+L.control.layers({"Satellite":sat,"Street map":street},{"Road and place labels":labels}).addTo(map);
+L.control.scale({imperial:false}).addTo(map);
+const legend=L.control({position:"bottomright"});
+let legendEl=null;
+legend.onAdd=()=>{const d=L.DomUtil.create("div","legend"+(innerWidth<700?" closed":""));d.innerHTML=`<div class="lg-h">Line key</div><div class="lg-b"></div>`;L.DomEvent.disableClickPropagation(d);d.querySelector(".lg-h").onclick=()=>d.classList.toggle("closed");legendEl=d;return d};
+function updateLegend(){if(!legendEl)return;const s=site(),vb=map.getBounds(),count={};
+  s.links.forEach(l=>{const a=s.pins.find(p=>p.id===l.from),b=s.pins.find(p=>p.id===l.to);if(!a||!b)return;
+    if(L.latLngBounds([[a.lat,a.lng],[b.lat,b.lng]]).intersects(vb)){const n=lt(l.type).name;count[n]=(count[n]||0)+1}});
+  const shown=LINKTYPES.filter(t=>count[t.name]);
+  legendEl.style.display=shown.length?"":"none";
+  legendEl.querySelector(".lg-b").innerHTML=shown.map(t=>`<div><i style="border-color:${t.color};${t.dash?"border-top-style:dashed":""}"></i>${t.name}${count[t.name]>1?` <span style="opacity:.7">×${count[t.name]}</span>`:""}</div>`).join("")}
+map.on("moveend",updateLegend);
+legend.addTo(map);
+let markers={},lines=[];
+const list=document.getElementById("list"),linksEl=document.getElementById("links"),out=document.getElementById("out"),status=document.getElementById("status"),mapEl=document.getElementById("map");
+
+function text(){const s=site();if(!s.pins.length)return"";let t=`Site pins for ${state.current} (lat, lng):\n`+s.pins.map((p,i)=>`${i+1}. ${p.name||"Location "+(i+1)} at ${p.lat}, ${p.lng}`+(p.devices.length?"\n"+p.devices.map(d=>`   - ${d.type}${d.ip?" (IP "+d.ip+")":""}${d.note?": "+d.note:""}`).join("\n"):"\n   - (no devices listed)")).join("\n");
+  if(s.links.length)t+="\n\nLinks:\n"+s.links.map(l=>`- ${pinLabel(l.from)} -> ${pinLabel(l.to)}: ${l.type}${l.note?" ("+l.note+")":""}`).join("\n");return t}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;")}
+function icon(p,i){return L.divIcon({className:"",iconSize:[0,0],html:`<div class="pinicon${pick===p.id?" pick":""}">${i+1}${p.devices.length>1?`<small> ×${p.devices.length}</small>`:""}</div>`})}
+function tip(p){return esc(p.name||"Unnamed")+(p.devices.length?"<br>"+p.devices.map(x=>esc(x.type)+(x.ip?" ("+esc(x.ip)+")":"")).join("<br>"):"")}
+function drawLines(){
+  lines.forEach(l=>l.remove());lines=[];
+  const s=site(),pairCount={};
+  s.links.forEach(l=>{const a=s.pins.find(p=>p.id===l.from),b=s.pins.find(p=>p.id===l.to);if(!a||!b)return;
+    const key=[l.from,l.to].sort().join("|");const k=pairCount[key]=(pairCount[key]||0)+1;
+    let A=map.latLngToLayerPoint([a.lat,a.lng]),B=map.latLngToLayerPoint([b.lat,b.lng]);
+    const tot=s.links.filter(x=>[x.from,x.to].sort().join("|")===key).length;
+    if(tot>1){const off=(k-(tot+1)/2)*7,dx=B.x-A.x,dy=B.y-A.y,len=Math.hypot(dx,dy)||1,nx=-dy/len*off,ny=dx/len*off;A=A.add([nx,ny]);B=B.add([nx,ny])}
+    const t=lt(l.type);
+    const pl=L.polyline([map.layerPointToLatLng(A),map.layerPointToLatLng(B)],{color:t.color,weight:4,dashArray:t.dash,opacity:.95}).addTo(map);
+    pl.bindTooltip(`${esc(pinLabel(l.from))} → ${esc(pinLabel(l.to))}<br>${esc(l.type)}${l.note?"<br>"+esc(l.note):""}`,{sticky:true});
+    pl.on("click",e=>{L.DomEvent.stopPropagation(e);showTab("link");const r=linksEl.querySelector(`[data-id="${l.id}"]`);if(r){r.scrollIntoView({block:"nearest",behavior:"smooth"})}});
+    lines.push(pl)});updateLegend()}
+map.on("zoomend",drawLines);
+function drawPins(){
+  Object.values(markers).forEach(m=>m.remove());markers={};
+  site().pins.forEach((p,i)=>{const m=L.marker([p.lat,p.lng],{icon:icon(p,i),draggable:true,autoPan:true,zIndexOffset:1000}).addTo(map);
+    m.bindTooltip(tip(p),{direction:"top",offset:[0,-14]});
+    m.on("drag",()=>{const ll=m.getLatLng();p.lat=r6(ll.lat);p.lng=r6(ll.lng);drawLines()});
+    m.on("dragend",()=>{save();out.value=text()});
+    m.on("click",()=>{if(linking){pickPin(p);return}const c=list.querySelectorAll(".loc")[i];showTab("loc");if(c){c.scrollIntoView({block:"nearest",behavior:"smooth"});c.classList.add("hl");setTimeout(()=>c.classList.remove("hl"),1200)}});
+    markers[p.id]=m});
+  drawLines()}
+function refresh(){save();drawPins();out.value=text()}
+function devRow(p,dv,j){
+  const ts=types(),opts=ts.includes(dv.type)?ts:[...ts,dv.type];
+  const r=document.createElement("div");r.className="dev";
+  r.innerHTML=`<select aria-label="Device type">${opts.map(t=>`<option${t===dv.type?" selected":""}>${esc(t)}</option>`).join("")}</select><input class="ip" aria-label="IP address (optional)" placeholder="IP (optional)" inputmode="decimal" value="${esc(dv.ip||"")}"><button class="del" aria-label="Remove device">✕</button><input class="note" aria-label="Device note" placeholder="Note, e.g. on gable wall, feeds 4 cameras" value="${esc(dv.note||"")}"><span class="iperr"></span>`;
+  const ipIn=r.querySelector(".ip"),ipErr=r.querySelector(".iperr");
+  const checkIp=()=>{const v=ipIn.value.trim();const ok=!v||/^(25[0-5]|2[0-4]\d|1?\d?\d)(\.(25[0-5]|2[0-4]\d|1?\d?\d)){3}(\/\d{1,2})?$/.test(v);ipIn.classList.toggle("bad",!ok);ipErr.textContent=ok?"":"That doesn't look like an IPv4 address, e.g. 192.168.1.20";ipErr.style.display=ok?"none":"block"};
+  checkIp();
+  ipIn.oninput=e=>{dv.ip=e.target.value.trim();checkIp();refresh()};
+  r.querySelector("select").onchange=e=>{dv.type=e.target.value;refresh()};
+  r.querySelector(".note").oninput=e=>{dv.note=e.target.value;save();out.value=text()};
+  r.querySelector(".del").onclick=()=>{const st=list.scrollTop;p.devices.splice(j,1);render();list.scrollTop=st};
+  return r}
+function renderLocs(){
+  const pins=site().pins;
+  if(!pins.length){list.innerHTML='<p class="empty">Click the map to drop a pin.</p>';return}
+  list.innerHTML="";pins.forEach((p,i)=>{
+    const c=document.createElement("div");c.className="loc";
+    c.innerHTML=`<div class="lochead"><span class="num">${i+1}</span><input aria-label="Location name for pin ${i+1}" placeholder="Location name, e.g. Comms room" value="${esc(p.name||"")}"><button class="goto" aria-label="Show pin ${i+1} on map" title="Show on map">⌖</button><button class="del" aria-label="Remove pin ${i+1}">✕</button></div>`;
+    c.querySelector(".lochead input").oninput=e=>{p.name=e.target.value;refresh();renderLinks()};
+    c.querySelector(".goto").onclick=()=>map.setView([p.lat,p.lng],Math.max(map.getZoom(),19));
+    c.querySelector(".lochead .del").onclick=()=>{const s=site(),n=s.links.filter(l=>l.from===p.id||l.to===p.id).length;if(n&&!confirm(`This pin has ${n} link${n>1?"s":""}. Remove the pin and its links?`))return;const st=list.scrollTop;s.links=s.links.filter(l=>l.from!==p.id&&l.to!==p.id);pins.splice(i,1);render();list.scrollTop=st};
+    p.devices.forEach((dv,j)=>c.appendChild(devRow(p,dv,j)));
+    const b=document.createElement("button");b.className="adddev";b.textContent="+ Add device";
+    b.onclick=()=>{const st=list.scrollTop;p.devices.push({type:types()[0],note:""});render();list.scrollTop=st;const sel=list.querySelectorAll(".loc")[i].querySelectorAll(".dev select");const last=sel[sel.length-1];if(last){last.scrollIntoView({block:"nearest"});last.focus({preventScroll:true})}};
+    c.appendChild(b);list.appendChild(c)})}
+function pinOpts(sel){return site().pins.map((p,i)=>`<option value="${p.id}"${p.id===sel?" selected":""}>${i+1} ${esc(p.name||"Location "+(i+1))}</option>`).join("")}
+function renderLinks(){
+  const s=site();
+  linksEl.innerHTML=`<p class="hint">Click "Draw link", then click the two pins on the map. Or add a link and pick the two ends here.</p><div class="linkbar"><button id="drawLink" class="${linking?"active":""}">${linking?"Cancel drawing":"Draw link"}</button><button id="addLink">+ Add link</button></div>`;
+  linksEl.querySelector("#drawLink").onclick=()=>setLinking(!linking);
+  linksEl.querySelector("#addLink").onclick=()=>{if(s.pins.length<2){status.textContent="Add at least 2 pins first";return}s.links.push({id:uid(),from:s.pins[0].id,to:s.pins[1].id,type:LINKTYPES[0].name,note:""});refresh();renderLinks();linksEl.scrollTop=linksEl.scrollHeight};
+  if(!s.links.length){linksEl.insertAdjacentHTML("beforeend",'<p class="empty">No links yet.</p>');return}
+  s.links.forEach((l,k)=>{const t=lt(l.type);const r=document.createElement("div");r.className="link";r.dataset.id=l.id;
+    r.innerHTML=`<span class="sw" style="background:${t.color}"></span><select class="from" aria-label="From">${pinOpts(l.from)}</select><span class="arrow">→</span><select class="to" aria-label="To">${pinOpts(l.to)}</select><button class="del" aria-label="Remove link">✕</button><span></span><select class="ltype" aria-label="Link type">${LINKTYPES.map(x=>`<option${x.name===l.type?" selected":""}>${x.name}</option>`).join("")}</select><span></span><span></span><span></span><input class="note" aria-label="Link note" placeholder="Note, e.g. CCTV feed, SSID, cable route" value="${esc(l.note||"")}">`;
+    r.querySelector(".from").onchange=e=>{l.from=e.target.value;refresh()};
+    r.querySelector(".to").onchange=e=>{l.to=e.target.value;refresh()};
+    r.querySelector(".ltype").onchange=e=>{l.type=e.target.value;refresh();renderLinks()};
+    r.querySelector(".note").oninput=e=>{l.note=e.target.value;save();out.value=text();drawLines()};
+    r.querySelector(".del").onclick=()=>{const st=linksEl.scrollTop;s.links.splice(k,1);refresh();renderLinks();linksEl.scrollTop=st};
+    linksEl.appendChild(r)})}
+function render(){drawPins();renderLocs();renderLinks();save();out.value=text()}
+let linking=false,pick=null;
+function setLinking(on){linking=on;pick=null;mapEl.classList.toggle("linking",on);status.textContent=on?"Click the first pin":"";drawPins();renderLinks()}
+function pickPin(p){if(!pick){pick=p.id;status.textContent="Now click the second pin";drawPins();return}
+  if(pick===p.id){status.textContent="Pick a different pin for the other end";return}
+  const s=site();s.links.push({id:uid(),from:pick,to:p.id,type:LINKTYPES[0].name,note:""});linking=false;pick=null;mapEl.classList.remove("linking");status.textContent="Link added. Set its type below.";refresh();showTab("link");renderLinks();linksEl.scrollTop=linksEl.scrollHeight}
+function showTab(t){const loc=t==="loc";list.style.display=loc?"":"none";linksEl.style.display=loc?"none":"";document.getElementById("tabLoc").classList.toggle("on",loc);document.getElementById("tabLink").classList.toggle("on",!loc)}
+document.getElementById("tabLoc").onclick=()=>showTab("loc");
+document.getElementById("tabLink").onclick=()=>showTab("link");
+map.on("click",e=>{if(linking){status.textContent=pick?"Click the second pin, not the map":"Click a pin to start the link";return}
+  site().pins.push({id:uid(),lat:r6(e.latlng.lat),lng:r6(e.latlng.lng),name:"",devices:[{type:types()[0],note:""}]});showTab("loc");render();list.scrollTop=list.scrollHeight;const ins=list.querySelectorAll(".lochead input");if(ins.length)ins[ins.length-1].focus({preventScroll:true})});
+map.on("moveend",()=>{const c=map.getCenter();site().view={lat:r6(c.lat),lng:r6(c.lng),z:map.getZoom()};save()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&linking)setLinking(false)});
+
+const sel=document.getElementById("site");
+function fillSites(){sel.innerHTML=Object.keys(state.sites).map(n=>`<option${n===state.current?" selected":""}>${esc(n)}</option>`).join("")}
+function openSite(){linking=false;pick=null;mapEl.classList.remove("linking");const v=site().view||{lat:53.35,lng:-7.7,z:7};map.setView([v.lat,v.lng],v.z);render()}
+sel.onchange=()=>{state.current=sel.value;save();openSite()};
+const ns=document.getElementById("newsite"),nsn=document.getElementById("newsiteName"),toperr=document.getElementById("toperr");
+document.getElementById("newsiteBtn").onclick=()=>{ns.style.display=ns.style.display==="flex"?"none":"flex";nsn.focus()};
+function createSite(){const n=nsn.value.trim();if(!n){toperr.textContent="Enter a site name first";return}if(state.sites[n]){toperr.textContent="There's already a site with that name";return}const c=map.getCenter();state.sites[n]={pins:[],links:[],view:{lat:r6(c.lat),lng:r6(c.lng),z:map.getZoom()}};state.current=n;save();nsn.value="";ns.style.display="none";toperr.textContent="";fillSites();render();status.textContent="Search for the site, then click to add pins"}
+document.getElementById("newsiteOk").onclick=createSite;
+document.getElementById("delSite").onclick=()=>{const s=site(),n=s.pins.length;if(!confirm(`Delete "${state.current}"${n?` and its ${n} pin${n>1?"s":""}`:""}? This can't be undone unless you have a backup.`))return;delete state.sites[state.current];if(!Object.keys(state.sites).length)state=emptyState();state.current=Object.keys(state.sites)[0];save();fillSites();openSite();status.textContent="Site deleted"};
+nsn.addEventListener("keydown",e=>{if(e.key==="Enter")createSite()});
+nsn.oninput=()=>toperr.textContent="";
+
+const q=document.getElementById("q"),res=document.getElementById("results");
+async function search(){const v=q.value.trim();res.style.display="none";toperr.textContent="";if(!v){toperr.textContent="Type a place or address to search";return}
+  const m=v.match(/^\s*(-?\d+(?:\.\d+)?)\s*[, ]\s*(-?\d+(?:\.\d+)?)\s*$/);
+  if(m){map.setView([+m[1],+m[2]],19);return}
+  status.textContent="Searching…";
+  try{const r=await fetch("https://nominatim.openstreetmap.org/search?format=jsonv2&limit=6&q="+encodeURIComponent(v));const j=await r.json();status.textContent="";
+    if(!j.length){toperr.textContent="No results. Try adding the town or county, or paste lat, lng from Google Maps.";return}
+    res.innerHTML="";j.forEach(it=>{const b=document.createElement("button");b.textContent=it.display_name;b.onclick=()=>{res.style.display="none";map.setView([+it.lat,+it.lon],18)};res.appendChild(b)});res.style.display="block"}
+  catch(e){status.textContent="";toperr.textContent="Search isn't reachable right now. You can paste lat, lng from Google Maps instead."}}
+document.getElementById("go").onclick=search;
+q.addEventListener("keydown",e=>{if(e.key==="Enter")search();if(e.key==="Escape")res.style.display="none"});
+q.oninput=()=>toperr.textContent="";
+document.addEventListener("click",e=>{if(!e.target.closest(".search"))res.style.display="none"});
+
+document.getElementById("fit").onclick=()=>{const p=site().pins;if(!p.length){status.textContent="No pins yet";return}map.fitBounds(L.latLngBounds(p.map(x=>[x.lat,x.lng])).pad(0.3),{maxZoom:19})};
+const nt=document.getElementById("newtype"),te=document.getElementById("typeerr");
+nt.oninput=()=>te.textContent="";
+document.getElementById("addtype").onclick=()=>{const v=nt.value.trim();if(!v){te.textContent="Enter a device type first";return}if(types().includes(v)){te.textContent="That type's already in the list";return}custom.push(v);store("customTypes",custom);nt.value="";status.textContent="Added "+v;render()};
+nt.addEventListener("keydown",e=>{if(e.key==="Enter")document.getElementById("addtype").click()});
+document.getElementById("copy").onclick=async()=>{const t=text();if(!t){status.textContent="Add a pin first";return}try{await navigator.clipboard.writeText(t);status.textContent="Copied"}catch(e){out.select();document.execCommand("copy");status.textContent="Copied"}};
+function download(name,blob){if(window.SurveyMapAndroid){blob.text().then(t=>{const ok=window.SurveyMapAndroid.saveFile(name,blob.type||"application/octet-stream",t);status.textContent=ok?"Saved to Downloads: "+name:"Couldn't save the file"});return}const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;a.click()}
+const slug=()=>state.current.replace(/[^\w]+/g,"-").toLowerCase();
+document.getElementById("csv").onclick=()=>{const s=site();if(!s.pins.length){status.textContent="Add a pin first";return}const q2=v=>`"${String(v).replace(/"/g,'""')}"`;
+  const rows=[["site","pin","location","lat","lng","device","ip","note"]];s.pins.forEach((p,i)=>{(p.devices.length?p.devices:[{type:"",note:""}]).forEach(d=>rows.push([state.current,i+1,p.name||"",p.lat,p.lng,d.type,d.ip||"",d.note||""]))});
+  let csv=rows.map(r=>r.map(q2).join(",")).join("\n");
+  if(s.links.length){csv+="\n\n"+[["link_from","link_to","link_type","link_note"],...s.links.map(l=>[pinLabel(l.from),pinLabel(l.to),l.type,l.note||""])].map(r=>r.map(q2).join(",")).join("\n")}
+  download(slug()+"-pins.csv",new Blob([csv],{type:"text/csv"}))};
+document.getElementById("backup").onclick=()=>{const d=new Date().toISOString().slice(0,10);download(`surveymap-backup-${d}.json`,new Blob([JSON.stringify({app:"site-pin-map",version:2,state,customTypes:custom},null,2)],{type:"application/json"}));status.textContent="Backup downloaded"};
+const rf=document.getElementById("restore");
+document.getElementById("restoreBtn").onclick=()=>rf.click();
+rf.onchange=async()=>{const f=rf.files[0];rf.value="";if(!f)return;try{const j=JSON.parse(await f.text());if(j.app!=="site-pin-map"||!j.state||!j.state.sites)throw new Error();
+  const n=Object.keys(j.state.sites).length;if(!confirm(`Import ${n} site${n>1?"s":""} from this backup? Sites with the same name will be replaced.`))return;
+  const d=state.sites[DEFAULT_SITE];if(d&&!d.pins.length&&!j.state.sites[DEFAULT_SITE])delete state.sites[DEFAULT_SITE];
+  Object.assign(state.sites,j.state.sites);if(!state.sites[state.current])state.current=Object.keys(state.sites)[0];if(j.state.current&&state.sites[j.state.current])state.current=j.state.current;
+  (j.customTypes||[]).forEach(t=>{if(!custom.includes(t))custom.push(t)});store("customTypes",custom);normalise();save();fillSites();openSite();status.textContent="Backup imported"}
+  catch(e){status.textContent="That file isn't a SurveyMap backup"}};
+const themeBtn=document.getElementById("theme"),THEMES=["auto","dark","light"],TLABEL={auto:"◐ Auto",dark:"☾ Dark",light:"☀ Light"};
+function applyTheme(t){const root=document.documentElement;if(t==="auto")root.removeAttribute("data-theme");else root.setAttribute("data-theme",t);themeBtn.textContent=TLABEL[t];themeBtn.title=t==="auto"?"Theme: follows your device. Click for dark":"Theme: "+t+". Click to switch";const dark=t==="dark"||(t==="auto"&&matchMedia("(prefers-color-scheme: dark)").matches);document.querySelector('meta[name="theme-color"]').setAttribute("content",dark?"#0B1724":"#F3F6F8")}
+let theme="auto";try{theme=localStorage.getItem("theme")||"auto"}catch(e){}if(!THEMES.includes(theme))theme="auto";
+themeBtn.onclick=()=>{theme=THEMES[(THEMES.indexOf(theme)+1)%THEMES.length];try{localStorage.setItem("theme",theme)}catch(e){}applyTheme(theme)};
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{if(theme==="auto")applyTheme("auto")});
+applyTheme(theme);
+fillSites();openSite();
+if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost"))navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script>
+</body>
+</html>
