@@ -75,7 +75,7 @@ Also served from here:
 
 | Path | What |
 |---|---|
-| `surveymap/` | The SurveyMap web app (test site), copied from `Site-Topology-Creator/surveymap/`. It holds no site data. Copy it again after SurveyMap changes. |
+| `surveymap/` | The SurveyMap web app, copied from `Site-Topology-Creator/surveymap/` (branch `claude/youthful-tesla-tcbw3c`, SurveyMap 1.15). It holds no site data. Copy the folder again after SurveyMap changes. |
 | `assets/models/` | ScanMesh example models (.glb), listed under `models` in `apps.js`. |
 
 App downloads are private for now: there are no APKs in this repo, and the app cards show

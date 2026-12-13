@@ -1,4 +1,4 @@
-const CACHE = "surveymap-v2";
+const CACHE = "surveymap-v24";
 const SHELL = [
   "./",
   "./index.html",
