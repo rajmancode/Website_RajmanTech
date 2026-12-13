@@ -5,8 +5,8 @@
 e.g. python3 surveymap-web/build.py ../Site-Topology-Creator/surveymap
 
 Writes the website's surveymap/ folder:
-  index.html  SurveyMap as it is, plus open.js so the website copy opens without the login screen
-  demo.html   SurveyMap with demo-site.js and demo-shim.js: the made-up sample site, walled off from real data
+  index.html  SurveyMap as it is, plus open.js (inlined) so the website copy opens without the login screen
+  demo.html   SurveyMap with demo-site.js and demo-shim.js (inlined): the made-up sample site, walled off from real data
 Your SurveyMap repo is not changed.
 """
 import os, shutil, sys
@@ -20,8 +20,6 @@ if not os.path.isfile(os.path.join(src, "index.html")):
 if os.path.isdir(out):
     shutil.rmtree(out)
 shutil.copytree(src, out)
-for f in ("open.js", "demo-shim.js", "demo-site.js"):
-    shutil.copy(os.path.join(here, f), os.path.join(out, f))
 
 app = open(os.path.join(src, "index.html"), encoding="utf-8").read()
 anchor = '<meta charset="utf-8">'
@@ -29,7 +27,12 @@ if app.count(anchor) < 1:
     sys.exit("Couldn't find " + anchor + " in SurveyMap's index.html")
 
 def inject(scripts):
-    tags = "".join('\n<script src="%s"></script>' % s for s in scripts)
+    # The scripts go inside the page, not as separate files: a sandboxed frame opened from disk
+    # (the website export) isn't allowed to load other local files.
+    tags = ""
+    for name in scripts:
+        code = open(os.path.join(here, name), encoding="utf-8").read().replace("</", "<\\/")
+        tags += "\n<script>/* %s */\n%s</script>" % (name, code)
     return app.replace(anchor, anchor + tags, 1)
 
 open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(inject(["open.js"]))
