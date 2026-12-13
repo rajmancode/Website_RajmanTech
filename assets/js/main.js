@@ -69,7 +69,9 @@
     actions.appendChild(more);
 
     var models = app.models || [];
+    var shots = app.screenshots || [];
     var media = models.length ? modelViewer(app, models) :
+      shots.length ? shotRow(app, shots.slice(0, 3)) :
       app.screenshot ? el("div", { class: "app-shot" }, [
         el("img", { src: app.screenshot, alt: app.name + " screenshot", loading: "lazy" })
       ]) : null;
@@ -84,7 +86,7 @@
     ]);
     // Clicking anywhere on the card (except its buttons and 3D viewer) opens more info.
     card.addEventListener("click", function (e) {
-      if (e.target.closest("a, button, .app-models")) return;
+      if (e.target.closest("a, button, .app-models")) return;  // screenshots open the info too
       openDetail(app);
     });
     return card;
@@ -120,6 +122,35 @@
       picks.appendChild(b);
     });
     return el("div", { class: "app-models" }, [mv, hint, cap, models.length > 1 ? picks : null]);
+  }
+
+  // UI screenshots: a row on the card (first few), a scrolling strip in "More info" (all).
+  function shotRow(app, shots) {
+    return el("div", { class: "app-shots" }, shots.map(function (sh) {
+      return el("img", { src: sh.src, alt: app.name + " screenshot" + (sh.caption ? ": " + sh.caption : ""), loading: "lazy" });
+    }));
+  }
+  function shotStrip(app, shots) {
+    var track = el("div", { class: "shot-track", tabindex: "0", "aria-label": app.name + " screenshots" }, shots.map(function (sh) {
+      return el("figure", { class: "shot" }, [
+        el("img", { src: sh.src, alt: app.name + " screenshot" + (sh.caption ? ": " + sh.caption : ""), loading: "lazy" }),
+        sh.caption ? el("figcaption", { text: sh.caption }) : null
+      ]);
+    }));
+    function go(dir) {
+      var item = track.querySelector(".shot");
+      var step = item ? item.getBoundingClientRect().width + 14 : track.clientWidth;
+      track.scrollBy({ left: dir * step, behavior: "smooth" });
+    }
+    track.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight") { e.preventDefault(); go(1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); go(-1); }
+    });
+    var prev = el("button", { type: "button", class: "shot-nav", "aria-label": "Previous screenshot", text: "\u2039" });
+    var next = el("button", { type: "button", class: "shot-nav", "aria-label": "Next screenshot", text: "\u203a" });
+    prev.addEventListener("click", function () { go(-1); });
+    next.addEventListener("click", function () { go(1); });
+    return el("div", { class: "shot-strip" }, [track, shots.length > 1 ? el("div", { class: "shot-navs" }, [prev, next]) : null]);
   }
 
   function appActions(app) {
@@ -159,6 +190,7 @@
 
     var media = null;
     if (app.models && app.models.length) media = modelViewer(app, app.models);
+    else if (app.screenshots && app.screenshots.length) media = shotStrip(app, app.screenshots);
     else if (app.screenshot) media = el("div", { class: "app-shot" }, [el("img", { src: app.screenshot, alt: app.name + " screenshot" })]);
 
     var list = app.more && app.more.length ? app.more : (app.features || []);  // "more" is the fuller list
@@ -177,6 +209,7 @@
         el("div", { class: "detail-about" }, (app.about && app.about.length ? app.about : [app.summary]).map(function (t) {
           return el("p", { text: t });
         })),
+        app.models && app.models.length && app.screenshots && app.screenshots.length ? shotStrip(app, app.screenshots) : null,
         el("h3", { text: "What it does" }),
         el("ul", { class: "features" }, list.map(function (f) { return el("li", { text: f }); })),
         app.needs ? el("p", { class: "detail-needs" }, [el("strong", { text: "Needs: " }), app.needs]) : null,

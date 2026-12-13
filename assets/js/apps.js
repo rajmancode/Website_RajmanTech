@@ -15,6 +15,8 @@
  *   summary     one or two sentences for the card
  *   features    a short list of bullet points
  *   screenshot  (optional) wide image shown on the card, in assets/img/shots/
+ *   screenshots (apps) UI screenshots, phone or PC: list of { src, caption }. The card shows the
+ *               first few side by side; "More info" shows them all.
  *   screenshots (games) list of { src, caption } shown in the game's gallery
  *   tagline     (games) one short line under the game's name
  *   models      (optional) 3D models shown in a viewer you can spin: list of { src, label, caption },
@@ -278,8 +280,10 @@ window.APPS = [
       { src: "assets/img/logiheim/buildings/thing_mound.webp", name: "The Thing Mound (wonder)" }
     ],
     screenshots: [
-      { src: "assets/img/shots/logiheim-island.jpg", caption: "Beaches, forests and a river in its carved channel" },
-      { src: "assets/img/shots/logiheim-first-project.jpg", caption: "Grassland, rock and rivers on soft hex terraces" }
+      { src: "assets/img/shots/logiheim-town.jpg", caption: "Newest build: a clan's town on the shore, with longhouses, the Hof, cobbled roads and fishing grounds" },
+      { src: "assets/img/shots/logiheim-chieftain.jpg", caption: "Newest build: Ragnhild the Shield-Maiden of the Wolf Clans plants her banner" },
+      { src: "assets/img/shots/logiheim-island.jpg", caption: "Early build: beaches, forests and a river in its carved channel" },
+      { src: "assets/img/shots/logiheim-first-project.jpg", caption: "Early build: grassland, rock and rivers on soft hex terraces" }
     ],
     links: []
   }

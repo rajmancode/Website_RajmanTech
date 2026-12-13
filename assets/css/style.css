@@ -483,3 +483,30 @@ p { margin: 0; }
   .gp-stage { aspect-ratio: 16 / 10; }
   .gp-media .game-thumb { flex: 1; height: 64px; }
 }
+
+/* ---------- App UI screenshots ---------- */
+.app-shots {
+  display: flex; align-items: center; justify-content: center; gap: 14px; padding: 22px;
+  background: radial-gradient(circle at 50% 30%, #16314d, var(--navy-950) 75%); overflow: hidden;
+}
+.app-shots img { flex: 0 1 auto; max-height: 340px; max-width: 100%; min-width: 0; border-radius: 12px; box-shadow: 0 18px 40px -18px rgba(0,0,0,.8); }
+.shot-strip { background: var(--navy-950); padding: 18px 0 12px; }
+.shot-track {
+  display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 26px 6px;
+  scroll-padding-inline: 26px; scrollbar-width: thin;
+}
+.shot-track:focus-visible { outline: 2px solid var(--teal); outline-offset: -2px; }
+.shot { flex: none; margin: 0; scroll-snap-align: start; display: grid; gap: 8px; max-width: 86%; }
+.shot img { height: min(440px, 60vh); width: auto; max-width: 100%; object-fit: contain; border-radius: 12px; }
+.shot figcaption { font-size: 14px; color: var(--ink-2); max-width: 46ch; }
+.shot-navs { display: flex; justify-content: flex-end; gap: 8px; padding: 8px 26px 0; }
+.shot-nav {
+  width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line-2); background: transparent;
+  color: var(--ink); font-size: 24px; line-height: 1; cursor: pointer;
+}
+.shot-nav:hover, .shot-nav:focus-visible { border-color: var(--teal); color: var(--teal); }
+.detail-body .shot-strip { margin-inline: -26px; }
+@media (max-width: 600px) {
+  .app-shots img { max-height: 240px; }
+  .detail-body .shot-strip { margin-inline: -20px; }
+}
