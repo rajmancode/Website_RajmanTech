@@ -92,13 +92,17 @@
 
   // 3D models (e.g. ScanMesh scans): a viewer you can spin and zoom, with buttons to switch model.
   var MODEL_VIEWER = "https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js";
+  // On the Claude-hosted copy of the site, .glb files are stored as assets: SITE.assetMap
+  // (site-config.js) maps each file path to its asset url. Elsewhere the path is used as is.
+  function assetUrl(src) { return (SITE.assetMap && SITE.assetMap[src]) || src; }
+
   function modelViewer(app, models) {
     if (!document.querySelector('script[data-model-viewer]')) {
       var s = el("script", { type: "module", src: MODEL_VIEWER, "data-model-viewer": "1" });
       document.head.appendChild(s);
     }
     var mv = el("model-viewer", {
-      src: models[0].src, alt: app.name + " 3D model: " + (models[0].caption || ""),
+      src: assetUrl(models[0].src), alt: app.name + " 3D model: " + (models[0].caption || ""),
       "camera-controls": "", "auto-rotate": "", "touch-action": "pan-y",
       "shadow-intensity": "0.6", exposure: "1", loading: "lazy"
     });
@@ -108,7 +112,7 @@
     models.forEach(function (m, i) {
       var b = el("button", { type: "button", class: "model-pick", "aria-pressed": i === 0 ? "true" : "false", text: m.label || ("Model " + (i + 1)) });
       b.addEventListener("click", function () {
-        mv.setAttribute("src", m.src);
+        mv.setAttribute("src", assetUrl(m.src));
         mv.setAttribute("alt", app.name + " 3D model: " + (m.caption || ""));
         cap.textContent = m.caption || "";
         picks.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
