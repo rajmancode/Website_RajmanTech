@@ -114,7 +114,6 @@ window.APPS = [
     demoFrame: "surveymap/demo.html",
     needs: "A web browser on phone or PC, or the Android app.",
     links: [
-      { label: "Open SurveyMap on the web", url: "https://rajmancode.github.io/Website_RajmanTech/surveymap/" }
     ]
   },
   {
