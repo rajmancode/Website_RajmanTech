@@ -85,4 +85,4 @@ download later, publish a release on GitHub and add
 `{ label: "Download APK", url: "https://github.com/rajmancode/<Repo>/releases/latest/download/<App>.apk", primary: true }`
 to that app's `links` in `apps.js`.
 
-Clicking a card opens more info about the app (`about`, `more` and `needs` in `apps.js`).
+Clicking a card opens the app's own page, `app.html#<id>` (built from `about`, `more`, `needs`, `screenshots` and `models` in `apps.js`).
