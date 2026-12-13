@@ -79,10 +79,10 @@ window.SM_DEMO_STATE = {
     },
     {
      "id": "bandstand",
-     "lat": 53.337528,
-     "lng": -6.25974,
-     "name": "Bandstand",
-     "note": "Events and summer concerts",
+     "lat": 53.337531,
+     "lng": -6.259508,
+     "name": "Bandstand pole",
+     "note": "Pole beside the bandstand",
      "devices": [
       {
        "type": "PTZ camera",
@@ -286,50 +286,26 @@ window.SM_DEMO_STATE = {
    ],
    "zones": [
     {
-     "id": "z1",
-     "name": "Park office",
-     "type": "Building",
-     "note": "",
-     "pts": [
-      [
-       53.337745,
-       -6.262056
-      ],
-      [
-       53.337674,
-       -6.261813
-      ],
-      [
-       53.33779,
-       -6.261728
-      ],
-      [
-       53.33786,
-       -6.261971
-      ]
-     ]
-    },
-    {
      "id": "z2",
      "name": "Maintenance yard",
      "type": "Compound / yard",
      "note": "Staff vehicles only",
      "pts": [
       [
-       53.337667,
-       -6.261753
+       53.337654,
+       -6.261468
       ],
       [
-       53.33758,
-       -6.261457
+       53.337551,
+       -6.261117
       ],
       [
-       53.337728,
-       -6.261347
+       53.337699,
+       -6.261008
       ],
       [
-       53.337815,
-       -6.261644
+       53.337801,
+       -6.261359
       ]
      ]
     },
@@ -337,7 +313,7 @@ window.SM_DEMO_STATE = {
      "id": "z3",
      "name": "Bandstand",
      "type": "Building",
-     "note": "",
+     "note": "Events and summer concerts",
      "pts": [
       [
        53.337525,
