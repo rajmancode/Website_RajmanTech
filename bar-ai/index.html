@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>babariq stats: a Beyond All Reason AI against humans</title>
+  <meta name="claude:search" content="Statistics page for babariq, a custom Beyond All Reason AI by RajmanTech Gaming that plays against human players. Shows the AI's rating over time, win percentages by version, map and team size, which players do best against it, each player's rating and expected rating, and recent games. Dark dashboard with gold accents, a rating chart and sortable tables.">
+  <meta name="description" content="babariq, a custom Beyond All Reason AI, against human players: rating, win rates, maps, versions and the players who beat it.">
+  <meta name="theme-color" content="#0c1117">
+  <link rel="icon" href="../assets/img/brand/rajmantech-gaming-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="bar-ai.css">
+</head>
+<body class="bar">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../gaming.html" aria-label="RajmanTech Gaming">
+        <img src="../assets/img/brand/rajmantech-gaming-mark.svg" alt="" width="36" height="36">
+        <span class="wordmark"><span class="w1">RajmanTech</span> <span class="w2 gold">Gaming</span></span>
+      </a>
+      <nav class="nav bar-nav" aria-label="Sections">
+        <a href="#rating">Rating</a>
+        <a href="#players">Players</a>
+        <a href="#maps">Maps</a>
+        <a href="#versions">Versions</a>
+        <a href="#games">Games</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="bar-hero">
+      <div class="wrap">
+        <p class="bar-eyebrow">Beyond All Reason AI · against human players</p>
+        <h1 id="ai-name">babariq</h1>
+        <p class="lede" id="ai-desc">A custom Beyond All Reason AI by RajmanTech, built from the Barbarian AI.</p>
+        <p class="bar-updated" id="updated"></p>
+        <div class="sample-note" id="sample-note" hidden>
+          <strong>Sample data.</strong> These games are made up to show the layout. They're replaced automatically the first time the updater imports real replays.
+        </div>
+        <div class="kpis" id="kpis"></div>
+      </div>
+    </section>
+
+    <div class="filterbar">
+      <div class="wrap filter-inner">
+        <label>Version <select id="f-version"></select></label>
+        <label>Period <select id="f-period">
+          <option value="all">All time</option>
+          <option value="30">Last 30 days</option>
+          <option value="7">Last 7 days</option>
+          <option value="1">Last 24 hours</option>
+        </select></label>
+        <label>Format <select id="f-format">
+          <option value="all">All games</option>
+          <option value="1">1 v 1</option>
+          <option value="team">Team games</option>
+        </select></label>
+        <p class="filter-count" id="filter-count"></p>
+      </div>
+    </div>
+
+    <section class="section bar-sec" id="rating">
+      <div class="wrap">
+        <h2>Rating over time</h2>
+        <p class="section-sub">babariq's rating after every game against humans. The shaded band is the uncertainty; dashed lines mark new versions.</p>
+        <div class="chart-card">
+          <svg id="chart" role="img" aria-label="babariq rating after each game"></svg>
+          <div class="chart-tip" id="chart-tip" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bar-sec" id="players">
+      <div class="wrap">
+        <h2>Who does best against babariq</h2>
+        <p class="section-sub">Every human who has played it. <b>Win %</b> is the player's side winning; <b>Expected win %</b> is what the ratings predicted before each game. <b>Expected rating</b> is the rating the player's results against babariq point to; <b>Current rating</b> is their latest Beyond All Reason rating.</p>
+        <div class="table-tools">
+          <input type="search" id="player-search" placeholder="Find a player" aria-label="Find a player">
+        </div>
+        <div class="scroll"><table class="data" id="t-players"></table></div>
+      </div>
+    </section>
+
+    <section class="section bar-sec" id="maps">
+      <div class="wrap">
+        <h2>Maps</h2>
+        <p class="section-sub">babariq's win % on each map, against what the ratings expected.</p>
+        <div class="scroll"><table class="data" id="t-maps"></table></div>
+      </div>
+    </section>
+
+    <section class="section bar-sec" id="versions">
+      <div class="wrap">
+        <h2>Versions</h2>
+        <p class="section-sub">Each version of babariq, how it did and what changed.</p>
+        <div class="scroll"><table class="data" id="t-versions"></table></div>
+      </div>
+    </section>
+
+    <section class="section bar-sec" id="games">
+      <div class="wrap">
+        <h2>Recent games</h2>
+        <div class="scroll"><table class="data" id="t-games"></table></div>
+        <button class="btn btn-ghost btn-sm more" id="more-games" type="button" hidden>Show more games</button>
+      </div>
+    </section>
+
+    <section class="section bar-sec how" id="how">
+      <div class="wrap">
+        <h2>How the numbers work</h2>
+        <div class="how-grid">
+          <p><b>Ratings</b> use the same OpenSkill system as Beyond All Reason. Humans' ratings come from the replay of each game. babariq starts at 25 with an uncertainty of 8.3, and its rating moves after every game by how surprising the result was: beating a stronger side moves it more.</p>
+          <p><b>Team games</b> count the whole side: a team's strength is the sum of its players. Where several copies of babariq play on one side, each copy counts.</p>
+          <p><b>Expected rating</b> is the rating a player would need for their results against babariq to be exactly what the system predicts. It's only a rough guide until a player has several games.</p>
+          <p><b>Updates</b> come from the replay files on the host PC, imported once a day. Games without a winner (left early or crashed) are listed but don't count.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="../index.html">
+        <img src="../assets/img/brand/rajmantech-mark.svg" alt="" width="28" height="28">
+        <span class="wordmark"><span class="w1">Rajman</span><span class="w2">Tech</span></span>
+      </a>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="../index.html#apps">Apps</a>
+        <a href="../gaming.html">Gaming</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <p class="copy">Beyond All Reason is a free, open-source game by its community. babariq is an independent fan project.</p>
+    </div>
+  </footer>
+
+  <script src="bar-ai.js"></script>
+</body>
+</html>

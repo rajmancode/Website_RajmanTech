@@ -1,0 +1,3035 @@
+{
+ "sample": true,
+ "updated": "2026-12-30T08:00:00Z",
+ "games": [
+  {
+   "id": "sample0001",
+   "date": "2026-11-08T18:16:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 1743,
+   "aiVersion": "0.1.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "lowgroundpete",
+     "rating": 9.61,
+     "uncertainty": 2.99
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0000",
+   "date": "2026-11-08T19:14:00Z",
+   "map": "Throne v8",
+   "durationSec": 1382,
+   "aiVersion": "0.1.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Ironclad_IE",
+     "rating": 25.18,
+     "uncertainty": 3.21
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0002",
+   "date": "2026-11-08T19:16:00Z",
+   "map": "Throne v8",
+   "durationSec": 1636,
+   "aiVersion": "0.1.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Hexfire",
+     "rating": 15.02,
+     "uncertainty": 3.6
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0003",
+   "date": "2026-11-08T21:06:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 1199,
+   "aiVersion": "0.1.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "zeroflux",
+     "rating": 23.3,
+     "uncertainty": 1.85
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0005",
+   "date": "2026-11-09T19:09:00Z",
+   "map": "Hellas Basin v1.4",
+   "durationSec": 1148,
+   "aiVersion": "0.1.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "calibrator",
+     "rating": 17.83,
+     "uncertainty": 3.69
+    },
+    {
+     "name": "Hexfire",
+     "rating": 15.22,
+     "uncertainty": 2.43
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0004",
+   "date": "2026-11-09T20:51:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 2185,
+   "aiVersion": "0.1.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Vargr",
+     "rating": 40.87,
+     "uncertainty": 2.52
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0006",
+   "date": "2026-11-09T22:00:00Z",
+   "map": "Tempest Dry 1.2",
+   "durationSec": 1588,
+   "aiVersion": "0.1.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "pewpewlazer",
+     "rating": 23.02,
+     "uncertainty": 3.33
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0008",
+   "date": "2026-11-10T19:11:00Z",
+   "map": "Tempest Dry 1.2",
+   "durationSec": 2458,
+   "aiVersion": "0.1.0",
+   "aiSlots": 2,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Fennec",
+     "rating": 36.84,
+     "uncertainty": 4.37
+    },
+    {
+     "name": "mossyrock",
+     "rating": 13.49,
+     "uncertainty": 1.95
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0007",
+   "date": "2026-11-10T19:40:00Z",
+   "map": "Supreme Isthmus v2.1",
+   "durationSec": 2933,
+   "aiVersion": "0.1.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "zeroflux",
+     "rating": 23.73,
+     "uncertainty": 1.74
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0009",
+   "date": "2026-11-10T21:32:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 1976,
+   "aiVersion": "0.1.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Ironclad_IE",
+     "rating": 25.31,
+     "uncertainty": 2.35
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0011",
+   "date": "2026-11-11T18:15:00Z",
+   "map": "Throne v8",
+   "durationSec": 2704,
+   "aiVersion": "0.1.0",
+   "aiSlots": 2,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "pewpewlazer",
+     "rating": 22.79,
+     "uncertainty": 1.99
+    },
+    {
+     "name": "Fennec",
+     "rating": 37.33,
+     "uncertainty": 2.52
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0010",
+   "date": "2026-11-11T20:38:00Z",
+   "map": "Throne v8",
+   "durationSec": 2770,
+   "aiVersion": "0.1.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 14.59,
+     "uncertainty": 4.2
+    },
+    {
+     "name": "Brannagh",
+     "rating": 14.07,
+     "uncertainty": 3.84
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0012",
+   "date": "2026-11-12T20:37:00Z",
+   "map": "All That Glitters v2.2",
+   "durationSec": 1751,
+   "aiVersion": "0.1.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Vargr",
+     "rating": 40.49,
+     "uncertainty": 3.34
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0014",
+   "date": "2026-11-13T19:07:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 1561,
+   "aiVersion": "0.1.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Vargr",
+     "rating": 40.52,
+     "uncertainty": 3.05
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0013",
+   "date": "2026-11-13T20:04:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 2808,
+   "aiVersion": "0.1.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 15.08,
+     "uncertainty": 2.94
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0015",
+   "date": "2026-11-14T19:16:00Z",
+   "map": "Hellas Basin v1.4",
+   "durationSec": 1272,
+   "aiVersion": "0.1.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Fennec",
+     "rating": 37.81,
+     "uncertainty": 3.59
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0016",
+   "date": "2026-11-14T20:18:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 1813,
+   "aiVersion": "0.1.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 15.38,
+     "uncertainty": 3.34
+    },
+    {
+     "name": "TankMommy",
+     "rating": 21.4,
+     "uncertainty": 3.87
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0017",
+   "date": "2026-11-15T18:07:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 2834,
+   "aiVersion": "0.1.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Ironclad_IE",
+     "rating": 25.8,
+     "uncertainty": 2.28
+    },
+    {
+     "name": "lowgroundpete",
+     "rating": 9.92,
+     "uncertainty": 3.58
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0018",
+   "date": "2026-11-15T20:00:00Z",
+   "map": "Hellas Basin v1.4",
+   "durationSec": 907,
+   "aiVersion": "0.1.0",
+   "aiSlots": 2,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 15.16,
+     "uncertainty": 2.94
+    },
+    {
+     "name": "Fennec",
+     "rating": 37.59,
+     "uncertainty": 3.46
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0019",
+   "date": "2026-11-16T18:22:00Z",
+   "map": "All That Glitters v2.2",
+   "durationSec": 2521,
+   "aiVersion": "0.1.0",
+   "aiSlots": 2,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "lowgroundpete",
+     "rating": 10.24,
+     "uncertainty": 2.89
+    },
+    {
+     "name": "calibrator",
+     "rating": 18.3,
+     "uncertainty": 3.73
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0020",
+   "date": "2026-11-17T19:59:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 1498,
+   "aiVersion": "0.1.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Vargr",
+     "rating": 40.85,
+     "uncertainty": 3.33
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0023",
+   "date": "2026-11-18T18:38:00Z",
+   "map": "Supreme Isthmus v2.1",
+   "durationSec": 1650,
+   "aiVersion": "0.1.0",
+   "aiSlots": 3,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 15.41,
+     "uncertainty": 3.33
+    },
+    {
+     "name": "Hexfire",
+     "rating": 14.84,
+     "uncertainty": 3.83
+    },
+    {
+     "name": "OakAndAsh",
+     "rating": 33.5,
+     "uncertainty": 1.95
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0024",
+   "date": "2026-11-18T20:22:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 1132,
+   "aiVersion": "0.1.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "sunnyside",
+     "rating": 13.93,
+     "uncertainty": 2.25
+    },
+    {
+     "name": "Kestrel_7",
+     "rating": 16.2,
+     "uncertainty": 2.33
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0022",
+   "date": "2026-11-18T20:30:00Z",
+   "map": "Supreme Isthmus v2.1",
+   "durationSec": 2616,
+   "aiVersion": "0.1.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "lowgroundpete",
+     "rating": 10.13,
+     "uncertainty": 4.0
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0021",
+   "date": "2026-11-18T21:05:00Z",
+   "map": "Tempest Dry 1.2",
+   "durationSec": 2676,
+   "aiVersion": "0.1.0",
+   "aiSlots": 3,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 15.34,
+     "uncertainty": 4.46
+    },
+    {
+     "name": "Vargr",
+     "rating": 40.92,
+     "uncertainty": 2.08
+    },
+    {
+     "name": "SlowRoller",
+     "rating": 28.74,
+     "uncertainty": 4.12
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0025",
+   "date": "2026-11-19T20:09:00Z",
+   "map": "Tempest Dry 1.2",
+   "durationSec": 2035,
+   "aiVersion": "0.2.0",
+   "aiSlots": 2,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "NorthWind",
+     "rating": 20.55,
+     "uncertainty": 2.86
+    },
+    {
+     "name": "DrPolymer",
+     "rating": 36.58,
+     "uncertainty": 3.1
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0028",
+   "date": "2026-11-20T18:04:00Z",
+   "map": "Hellas Basin v1.4",
+   "durationSec": 974,
+   "aiVersion": "0.2.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "lowgroundpete",
+     "rating": 10.02,
+     "uncertainty": 2.65
+    },
+    {
+     "name": "QuietStorm",
+     "rating": 15.38,
+     "uncertainty": 3.05
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0027",
+   "date": "2026-11-20T18:24:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 1816,
+   "aiVersion": "0.2.0",
+   "aiSlots": 3,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 15.37,
+     "uncertainty": 1.98
+    },
+    {
+     "name": "Vargr",
+     "rating": 40.96,
+     "uncertainty": 2.79
+    },
+    {
+     "name": "mossyrock",
+     "rating": 14.18,
+     "uncertainty": 3.05
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0026",
+   "date": "2026-11-20T19:53:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 1771,
+   "aiVersion": "0.2.0",
+   "aiSlots": 3,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "SlowRoller",
+     "rating": 28.62,
+     "uncertainty": 3.51
+    },
+    {
+     "name": "mossyrock",
+     "rating": 13.69,
+     "uncertainty": 3.85
+    },
+    {
+     "name": "lowgroundpete",
+     "rating": 10.12,
+     "uncertainty": 4.19
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0029",
+   "date": "2026-11-21T19:07:00Z",
+   "map": "All That Glitters v2.2",
+   "durationSec": 1643,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Ironclad_IE",
+     "rating": 25.64,
+     "uncertainty": 2.31
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0030",
+   "date": "2026-11-21T20:26:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 2043,
+   "aiVersion": "0.2.0",
+   "aiSlots": 2,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "mossyrock",
+     "rating": 14.23,
+     "uncertainty": 1.67
+    },
+    {
+     "name": "pewpewlazer",
+     "rating": 22.68,
+     "uncertainty": 3.56
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0031",
+   "date": "2026-11-21T21:25:00Z",
+   "map": "Throne v8",
+   "durationSec": 1810,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "mossyrock",
+     "rating": 14.06,
+     "uncertainty": 1.7
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0032",
+   "date": "2026-11-22T21:54:00Z",
+   "map": "Tempest Dry 1.2",
+   "durationSec": 1429,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Brannagh",
+     "rating": 13.91,
+     "uncertainty": 1.63
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0034",
+   "date": "2026-11-23T18:09:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 2971,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 14.99,
+     "uncertainty": 3.15
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0033",
+   "date": "2026-11-23T19:19:00Z",
+   "map": "All That Glitters v2.2",
+   "durationSec": 1743,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "mossyrock",
+     "rating": 14.23,
+     "uncertainty": 2.37
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0035",
+   "date": "2026-11-24T19:50:00Z",
+   "map": "Tempest Dry 1.2",
+   "durationSec": 2510,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Hexfire",
+     "rating": 15.03,
+     "uncertainty": 4.41
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0036",
+   "date": "2026-11-24T21:06:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 1122,
+   "aiVersion": "0.2.0",
+   "aiSlots": 3,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "lowgroundpete",
+     "rating": 10.19,
+     "uncertainty": 4.01
+    },
+    {
+     "name": "Ironclad_IE",
+     "rating": 25.6,
+     "uncertainty": 1.54
+    },
+    {
+     "name": "Brannagh",
+     "rating": 13.82,
+     "uncertainty": 3.38
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0038",
+   "date": "2026-11-25T18:00:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 2247,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Hexfire",
+     "rating": 14.87,
+     "uncertainty": 4.42
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0039",
+   "date": "2026-11-25T19:31:00Z",
+   "map": "Hellas Basin v1.4",
+   "durationSec": 2273,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Kestrel_7",
+     "rating": 16.02,
+     "uncertainty": 2.64
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0037",
+   "date": "2026-11-25T21:42:00Z",
+   "map": "Throne v8",
+   "durationSec": 2054,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Kestrel_7",
+     "rating": 16.26,
+     "uncertainty": 3.3
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0042",
+   "date": "2026-11-26T18:11:00Z",
+   "map": "Tempest Dry 1.2",
+   "durationSec": 2658,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "zeroflux",
+     "rating": 24.07,
+     "uncertainty": 3.7
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0040",
+   "date": "2026-11-26T19:07:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 1070,
+   "aiVersion": "0.2.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "lowgroundpete",
+     "rating": 10.53,
+     "uncertainty": 2.68
+    },
+    {
+     "name": "Ironclad_IE",
+     "rating": 25.33,
+     "uncertainty": 2.4
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0041",
+   "date": "2026-11-26T21:48:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 2495,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "SlowRoller",
+     "rating": 28.86,
+     "uncertainty": 3.79
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0046",
+   "date": "2026-11-27T20:02:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 2076,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Hexfire",
+     "rating": 15.29,
+     "uncertainty": 3.8
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0044",
+   "date": "2026-11-27T20:40:00Z",
+   "map": "Hellas Basin v1.4",
+   "durationSec": 1901,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "pewpewlazer",
+     "rating": 22.3,
+     "uncertainty": 2.97
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0043",
+   "date": "2026-11-27T20:54:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 1248,
+   "aiVersion": "0.2.0",
+   "aiSlots": 2,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "SlowRoller",
+     "rating": 29.32,
+     "uncertainty": 1.59
+    },
+    {
+     "name": "NorthWind",
+     "rating": 20.73,
+     "uncertainty": 1.9
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0045",
+   "date": "2026-11-27T21:10:00Z",
+   "map": "Supreme Isthmus v2.1",
+   "durationSec": 1204,
+   "aiVersion": "0.2.0",
+   "aiSlots": 2,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "DrPolymer",
+     "rating": 36.84,
+     "uncertainty": 4.04
+    },
+    {
+     "name": "SlowRoller",
+     "rating": 29.15,
+     "uncertainty": 2.2
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0048",
+   "date": "2026-11-28T20:12:00Z",
+   "map": "Supreme Isthmus v2.1",
+   "durationSec": 1385,
+   "aiVersion": "0.2.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "mossyrock",
+     "rating": 14.09,
+     "uncertainty": 4.48
+    },
+    {
+     "name": "sunnyside",
+     "rating": 13.95,
+     "uncertainty": 3.15
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0047",
+   "date": "2026-11-28T20:57:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 1446,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Vargr",
+     "rating": 40.83,
+     "uncertainty": 1.54
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0050",
+   "date": "2026-11-28T21:11:00Z",
+   "map": "Throne v8",
+   "durationSec": 2372,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "lowgroundpete",
+     "rating": 10.6,
+     "uncertainty": 1.9
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0049",
+   "date": "2026-11-28T21:29:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 2740,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "calibrator",
+     "rating": 18.36,
+     "uncertainty": 4.48
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0052",
+   "date": "2026-11-29T18:30:00Z",
+   "map": "Tempest Dry 1.2",
+   "durationSec": 2531,
+   "aiVersion": "0.2.0",
+   "aiSlots": 3,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Hexfire",
+     "rating": 15.65,
+     "uncertainty": 1.86
+    },
+    {
+     "name": "pewpewlazer",
+     "rating": 21.9,
+     "uncertainty": 4.28
+    },
+    {
+     "name": "zeroflux",
+     "rating": 24.35,
+     "uncertainty": 3.64
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0054",
+   "date": "2026-11-29T19:13:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 1509,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "mossyrock",
+     "rating": 14.26,
+     "uncertainty": 2.25
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0051",
+   "date": "2026-11-29T20:04:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 1551,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 14.94,
+     "uncertainty": 1.51
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0053",
+   "date": "2026-11-29T21:42:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 2377,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 15.07,
+     "uncertainty": 4.28
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0055",
+   "date": "2026-11-30T18:07:00Z",
+   "map": "Throne v8",
+   "durationSec": 1733,
+   "aiVersion": "0.2.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Brannagh",
+     "rating": 14.15,
+     "uncertainty": 3.66
+    },
+    {
+     "name": "lowgroundpete",
+     "rating": 10.77,
+     "uncertainty": 1.65
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0057",
+   "date": "2026-11-30T18:30:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 1751,
+   "aiVersion": "0.2.0",
+   "aiSlots": 2,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Ironclad_IE",
+     "rating": 25.08,
+     "uncertainty": 3.0
+    },
+    {
+     "name": "zeroflux",
+     "rating": 24.12,
+     "uncertainty": 3.94
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0056",
+   "date": "2026-11-30T20:20:00Z",
+   "map": "Throne v8",
+   "durationSec": 2307,
+   "aiVersion": "0.2.0",
+   "aiSlots": 2,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Vargr",
+     "rating": 40.54,
+     "uncertainty": 2.35
+    },
+    {
+     "name": "zeroflux",
+     "rating": 24.37,
+     "uncertainty": 2.27
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0059",
+   "date": "2026-12-01T18:53:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 2285,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "OakAndAsh",
+     "rating": 33.44,
+     "uncertainty": 3.76
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0058",
+   "date": "2026-12-01T19:02:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 1273,
+   "aiVersion": "0.2.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Brannagh",
+     "rating": 13.83,
+     "uncertainty": 2.46
+    },
+    {
+     "name": "Hexfire",
+     "rating": 15.56,
+     "uncertainty": 2.6
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0060",
+   "date": "2026-12-01T20:41:00Z",
+   "map": "Tempest Dry 1.2",
+   "durationSec": 1784,
+   "aiVersion": "0.2.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 15.38,
+     "uncertainty": 1.78
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0061",
+   "date": "2026-12-01T21:28:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 1032,
+   "aiVersion": "0.2.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "pewpewlazer",
+     "rating": 22.29,
+     "uncertainty": 2.78
+    },
+    {
+     "name": "Hexfire",
+     "rating": 15.18,
+     "uncertainty": 3.79
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0064",
+   "date": "2026-12-02T20:45:00Z",
+   "map": "Supreme Isthmus v2.1",
+   "durationSec": 1424,
+   "aiVersion": "0.3.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Vargr",
+     "rating": 40.78,
+     "uncertainty": 3.38
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0063",
+   "date": "2026-12-02T20:54:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 2773,
+   "aiVersion": "0.3.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Ironclad_IE",
+     "rating": 24.78,
+     "uncertainty": 1.76
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0062",
+   "date": "2026-12-02T21:31:00Z",
+   "map": "Tempest Dry 1.2",
+   "durationSec": 2817,
+   "aiVersion": "0.3.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "DrPolymer",
+     "rating": 36.92,
+     "uncertainty": 4.42
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0065",
+   "date": "2026-12-03T18:49:00Z",
+   "map": "Throne v8",
+   "durationSec": 942,
+   "aiVersion": "0.3.0",
+   "aiSlots": 3,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "sunnyside",
+     "rating": 13.9,
+     "uncertainty": 3.11
+    },
+    {
+     "name": "Fennec",
+     "rating": 37.39,
+     "uncertainty": 4.49
+    },
+    {
+     "name": "DrPolymer",
+     "rating": 37.06,
+     "uncertainty": 2.34
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0066",
+   "date": "2026-12-03T19:45:00Z",
+   "map": "Hellas Basin v1.4",
+   "durationSec": 2941,
+   "aiVersion": "0.3.0",
+   "aiSlots": 3,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Ironclad_IE",
+     "rating": 25.01,
+     "uncertainty": 4.15
+    },
+    {
+     "name": "calibrator",
+     "rating": 18.24,
+     "uncertainty": 3.44
+    },
+    {
+     "name": "Fennec",
+     "rating": 37.01,
+     "uncertainty": 1.74
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0067",
+   "date": "2026-12-03T21:03:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 2096,
+   "aiVersion": "0.3.0",
+   "aiSlots": 3,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "OakAndAsh",
+     "rating": 33.42,
+     "uncertainty": 3.72
+    },
+    {
+     "name": "QuietStorm",
+     "rating": 15.59,
+     "uncertainty": 3.01
+    },
+    {
+     "name": "Ironclad_IE",
+     "rating": 24.79,
+     "uncertainty": 2.12
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0068",
+   "date": "2026-12-03T21:14:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 1346,
+   "aiVersion": "0.3.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "lowgroundpete",
+     "rating": 11.17,
+     "uncertainty": 4.36
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0070",
+   "date": "2026-12-04T19:40:00Z",
+   "map": "Supreme Isthmus v2.1",
+   "durationSec": 2186,
+   "aiVersion": "0.3.0",
+   "aiSlots": 2,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Vargr",
+     "rating": 40.78,
+     "uncertainty": 3.7
+    },
+    {
+     "name": "OakAndAsh",
+     "rating": 33.66,
+     "uncertainty": 4.49
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0069",
+   "date": "2026-12-04T20:32:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 2511,
+   "aiVersion": "0.3.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "calibrator",
+     "rating": 17.97,
+     "uncertainty": 1.66
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0071",
+   "date": "2026-12-04T21:11:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 2177,
+   "aiVersion": "0.3.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "lowgroundpete",
+     "rating": 11.19,
+     "uncertainty": 3.49
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0074",
+   "date": "2026-12-05T18:07:00Z",
+   "map": "Tempest Dry 1.2",
+   "durationSec": 1915,
+   "aiVersion": "0.3.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Brannagh",
+     "rating": 14.0,
+     "uncertainty": 3.94
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0072",
+   "date": "2026-12-05T19:11:00Z",
+   "map": "Hellas Basin v1.4",
+   "durationSec": 2621,
+   "aiVersion": "0.3.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Hexfire",
+     "rating": 14.85,
+     "uncertainty": 4.37
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0073",
+   "date": "2026-12-05T21:30:00Z",
+   "map": "All That Glitters v2.2",
+   "durationSec": 2839,
+   "aiVersion": "0.3.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "lowgroundpete",
+     "rating": 11.51,
+     "uncertainty": 2.09
+    },
+    {
+     "name": "pewpewlazer",
+     "rating": 21.97,
+     "uncertainty": 3.12
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0075",
+   "date": "2026-12-06T19:05:00Z",
+   "map": "Supreme Isthmus v2.1",
+   "durationSec": 2288,
+   "aiVersion": "0.3.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Kestrel_7",
+     "rating": 15.8,
+     "uncertainty": 2.59
+    },
+    {
+     "name": "Hexfire",
+     "rating": 14.51,
+     "uncertainty": 2.5
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0076",
+   "date": "2026-12-06T21:04:00Z",
+   "map": "Supreme Isthmus v2.1",
+   "durationSec": 1167,
+   "aiVersion": "0.3.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Brannagh",
+     "rating": 14.28,
+     "uncertainty": 1.57
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0077",
+   "date": "2026-12-06T21:18:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 1928,
+   "aiVersion": "0.3.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "calibrator",
+     "rating": 17.92,
+     "uncertainty": 4.24
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0079",
+   "date": "2026-12-07T18:08:00Z",
+   "map": "All That Glitters v2.2",
+   "durationSec": 1558,
+   "aiVersion": "0.3.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "lowgroundpete",
+     "rating": 11.54,
+     "uncertainty": 4.44
+    },
+    {
+     "name": "pewpewlazer",
+     "rating": 22.06,
+     "uncertainty": 4.15
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0080",
+   "date": "2026-12-07T21:01:00Z",
+   "map": "All That Glitters v2.2",
+   "durationSec": 1609,
+   "aiVersion": "0.3.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "DrPolymer",
+     "rating": 37.53,
+     "uncertainty": 2.2
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0078",
+   "date": "2026-12-07T21:17:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 2208,
+   "aiVersion": "0.3.0",
+   "aiSlots": 2,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "TankMommy",
+     "rating": 21.14,
+     "uncertainty": 2.88
+    },
+    {
+     "name": "NorthWind",
+     "rating": 20.54,
+     "uncertainty": 3.85
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0081",
+   "date": "2026-12-08T19:08:00Z",
+   "map": "Tempest Dry 1.2",
+   "durationSec": 1715,
+   "aiVersion": "0.3.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Ironclad_IE",
+     "rating": 24.73,
+     "uncertainty": 2.82
+    },
+    {
+     "name": "sunnyside",
+     "rating": 14.16,
+     "uncertainty": 2.06
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0082",
+   "date": "2026-12-08T19:23:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 1930,
+   "aiVersion": "0.3.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "zeroflux",
+     "rating": 23.78,
+     "uncertainty": 4.48
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0083",
+   "date": "2026-12-08T21:29:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 2102,
+   "aiVersion": "0.3.0",
+   "aiSlots": 3,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "sunnyside",
+     "rating": 13.97,
+     "uncertainty": 2.2
+    },
+    {
+     "name": "Hexfire",
+     "rating": 14.51,
+     "uncertainty": 1.65
+    },
+    {
+     "name": "Kestrel_7",
+     "rating": 15.74,
+     "uncertainty": 3.3
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0085",
+   "date": "2026-12-09T18:52:00Z",
+   "map": "Hellas Basin v1.4",
+   "durationSec": 1056,
+   "aiVersion": "0.3.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Kestrel_7",
+     "rating": 16.24,
+     "uncertainty": 3.3
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0084",
+   "date": "2026-12-09T20:34:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 925,
+   "aiVersion": "0.3.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 15.42,
+     "uncertainty": 1.82
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0086",
+   "date": "2026-12-09T20:38:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 1733,
+   "aiVersion": "0.3.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Brannagh",
+     "rating": 14.16,
+     "uncertainty": 1.59
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0087",
+   "date": "2026-12-09T20:49:00Z",
+   "map": "Tempest Dry 1.2",
+   "durationSec": 1273,
+   "aiVersion": "0.3.0",
+   "aiSlots": 2,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "calibrator",
+     "rating": 18.02,
+     "uncertainty": 3.46
+    },
+    {
+     "name": "DrPolymer",
+     "rating": 37.71,
+     "uncertainty": 2.69
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0089",
+   "date": "2026-12-10T18:01:00Z",
+   "map": "Supreme Isthmus v2.1",
+   "durationSec": 1541,
+   "aiVersion": "0.3.1",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "lowgroundpete",
+     "rating": 11.53,
+     "uncertainty": 2.77
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0090",
+   "date": "2026-12-10T18:36:00Z",
+   "map": "All That Glitters v2.2",
+   "durationSec": 1264,
+   "aiVersion": "0.3.1",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 15.6,
+     "uncertainty": 3.22
+    },
+    {
+     "name": "Hexfire",
+     "rating": 14.93,
+     "uncertainty": 4.28
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0088",
+   "date": "2026-12-10T21:10:00Z",
+   "map": "Throne v8",
+   "durationSec": 2363,
+   "aiVersion": "0.3.1",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "zeroflux",
+     "rating": 23.89,
+     "uncertainty": 2.74
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0094",
+   "date": "2026-12-11T19:38:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 1688,
+   "aiVersion": "0.3.1",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "lowgroundpete",
+     "rating": 11.45,
+     "uncertainty": 1.62
+    },
+    {
+     "name": "Kestrel_7",
+     "rating": 15.97,
+     "uncertainty": 3.19
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0093",
+   "date": "2026-12-11T20:38:00Z",
+   "map": "Throne v8",
+   "durationSec": 1703,
+   "aiVersion": "0.3.1",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "TankMommy",
+     "rating": 21.1,
+     "uncertainty": 3.99
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0092",
+   "date": "2026-12-11T21:53:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 1118,
+   "aiVersion": "0.3.1",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Vargr",
+     "rating": 40.81,
+     "uncertainty": 3.32
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0091",
+   "date": "2026-12-11T21:56:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 2471,
+   "aiVersion": "0.3.1",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 15.26,
+     "uncertainty": 2.97
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0095",
+   "date": "2026-12-12T20:40:00Z",
+   "map": "Hellas Basin v1.4",
+   "durationSec": 2620,
+   "aiVersion": "0.3.1",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "pewpewlazer",
+     "rating": 22.36,
+     "uncertainty": 2.42
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0096",
+   "date": "2026-12-13T18:00:00Z",
+   "map": "Throne v8",
+   "durationSec": 1863,
+   "aiVersion": "0.3.1",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 15.42,
+     "uncertainty": 2.84
+    },
+    {
+     "name": "Hexfire",
+     "rating": 14.97,
+     "uncertainty": 3.36
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0097",
+   "date": "2026-12-13T19:31:00Z",
+   "map": "Tempest Dry 1.2",
+   "durationSec": 1275,
+   "aiVersion": "0.3.1",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "calibrator",
+     "rating": 18.01,
+     "uncertainty": 3.91
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0101",
+   "date": "2026-12-14T18:46:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 2039,
+   "aiVersion": "0.3.1",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "SlowRoller",
+     "rating": 29.11,
+     "uncertainty": 3.54
+    },
+    {
+     "name": "Ironclad_IE",
+     "rating": 24.9,
+     "uncertainty": 4.19
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0099",
+   "date": "2026-12-14T18:49:00Z",
+   "map": "Throne v8",
+   "durationSec": 1576,
+   "aiVersion": "0.3.1",
+   "aiSlots": 3,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Vargr",
+     "rating": 40.78,
+     "uncertainty": 3.56
+    },
+    {
+     "name": "NorthWind",
+     "rating": 20.94,
+     "uncertainty": 3.66
+    },
+    {
+     "name": "DrPolymer",
+     "rating": 37.57,
+     "uncertainty": 2.16
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0098",
+   "date": "2026-12-14T21:19:00Z",
+   "map": "Supreme Isthmus v2.1",
+   "durationSec": 1227,
+   "aiVersion": "0.3.1",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Vargr",
+     "rating": 41.06,
+     "uncertainty": 1.66
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0100",
+   "date": "2026-12-14T21:51:00Z",
+   "map": "Hellas Basin v1.4",
+   "durationSec": 2957,
+   "aiVersion": "0.3.1",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "mossyrock",
+     "rating": 14.59,
+     "uncertainty": 4.39
+    },
+    {
+     "name": "TankMommy",
+     "rating": 20.83,
+     "uncertainty": 2.94
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0103",
+   "date": "2026-12-15T21:15:00Z",
+   "map": "Throne v8",
+   "durationSec": 1097,
+   "aiVersion": "0.3.1",
+   "aiSlots": 3,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 15.09,
+     "uncertainty": 2.39
+    },
+    {
+     "name": "mossyrock",
+     "rating": 14.4,
+     "uncertainty": 3.05
+    },
+    {
+     "name": "pewpewlazer",
+     "rating": 22.51,
+     "uncertainty": 2.43
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0102",
+   "date": "2026-12-15T21:43:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 1328,
+   "aiVersion": "0.3.1",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "SlowRoller",
+     "rating": 29.12,
+     "uncertainty": 2.26
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0105",
+   "date": "2026-12-16T18:57:00Z",
+   "map": "Supreme Isthmus v2.1",
+   "durationSec": 1447,
+   "aiVersion": "0.3.1",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 15.06,
+     "uncertainty": 2.11
+    },
+    {
+     "name": "zeroflux",
+     "rating": 23.76,
+     "uncertainty": 3.37
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0104",
+   "date": "2026-12-16T19:50:00Z",
+   "map": "Hellas Basin v1.4",
+   "durationSec": 2900,
+   "aiVersion": "0.3.1",
+   "aiSlots": 3,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "NorthWind",
+     "rating": 20.92,
+     "uncertainty": 2.18
+    },
+    {
+     "name": "Kestrel_7",
+     "rating": 15.9,
+     "uncertainty": 3.46
+    },
+    {
+     "name": "Ironclad_IE",
+     "rating": 24.54,
+     "uncertainty": 1.57
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0106",
+   "date": "2026-12-16T21:01:00Z",
+   "map": "Tempest Dry 1.2",
+   "durationSec": 1292,
+   "aiVersion": "0.3.1",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Vargr",
+     "rating": 40.51,
+     "uncertainty": 1.69
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0107",
+   "date": "2026-12-16T21:48:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 2918,
+   "aiVersion": "0.3.1",
+   "aiSlots": 3,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "mossyrock",
+     "rating": 14.32,
+     "uncertainty": 2.25
+    },
+    {
+     "name": "pewpewlazer",
+     "rating": 22.69,
+     "uncertainty": 4.21
+    },
+    {
+     "name": "Fennec",
+     "rating": 37.01,
+     "uncertainty": 1.63
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0109",
+   "date": "2026-12-17T18:12:00Z",
+   "map": "Throne v8",
+   "durationSec": 2857,
+   "aiVersion": "0.3.1",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "TankMommy",
+     "rating": 20.93,
+     "uncertainty": 3.65
+    },
+    {
+     "name": "SlowRoller",
+     "rating": 29.37,
+     "uncertainty": 1.52
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0108",
+   "date": "2026-12-17T18:26:00Z",
+   "map": "Supreme Isthmus v2.1",
+   "durationSec": 1707,
+   "aiVersion": "0.3.1",
+   "aiSlots": 2,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "TankMommy",
+     "rating": 20.44,
+     "uncertainty": 1.93
+    },
+    {
+     "name": "Ironclad_IE",
+     "rating": 24.64,
+     "uncertainty": 2.1
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0110",
+   "date": "2026-12-17T19:06:00Z",
+   "map": "Throne v8",
+   "durationSec": 1978,
+   "aiVersion": "0.3.1",
+   "aiSlots": 3,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Hexfire",
+     "rating": 14.78,
+     "uncertainty": 3.64
+    },
+    {
+     "name": "DrPolymer",
+     "rating": 37.2,
+     "uncertainty": 2.3
+    },
+    {
+     "name": "Fennec",
+     "rating": 36.91,
+     "uncertainty": 3.16
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0111",
+   "date": "2026-12-17T21:45:00Z",
+   "map": "Throne v8",
+   "durationSec": 1730,
+   "aiVersion": "0.3.1",
+   "aiSlots": 3,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "SlowRoller",
+     "rating": 29.43,
+     "uncertainty": 4.33
+    },
+    {
+     "name": "mossyrock",
+     "rating": 14.07,
+     "uncertainty": 3.74
+    },
+    {
+     "name": "zeroflux",
+     "rating": 24.17,
+     "uncertainty": 2.48
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0114",
+   "date": "2026-12-18T18:35:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 1074,
+   "aiVersion": "0.4.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Vargr",
+     "rating": 40.73,
+     "uncertainty": 3.59
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0113",
+   "date": "2026-12-18T20:24:00Z",
+   "map": "Supreme Isthmus v2.1",
+   "durationSec": 1010,
+   "aiVersion": "0.4.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Ironclad_IE",
+     "rating": 25.42,
+     "uncertainty": 1.84
+    },
+    {
+     "name": "zeroflux",
+     "rating": 23.9,
+     "uncertainty": 3.37
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0112",
+   "date": "2026-12-18T20:50:00Z",
+   "map": "Hellas Basin v1.4",
+   "durationSec": 2833,
+   "aiVersion": "0.4.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Ironclad_IE",
+     "rating": 25.0,
+     "uncertainty": 4.02
+    },
+    {
+     "name": "pewpewlazer",
+     "rating": 22.77,
+     "uncertainty": 3.59
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0115",
+   "date": "2026-12-19T18:16:00Z",
+   "map": "All That Glitters v2.2",
+   "durationSec": 2472,
+   "aiVersion": "0.4.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 15.45,
+     "uncertainty": 1.82
+    },
+    {
+     "name": "lowgroundpete",
+     "rating": 11.73,
+     "uncertainty": 2.12
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0116",
+   "date": "2026-12-20T19:13:00Z",
+   "map": "Supreme Isthmus v2.1",
+   "durationSec": 1443,
+   "aiVersion": "0.4.0",
+   "aiSlots": 1,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "DrPolymer",
+     "rating": 37.23,
+     "uncertainty": 1.79
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0117",
+   "date": "2026-12-21T19:05:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 1098,
+   "aiVersion": "0.4.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Brannagh",
+     "rating": 14.6,
+     "uncertainty": 3.65
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0118",
+   "date": "2026-12-21T21:10:00Z",
+   "map": "Hellas Basin v1.4",
+   "durationSec": 2591,
+   "aiVersion": "0.4.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "SlowRoller",
+     "rating": 29.06,
+     "uncertainty": 1.59
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0122",
+   "date": "2026-12-22T18:42:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 1231,
+   "aiVersion": "0.4.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "lowgroundpete",
+     "rating": 11.43,
+     "uncertainty": 2.97
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0119",
+   "date": "2026-12-22T18:55:00Z",
+   "map": "All That Glitters v2.2",
+   "durationSec": 1272,
+   "aiVersion": "0.4.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "calibrator",
+     "rating": 18.25,
+     "uncertainty": 3.22
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0121",
+   "date": "2026-12-22T20:06:00Z",
+   "map": "Tempest Dry 1.2",
+   "durationSec": 1967,
+   "aiVersion": "0.4.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "calibrator",
+     "rating": 18.38,
+     "uncertainty": 3.23
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0120",
+   "date": "2026-12-22T21:15:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 1121,
+   "aiVersion": "0.4.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "OakAndAsh",
+     "rating": 33.94,
+     "uncertainty": 1.51
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0126",
+   "date": "2026-12-23T18:48:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 1574,
+   "aiVersion": "0.4.0",
+   "aiSlots": 3,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Vargr",
+     "rating": 40.56,
+     "uncertainty": 4.39
+    },
+    {
+     "name": "Ironclad_IE",
+     "rating": 26.16,
+     "uncertainty": 1.8
+    },
+    {
+     "name": "Brannagh",
+     "rating": 15.08,
+     "uncertainty": 2.65
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0125",
+   "date": "2026-12-23T19:05:00Z",
+   "map": "Tempest Dry 1.2",
+   "durationSec": 1874,
+   "aiVersion": "0.4.0",
+   "aiSlots": 3,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Fennec",
+     "rating": 37.03,
+     "uncertainty": 3.02
+    },
+    {
+     "name": "Brannagh",
+     "rating": 14.58,
+     "uncertainty": 2.3
+    },
+    {
+     "name": "TankMommy",
+     "rating": 20.95,
+     "uncertainty": 3.76
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0124",
+   "date": "2026-12-23T20:56:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 2327,
+   "aiVersion": "0.4.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Ironclad_IE",
+     "rating": 25.7,
+     "uncertainty": 3.24
+    },
+    {
+     "name": "Hexfire",
+     "rating": 14.96,
+     "uncertainty": 3.07
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0123",
+   "date": "2026-12-23T21:47:00Z",
+   "map": "All That Glitters v2.2",
+   "durationSec": 2423,
+   "aiVersion": "0.4.0",
+   "aiSlots": 3,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Brannagh",
+     "rating": 14.87,
+     "uncertainty": 2.12
+    },
+    {
+     "name": "QuietStorm",
+     "rating": 15.43,
+     "uncertainty": 2.29
+    },
+    {
+     "name": "sunnyside",
+     "rating": 14.15,
+     "uncertainty": 4.2
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0128",
+   "date": "2026-12-24T18:01:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 2661,
+   "aiVersion": "0.4.0",
+   "aiSlots": 2,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "NorthWind",
+     "rating": 21.19,
+     "uncertainty": 3.6
+    },
+    {
+     "name": "Vargr",
+     "rating": 40.98,
+     "uncertainty": 3.26
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0127",
+   "date": "2026-12-24T18:27:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 951,
+   "aiVersion": "0.4.0",
+   "aiSlots": 3,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "zeroflux",
+     "rating": 23.75,
+     "uncertainty": 2.7
+    },
+    {
+     "name": "OakAndAsh",
+     "rating": 34.34,
+     "uncertainty": 3.87
+    },
+    {
+     "name": "mossyrock",
+     "rating": 14.09,
+     "uncertainty": 3.58
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0129",
+   "date": "2026-12-25T20:40:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 2538,
+   "aiVersion": "0.4.0",
+   "aiSlots": 3,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Ironclad_IE",
+     "rating": 26.39,
+     "uncertainty": 3.64
+    },
+    {
+     "name": "TankMommy",
+     "rating": 21.36,
+     "uncertainty": 3.39
+    },
+    {
+     "name": "sunnyside",
+     "rating": 13.97,
+     "uncertainty": 2.25
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0131",
+   "date": "2026-12-25T21:03:00Z",
+   "map": "Tempest Dry 1.2",
+   "durationSec": 1718,
+   "aiVersion": "0.4.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Kestrel_7",
+     "rating": 16.2,
+     "uncertainty": 3.06
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0130",
+   "date": "2026-12-25T21:58:00Z",
+   "map": "Throne v8",
+   "durationSec": 2243,
+   "aiVersion": "0.4.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Hexfire",
+     "rating": 15.35,
+     "uncertainty": 3.83
+    },
+    {
+     "name": "NorthWind",
+     "rating": 21.6,
+     "uncertainty": 2.67
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0132",
+   "date": "2026-12-26T21:32:00Z",
+   "map": "Tempest Dry 1.2",
+   "durationSec": 2771,
+   "aiVersion": "0.4.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "lowgroundpete",
+     "rating": 11.36,
+     "uncertainty": 2.13
+    },
+    {
+     "name": "calibrator",
+     "rating": 18.29,
+     "uncertainty": 3.55
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0133",
+   "date": "2026-12-27T18:03:00Z",
+   "map": "All That Glitters v2.2",
+   "durationSec": 2342,
+   "aiVersion": "0.4.0",
+   "aiSlots": 3,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 15.1,
+     "uncertainty": 3.24
+    },
+    {
+     "name": "Kestrel_7",
+     "rating": 16.62,
+     "uncertainty": 1.83
+    },
+    {
+     "name": "mossyrock",
+     "rating": 14.26,
+     "uncertainty": 2.41
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0135",
+   "date": "2026-12-27T21:23:00Z",
+   "map": "Altair Crossing v4.1",
+   "durationSec": 2817,
+   "aiVersion": "0.4.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 15.43,
+     "uncertainty": 4.49
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0134",
+   "date": "2026-12-27T21:57:00Z",
+   "map": "Throne v8",
+   "durationSec": 1691,
+   "aiVersion": "0.4.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Ironclad_IE",
+     "rating": 26.69,
+     "uncertainty": 2.91
+    },
+    {
+     "name": "pewpewlazer",
+     "rating": 23.1,
+     "uncertainty": 3.19
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0136",
+   "date": "2026-12-28T19:04:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 2872,
+   "aiVersion": "0.4.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 15.91,
+     "uncertainty": 1.51
+    },
+    {
+     "name": "Ironclad_IE",
+     "rating": 26.9,
+     "uncertainty": 3.67
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0139",
+   "date": "2026-12-28T19:15:00Z",
+   "map": "Red Comet Remake 1.8",
+   "durationSec": 1484,
+   "aiVersion": "0.4.0",
+   "aiSlots": 2,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "QuietStorm",
+     "rating": 15.74,
+     "uncertainty": 4.06
+    },
+    {
+     "name": "NorthWind",
+     "rating": 21.29,
+     "uncertainty": 2.06
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0137",
+   "date": "2026-12-28T20:04:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 1249,
+   "aiVersion": "0.4.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Ironclad_IE",
+     "rating": 26.89,
+     "uncertainty": 3.48
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0138",
+   "date": "2026-12-28T21:31:00Z",
+   "map": "Hellas Basin v1.4",
+   "durationSec": 2229,
+   "aiVersion": "0.4.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "zeroflux",
+     "rating": 23.86,
+     "uncertainty": 3.85
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0140",
+   "date": "2026-12-29T18:42:00Z",
+   "map": "Hellas Basin v1.4",
+   "durationSec": 1270,
+   "aiVersion": "0.4.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "lowgroundpete",
+     "rating": 11.51,
+     "uncertainty": 3.51
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0142",
+   "date": "2026-12-29T20:03:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 2912,
+   "aiVersion": "0.4.0",
+   "aiSlots": 2,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Ironclad_IE",
+     "rating": 26.91,
+     "uncertainty": 2.24
+    },
+    {
+     "name": "Vargr",
+     "rating": 40.71,
+     "uncertainty": 1.99
+    }
+   ],
+   "source": "sample"
+  },
+  {
+   "id": "sample0141",
+   "date": "2026-12-29T21:09:00Z",
+   "map": "Comet Catcher Redux v3.1",
+   "durationSec": 1379,
+   "aiVersion": "0.4.0",
+   "aiSlots": 1,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "calibrator",
+     "rating": 18.65,
+     "uncertainty": 3.17
+    }
+   ],
+   "source": "sample"
+  }
+ ]
+}

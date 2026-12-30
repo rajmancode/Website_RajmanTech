@@ -1,0 +1,118 @@
+/* babariq stats page: RajmanTech Gaming colours on top of the main site style. */
+.bar {
+  --gold: #e8c46a;
+  --gold-2: #b8893a;
+  --win: #34d399;
+  --loss: #f87171;
+  background: #0c1117;
+}
+.bar .site-header { background: rgba(12, 17, 23, 0.85); }
+.bar .gold { color: var(--gold); }
+.bar a:not(.btn):not(.brand) { color: var(--gold); }
+.bar-nav a { color: var(--ink-2); }
+.bar-nav a:hover { color: var(--gold); }
+
+.bar-hero {
+  padding: clamp(40px, 6vw, 72px) 0 36px;
+  background:
+    radial-gradient(800px 420px at 90% 0%, rgba(234, 88, 12, 0.14), transparent 65%),
+    radial-gradient(700px 400px at 0% 100%, rgba(232, 196, 106, 0.07), transparent 70%);
+}
+.bar-eyebrow { color: var(--gold); font-weight: 600; margin-bottom: 10px; }
+.bar-hero h1 { font-size: clamp(40px, 6vw, 64px); color: #fff; }
+.bar-hero .lede { margin-top: 12px; }
+.bar-updated { color: var(--ink-3); font-size: 14px; margin-top: 10px; }
+.sample-note {
+  margin-top: 18px; padding: 12px 16px; border-radius: 10px; max-width: 760px;
+  background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.35); color: #fde7b0; font-size: 15px;
+}
+.load-error { color: #fca5a5; }
+
+.kpis { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; margin-top: 30px; }
+.kpi { background: #121a21; border: 1px solid rgba(232, 196, 106, 0.16); border-radius: 12px; padding: 16px 18px; }
+.kpi .k { color: var(--ink-2); font-size: 14px; }
+.kpi .v { font: 700 30px/1.1 var(--font-head); color: #fff; margin-top: 6px; }
+.kpi .s { color: var(--ink-3); font-size: 13px; margin-top: 4px; }
+.kpi.big { background: linear-gradient(160deg, rgba(232, 196, 106, 0.16), #121a21 70%); border-color: rgba(232, 196, 106, 0.4); }
+.kpi.big .v { color: var(--gold); font-size: 40px; }
+
+.filterbar {
+  position: sticky; top: 68px; z-index: 20;
+  background: rgba(12, 17, 23, 0.92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  border-block: 1px solid var(--line);
+}
+.filter-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding-block: 10px; }
+.filter-inner label { display: flex; align-items: center; gap: 8px; color: var(--ink-2); font-size: 14px; }
+.filter-inner select, .table-tools input {
+  font: 500 15px/1.2 var(--font-body); color: var(--ink); background: #070a0d;
+  border: 1px solid var(--line-2); border-radius: 8px; padding: 9px 10px; min-height: 40px;
+}
+.filter-inner select:focus, .table-tools input:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(232, 196, 106, 0.2); }
+.filter-count { margin-left: auto; color: var(--ink-3); font-size: 14px; }
+
+.bar-sec { padding: clamp(44px, 6vw, 72px) 0 0; }
+.bar-sec h2 { font-size: clamp(26px, 3vw, 34px); color: #fff; }
+.bar-sec .section-sub { font-size: 16px; max-width: 900px; margin-bottom: 20px; }
+.bar-sec .section-sub b { color: var(--ink); font-weight: 600; }
+
+.chart-card { position: relative; background: #0f151b; border: 1px solid var(--line); border-radius: 14px; padding: 12px 8px 4px; }
+#chart { width: 100%; display: block; touch-action: pan-y; }
+#chart .grid { stroke: rgba(169, 184, 201, 0.1); }
+#chart .axis { fill: var(--ink-3); font: 12px var(--font-body); }
+#chart .band { fill: rgba(232, 196, 106, 0.13); }
+#chart .line { fill: none; stroke: var(--gold); stroke-width: 2.5; stroke-linejoin: round; }
+#chart .vline { stroke: rgba(45, 212, 191, 0.55); stroke-dasharray: 4 4; }
+#chart .vlabel { fill: var(--teal); font: 600 12px var(--font-body); }
+#chart .sel { fill: rgba(255, 255, 255, 0.04); }
+#chart .dot { fill: var(--gold); stroke: #0c1117; stroke-width: 2; }
+.chart-tip {
+  position: absolute; width: 220px; pointer-events: none;
+  background: #070a0d; border: 1px solid rgba(232, 196, 106, 0.4); border-radius: 10px; padding: 10px 12px;
+  font-size: 13px; line-height: 1.45; color: var(--ink); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+.chart-tip .win, .res.win, .up { color: var(--win); }
+.chart-tip .loss, .res.loss, .down { color: var(--loss); }
+.res.unknown { color: var(--ink-3); }
+
+.table-tools { margin-bottom: 12px; }
+.table-tools input { width: min(320px, 100%); }
+.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: #0f151b; }
+table.data { width: 100%; border-collapse: collapse; font-size: 15px; }
+table.data th, table.data td { padding: 11px 14px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
+table.data tbody tr:last-child td { border-bottom: 0; }
+table.data tbody tr:hover td { background: rgba(255, 255, 255, 0.025); }
+table.data .num { text-align: right; font-variant-numeric: tabular-nums; }
+table.data th { position: sticky; top: 0; background: #131b23; }
+table.data th button {
+  all: unset; cursor: pointer; color: var(--ink-2); font: 600 13px/1.2 var(--font-body);
+  min-height: 24px; display: inline-flex; align-items: center;
+}
+table.data th button:hover, table.data th button[aria-sort="ascending"], table.data th button[aria-sort="descending"] { color: var(--gold); }
+table.data th button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 4px; }
+table.data td.empty { text-align: center; color: var(--ink-3); padding: 28px; }
+.notes { display: inline-block; white-space: normal; min-width: 260px; max-width: 460px; color: var(--ink-2); font-size: 14px; }
+.muted { color: var(--ink-3); font-size: 13px; }
+.few { color: var(--amber); margin-left: 2px; }
+.pbar { display: inline-block; width: 64px; height: 7px; border-radius: 4px; background: rgba(255, 255, 255, 0.08); margin-right: 8px; vertical-align: middle; overflow: hidden; }
+.pbar > span { display: block; height: 100%; background: var(--gold); border-radius: 4px; }
+.pbar.h > span { background: var(--teal); }
+.more { margin-top: 14px; }
+
+.how { padding-bottom: clamp(56px, 7vw, 88px); }
+.how-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 32px; margin-top: 18px; }
+.how-grid p { color: var(--ink-2); font-size: 15px; }
+.how-grid b { color: var(--ink); }
+.bar .site-footer .copy { max-width: 420px; }
+
+@media (max-width: 1100px) { .kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 720px) {
+  .bar-nav { display: none; }
+  .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kpi .v { font-size: 24px; }
+  .kpi.big { grid-column: 1 / -1; }
+  .filterbar { position: static; }
+  .filter-count { margin-left: 0; width: 100%; }
+  .how-grid { grid-template-columns: 1fr; }
+  table.data { font-size: 14px; }
+  table.data th, table.data td { padding: 10px 12px; }
+}

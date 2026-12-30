@@ -86,3 +86,38 @@ download later, publish a release on GitHub and add
 to that app's `links` in `apps.js`.
 
 Clicking a card opens the app's own page, `app.html#<id>` (built from `about`, `more`, `needs`, `screenshots` and `models` in `apps.js`).
+
+## babariq stats (Beyond All Reason AI)
+
+`bar-ai/` is a separate page with babariq's record against human players: rating over time, win % and expected win %, maps, versions with what changed, every player's current and expected rating, and recent games. It's linked from the Gaming section on the home page and from the Gaming page.
+
+The page works everything out from three files in `bar-ai/data/`:
+
+| File | What |
+|---|---|
+| `games.json` | Every game babariq played against humans (written by the updater) |
+| `versions.json` | Each babariq version, when it was first played, and your notes on what changed |
+| `config.json` | The AI's name as it appears in games (`aiNames`), the page title and extra replay folders |
+
+The data in there now is **sample data**, marked on the page. The first real import replaces it.
+
+### Updating it every day
+
+The updater reads Beyond All Reason's replay files (`.sdfz`) on the PC that hosts the games, finds the ones where babariq played against humans, and adds any new ones. It reads the map, the players and their ratings, the winner, and babariq's version straight from each replay. It needs only Python 3, with nothing extra to install.
+
+```bash
+py tools/bar-ai/update.py
+```
+
+- It looks in the usual BAR replay folders. If yours is elsewhere, add it to `demoFolders` in `config.json`, or pass `--demos "D:/Games/Beyond-All-Reason/data/demos"`.
+- `--version-note "Better anti-air"` adds a note to the newest version's changelog. You can also edit `versions.json` by hand.
+- `--dry-run` shows what would be added without changing anything.
+- `--git` commits and pushes the new data, so the website picks it up.
+
+The version comes from babariq's own version setting (the `version` in its AI info), so give each release a new version number and it's tracked automatically.
+
+To run it daily on Windows, create a task in Task Scheduler that runs `py C:\path\to\Website_RajmanTech\tools\bar-ai\update.py --git`. On Linux, add a cron line:
+
+```
+30 6 * * * cd /path/to/Website_RajmanTech && python3 tools/bar-ai/update.py --git
+```
