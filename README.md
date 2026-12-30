@@ -89,29 +89,30 @@ Clicking a card opens the app's own page, `app.html#<id>` (built from `about`, `
 
 ## Barbariq stats (Beyond All Reason AI)
 
-`bar-ai/` is a separate page with Barbariq's record against people: win % over time, its record against people and against the Barbarian AI, maps, versions, everyone who has played it and recent games. Once ratings are imported it also shows Barbariq's rating, expected win %, and each player's current and expected rating. It's linked from the Gaming section on the home page and from the Gaming page.
+`bar-ai/` is a separate page with Barbariq's record against people: its rating over time, win % and expected win %, its record against the Barbarian AI, maps, every version with its changelog, everyone who has played it with their current and expected rating, and recent games. It's linked from the Gaming section on the home page and from the Gaming page.
 
 The page works everything out from three files in `bar-ai/data/`:
 
 | File | What |
 |---|---|
 | `games.json` | Every match, written by the two scripts below |
-| `versions.json` | Notes on what changed in each Barbariq version (optional) |
+| `versions.json` | Barbariq's changelog, copied from QarbarianAI's `versions.json` |
 | `config.json` | The AI's names as they appear in games (`aiNames`), the page title, extra replay folders, and the 5-minute rule |
 
 Counted games follow the QarbarianAI rules: a match needs a winner and at least 5 minutes of game time. Matches against the Barbarian AI are shown for comparison but kept out of the ratings and the player table.
 
 ### Updating it
 
-**From match_data.py (what's on the page now).** After `E:/QarbarianAI/tools/match_data.py` has run, copy its matches into the website:
+**Every day.** Run `python E:/QarbarianAI/tools/match_data.py`, then copy its matches, ratings, versions and changelog into the website and push:
 
 ```bash
 py tools/bar-ai/import_match_data.py "E:/QarbarianAI/<folder>/matches.json"
+git add bar-ai/data && git commit -m "Barbariq stats" && git push
 ```
 
-`matches.json` has no ratings and no Barbariq version, so those columns stay empty for these games.
+A new Barbariq release goes through `python E:/QarbarianAI/tools/release.py 0.13.0 "What changed."`; the next import brings the new version and its note to the page. Versions marked ≈ on the page were worked out from the install date (games in server rooms don't record the AI's version).
 
-**From the replays (adds ratings and versions).** `tools/bar-ai/update.py` reads the replay files (`.sdfz`) in `%LOCALAPPDATA%/Programs/Beyond-All-Reason/data/demos` and takes the map, every player's rating, Barbariq's version, the winner and the length straight from each replay. A game already imported from `matches.json` is replaced by the fuller one from its replay. It needs only Python 3.
+**From the replays instead (optional).** `tools/bar-ai/update.py` reads the replay files (`.sdfz`) in `%LOCALAPPDATA%/Programs/Beyond-All-Reason/data/demos` and takes the map, every player's rating, Barbariq's version, the winner and the length straight from each replay. A game already imported from `matches.json` is replaced by the fuller one from its replay. It needs only Python 3.
 
 ```bash
 py tools/bar-ai/update.py --git

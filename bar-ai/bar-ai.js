@@ -60,10 +60,12 @@
 
   // The rating one player would need for their results against Barbariq to match the prediction.
   function expectedRating(entries) {
-    const wins = entries.reduce((t, e) => t + e.won, 0);
-    const target = ((wins + 0.5) / (entries.length + 1)) * entries.length;
+    // Damped: two extra games at the predicted result, so one surprise in an 8 v 8 doesn't run away.
+    const n = entries.length, wins = entries.reduce((t, e) => t + e.won, 0);
+    const pBar = entries.reduce((t, e) => t + winProb(side(e.mates.concat([e.me])), e.aiSide).p, 0) / n;
+    const target = ((wins + 2 * pBar) / (n + 2)) * n;
     const expWins = (r) => entries.reduce((t, e) => t + winProb(side(e.mates.concat([{ mu: r, s2: e.me.s2 }])), e.aiSide).p, 0);
-    let lo = -20, hi = 80;
+    let lo = 0, hi = 60;
     for (let i = 0; i < 50; i++) { const mid = (lo + hi) / 2; if (expWins(mid) < target) lo = mid; else hi = mid; }
     return (lo + hi) / 2;
   }
@@ -80,11 +82,11 @@
     const games = (gd.games || []).slice().sort((a, b) => a.date.localeCompare(b.date));
     const { ai, n } = rate(games);
     RATED = n > 0; CURRENT = ai;
-    const seen = [...new Set(games.map((g) => g.aiVersion || "unknown"))];
+    const seen = [...new Set((vd.versions || []).map((v) => v.version).concat(games.map((g) => g.aiVersion || "unknown")))];
     const notes = new Map((vd.versions || []).map((v) => [v.version, v]));
     const versions = seen.map((v) => ({
       version: v,
-      firstSeen: (notes.get(v) || {}).firstSeen || games.find((g) => (g.aiVersion || "unknown") === v).date,
+      firstSeen: (notes.get(v) || {}).firstSeen || (games.find((g) => (g.aiVersion || "unknown") === v) || {}).date || "",
       notes: (notes.get(v) || {}).notes || "",
     })).sort((a, b) => a.firstSeen.localeCompare(b.firstSeen));
 
@@ -114,7 +116,7 @@
       renderChart(games, versions, gs);
       renderPlayers(gs, cfg.minGamesForPlayerTable || 1);
       renderMaps(gs);
-      renderVersions(gs, versions);
+      renderVersions(gs, versions, state);
       renderGames(gs, shown, name);
     }
     ["f-version", "f-period", "f-against"].forEach((id) => $(id).addEventListener("change", (e) => {
@@ -296,7 +298,7 @@
       { k: "expp", t: "Expected win %", num: true, f: (r) => pct(r.expp) },
       { k: "diff", t: "Vs expected", num: true, f: (r) => `<span class="${diffCls(r.diff)}">${signPct(r.diff)}</span>` },
       { k: "rating", t: "Current rating", num: true, f: (r) => r1(r.rating) },
-      { k: "expr", t: "Expected rating", num: true, f: (r) => r1(r.expr) + (ok(r.expr) && r.few ? '<span class="few" title="Fewer than 3 counted games">*</span>' : "") },
+      { k: "expr", t: "Expected rating", num: true, f: (r) => (r.expr >= 59.9 ? "60+" : r.expr <= 0.1 ? "0" : r1(r.expr)) + (ok(r.expr) && r.few ? '<span class="few" title="Fewer than 3 counted games">*</span>' : "") },
       { k: "aiwin", t: "Barbariq's time to win", num: true, f: (r) => mins(r.aiwin), h: "Median game time of Barbariq's wins against this player" },
       { k: "notcounted", t: "Not counted", num: true, h: "Not finished or under 5 minutes" },
     ], playerRows.filter((r) => !q || r.name.toLowerCase().includes(q)), "wins", true, q || allPlayers ? Infinity : 25);
@@ -332,7 +334,7 @@
   }
 
   // ---------- versions ----------
-  function renderVersions(gs, versions) {
+  function renderVersions(gs, versions, state0) {
     const rows = versions.map((v) => {
       const vg = gs.filter((g) => (g.aiVersion || "unknown") === v.version);
       const r = record(vg);
@@ -345,10 +347,10 @@
         change: RATED && peopleVg.length ? peopleVg[peopleVg.length - 1].post.mu - peopleVg[0].pre.mu : null,
         med: r.medWin, notes: v.notes,
       };
-    }).filter((r) => r.games);
+    }).filter((r) => r.games || state0.version === "all");
     table($("t-versions"), [
       { k: "version", t: "Version", f: (r) => `<b>${esc(verName(r.version))}</b>` },
-      { k: "since", t: "First played", f: (r) => esc(day(r.since)) },
+      { k: "since", t: "Released", f: (r) => (r.since ? esc(day(r.since)) : "–") },
       { k: "games", t: "Games", num: true },
       { k: "wins", t: "Won–lost", num: true, f: (r) => `${r.wins}–${r.losses}` },
       { k: "winp", t: "Win %", num: true, f: (r) => bar(r.winp) },
@@ -379,7 +381,7 @@
       { k: "result", t: "Result", f: (r) => `<span class="res ${r.result}">${RESULT[r.result] || r.result}</span>` },
       { k: "pAI", t: "Barbariq chance", num: true, f: (r) => pct(r.pAI) },
       { k: "change", t: "Rating", num: true, f: (r) => `<span class="${r.change > 0 ? "up" : r.change < 0 ? "down" : ""}">${sign(r.change)}</span>` },
-      { k: "version", t: "Version", f: (r) => esc(verName(r.version)) },
+      { k: "version", t: "Version", f: (r) => esc(verName(r.version)) + (r.g.versionSource === "install date" ? ' <span class="few" title="Worked out from what was installed at the time; the replay doesn\'t name the version">≈</span>' : "") },
       { k: "dur", t: "Length", num: true, f: (r) => mins(r.dur) },
     ], rows, "date");
     $("more-games").hidden = gs.length <= shown;

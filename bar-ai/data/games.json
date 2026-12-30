@@ -5,7 +5,9 @@
    "date": "2026-12-24T22:42:29Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.1.0",
+   "versionSource": "replay",
+   "gameId": "d59f2d6bb973a036bd778aa6a0fd236d",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -52,7 +54,9 @@
    "date": "2026-12-24T23:00:34Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "12a42d6bbb9e4367ccb3498b54189dac",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -99,7 +103,9 @@
    "date": "2026-12-25T01:34:10Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 4338,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "12c82d6b30bb17da9d27851fb077da6f",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -146,7 +152,9 @@
    "date": "2026-12-25T02:01:40Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 3870,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "84ce2d6b1a6c2cc21f478b3fdbbd0f3c",
    "aiSlots": 8,
    "result": "loss",
    "teammates": [],
@@ -193,7 +201,9 @@
    "date": "2026-12-25T02:15:48Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 3030,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "d4d12d6bc584a8ad3ad323aeac24192e",
    "aiSlots": 8,
    "result": "loss",
    "teammates": [],
@@ -240,7 +250,9 @@
    "date": "2026-12-25T02:27:07Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "7bd42d6b848eefde509fe14f61547f23",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -287,7 +299,9 @@
    "date": "2026-12-25T09:02:13Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "15312e6b6420134df676a8af37ffabfb",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -334,7 +348,9 @@
    "date": "2026-12-25T09:44:42Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 4074,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "0a3b2e6bbdeb9e457bc1b22075a3f6be",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -381,7 +397,9 @@
    "date": "2026-12-25T10:11:33Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 3354,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "55412e6b4100b566c9c5c20256e25ae8",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -428,7 +446,9 @@
    "date": "2026-12-25T10:44:14Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "fe482e6be18fb4c6863560ed1bb7c6e6",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -475,7 +495,9 @@
    "date": "2026-12-25T11:03:48Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "944d2e6b52d703ca45116aade68deff1",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -522,7 +544,9 @@
    "date": "2026-12-25T11:16:27Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "8b502e6bdc3087ac0f3721d80ad06d01",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -569,7 +593,9 @@
    "date": "2026-12-25T11:34:24Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 882,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "c0542e6be57ca02304106c41cad386bf",
    "aiSlots": 8,
    "result": "loss",
    "teammates": [],
@@ -616,7 +642,9 @@
    "date": "2026-12-25T11:51:44Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "d0582e6b7254e23500b5103924275bf4",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -663,7 +691,9 @@
    "date": "2026-12-25T14:27:42Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "5e7d2e6b76db1300bd1f4b381454e3f5",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -710,7 +740,9 @@
    "date": "2026-12-25T15:53:26Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "76912e6b169a7db6dc2a2938fe4ed640",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -757,7 +789,9 @@
    "date": "2026-12-25T17:17:18Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "1ea52e6b9437a54855061ff163669466",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -804,7 +838,9 @@
    "date": "2026-12-25T18:19:39Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "bbb32e6b10b2683879fd4e9c7c5847b5",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -851,7 +887,9 @@
    "date": "2026-12-25T19:34:05Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "2dc52e6bcb7ab67a20f75132c83ade8a",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -898,7 +936,9 @@
    "date": "2026-12-25T20:12:42Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 3036,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "39ce2e6bc494a8e60da1aadf18e60e88",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -945,7 +985,9 @@
    "date": "2026-12-25T21:00:14Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 3552,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "5ed92e6b51e7b31961e1334eff690b7f",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -992,7 +1034,9 @@
    "date": "2026-12-25T22:16:54Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "56eb2e6bee1ab7c68f220775f8eaf7fa",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -1039,7 +1083,9 @@
    "date": "2026-12-25T23:03:49Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 3738,
-   "aiVersion": "unknown",
+   "aiVersion": "0.2.0",
+   "versionSource": "install date",
+   "gameId": "55f62e6b99a5dee7010374e20158e458",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -1086,7 +1132,9 @@
    "date": "2026-12-26T00:03:24Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 4086,
-   "aiVersion": "unknown",
+   "aiVersion": "0.3.0",
+   "versionSource": "install date",
+   "gameId": "4c042f6bca1936a7ec05cf9a7adf9c2d",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -1133,7 +1181,9 @@
    "date": "2026-12-26T10:20:04Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 3846,
-   "aiVersion": "unknown",
+   "aiVersion": "0.4.0",
+   "versionSource": "install date",
+   "gameId": "d4942f6bdb38c29eb3e344c01760de51",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -1180,7 +1230,9 @@
    "date": "2026-12-26T11:10:35Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 3126,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "aba02f6bc38164c7c80ad453534d37c3",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -1227,7 +1279,9 @@
    "date": "2026-12-26T11:37:01Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 2484,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "dda62f6b30750f84fb966c4dbe3688d3",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -1274,7 +1328,9 @@
    "date": "2026-12-26T12:10:24Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 2820,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "b0ae2f6bf9c8a3c3faf54b007f693b51",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -1321,7 +1377,9 @@
    "date": "2026-12-26T12:26:04Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 2610,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "5cb22f6b0deb0597683cdb534325b2c3",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -1368,7 +1426,9 @@
    "date": "2026-12-26T13:30:13Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 2232,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "65c12f6b7b4903d9972fec6f388fa0a8",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -1415,7 +1475,9 @@
    "date": "2026-12-26T13:44:54Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 2310,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "d6c42f6bc83fc5acd36c458e8db7b98d",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -1462,7 +1524,9 @@
    "date": "2026-12-26T13:55:51Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 2298,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "67c72f6b791c844b3549ac9ac6ccdcae",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -1509,7 +1573,9 @@
    "date": "2026-12-26T14:16:03Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 2004,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "23cc2f6b0f48ef54a6e6a686c1197335",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -1556,7 +1622,9 @@
    "date": "2026-12-26T14:36:10Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 1902,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "dad02f6bca6c78bfa21ddb81ffcb1cb0",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -1603,7 +1671,9 @@
    "date": "2026-12-26T15:18:49Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 2058,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "d9da2f6b4ef288be090719ed63853cfd",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -1650,7 +1720,9 @@
    "date": "2026-12-26T15:48:44Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "dce12f6be2b815f58b82034777c904bb",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -1697,7 +1769,9 @@
    "date": "2026-12-26T16:15:49Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "35e82f6bff00fc17eb7f9d261763c550",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -1744,7 +1818,9 @@
    "date": "2026-12-26T16:53:47Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 2442,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "1bf12f6b6cbc1362d6e1981af5442354",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -1791,7 +1867,9 @@
    "date": "2026-12-26T17:48:23Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "e7fd2f6bbc55a99caefa4f0cdab6b6e6",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -1838,50 +1916,52 @@
    "date": "2026-12-26T18:41:03Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 1902,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "3e0a306bb40b4b06ef702160aec6948e",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "Champy",
-     "rating": null,
-     "uncertainty": null
+     "rating": 3.55,
+     "uncertainty": 6.92
     },
     {
      "name": "Copacetic",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.41,
+     "uncertainty": 4.81
     },
     {
      "name": "Flyingdragon",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "NoobsLivesMatter",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "PitViperSCV",
-     "rating": null,
-     "uncertainty": null
+     "rating": 9.67,
+     "uncertainty": 4.93
     },
     {
      "name": "lodschi",
-     "rating": null,
-     "uncertainty": null
+     "rating": 11.74,
+     "uncertainty": 3.09
+    },
+    {
+     "name": "NoobsLivesMatter",
+     "rating": 16.74,
+     "uncertainty": 3.96
     },
     {
      "name": "notox",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.67,
+     "uncertainty": 8.33
     },
     {
      "name": "oversize",
-     "rating": null,
-     "uncertainty": null
+     "rating": 12.47,
+     "uncertainty": 3.48
+    },
+    {
+     "name": "PitViperSCV",
+     "rating": 11.23,
+     "uncertainty": 5.1
     }
    ],
    "vs": "people",
@@ -1893,7 +1973,9 @@
    "date": "2026-12-26T19:25:09Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 3438,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "9514306b1b733c61bd038712ef6ef615",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -1940,7 +2022,9 @@
    "date": "2026-12-26T20:24:18Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "7222306be50025cd1cfa43cb23741f1f",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -1987,7 +2071,9 @@
    "date": "2026-12-26T21:07:25Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 2304,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "8c2c306b7010560c1539968b50761e01",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -2034,7 +2120,9 @@
    "date": "2026-12-26T21:35:51Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "3733306bf1335eeac97e67b7cb336103",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -2081,50 +2169,52 @@
    "date": "2026-12-26T23:14:28Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "534a306b981081ea33bdbd1b77c9d1f9",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
    "opponents": [
     {
-     "name": "Darth_Sexist",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Dive",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "LastCommander",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Rhinehard",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Swordfishplays",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "TrollHardGoPro",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
      "name": "[V]ic",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.35,
+     "uncertainty": 6.9
     },
     {
      "name": "_Zeros_",
-     "rating": null,
-     "uncertainty": null
+     "rating": 14.44,
+     "uncertainty": 3.22
+    },
+    {
+     "name": "Darth_Sexist",
+     "rating": 15.1,
+     "uncertainty": 3.86
+    },
+    {
+     "name": "Dive",
+     "rating": 16.9,
+     "uncertainty": 4.36
+    },
+    {
+     "name": "LastCommander",
+     "rating": 23.99,
+     "uncertainty": 4.16
+    },
+    {
+     "name": "Rhinehard",
+     "rating": 27.43,
+     "uncertainty": 4.97
+    },
+    {
+     "name": "Swordfishplays",
+     "rating": 18.66,
+     "uncertainty": 2.81
+    },
+    {
+     "name": "TrollHardGoPro",
+     "rating": 37.83,
+     "uncertainty": 2.55
     }
    ],
    "vs": "people",
@@ -2136,50 +2226,52 @@
    "date": "2026-12-26T23:19:47Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 2070,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "924b306bdbc717dad540d9069b93de47",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "Darth_Sexist",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Dive",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "MasterKizur32[AI]",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Rhinehard",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
      "name": "[V]ic",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.35,
+     "uncertainty": 6.9
     },
     {
      "name": "_Zeros_",
-     "rating": null,
-     "uncertainty": null
+     "rating": 14.44,
+     "uncertainty": 3.22
+    },
+    {
+     "name": "Darth_Sexist",
+     "rating": 15.1,
+     "uncertainty": 3.86
+    },
+    {
+     "name": "Dive",
+     "rating": 16.9,
+     "uncertainty": 4.36
+    },
+    {
+     "name": "MasterKizur32[AI]",
+     "rating": 13.18,
+     "uncertainty": 6.48
     },
     {
      "name": "quejour",
-     "rating": null,
-     "uncertainty": null
+     "rating": 29.76,
+     "uncertainty": 2.7
+    },
+    {
+     "name": "Rhinehard",
+     "rating": 27.43,
+     "uncertainty": 4.97
     },
     {
      "name": "sorakibr",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.67,
+     "uncertainty": 8.33
     }
    ],
    "vs": "people",
@@ -2191,50 +2283,52 @@
    "date": "2026-12-27T00:01:03Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 2184,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "3f55306b681347289a013ab8c1f6b54e",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "Abnorma1",
-     "rating": null,
-     "uncertainty": null
+     "rating": 23.09,
+     "uncertainty": 6.36
     },
     {
      "name": "Bearded_Glizzy",
-     "rating": null,
-     "uncertainty": null
+     "rating": 11.29,
+     "uncertainty": 5.83
     },
     {
      "name": "Big_Cheese",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Rhinehard",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Tach",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Zedsan",
-     "rating": null,
-     "uncertainty": null
+     "rating": 12.81,
+     "uncertainty": 7.83
     },
     {
      "name": "gluejay",
-     "rating": null,
-     "uncertainty": null
+     "rating": 14.94,
+     "uncertainty": 5.2
+    },
+    {
+     "name": "Rhinehard",
+     "rating": 27.43,
+     "uncertainty": 4.97
     },
     {
      "name": "sorakibr",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "Tach",
+     "rating": 12.64,
+     "uncertainty": 4.13
+    },
+    {
+     "name": "Zedsan",
+     "rating": 18.29,
+     "uncertainty": 8.2
     }
    ],
    "vs": "people",
@@ -2246,7 +2340,9 @@
    "date": "2026-12-27T00:41:51Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "cf5e306b97a6f5362a00a7849b28d7ef",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -2293,7 +2389,9 @@
    "date": "2026-12-27T00:57:33Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "7d62306b8485cd5564dc7e94dbdfc0eb",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -2340,7 +2438,9 @@
    "date": "2026-12-27T01:12:49Z",
    "map": "Bismuth Valley v2.4.1",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "1166306b2471c4a55f33c8ce78cd1cea",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -2387,7 +2487,9 @@
    "date": "2026-12-27T01:36:10Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "8a6b306b38c1f8d25224164ced38e661",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -2434,7 +2536,9 @@
    "date": "2026-12-27T01:41:14Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 1704,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "ba6c306b18832b4bb4be6529bf91645e",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -2481,7 +2585,9 @@
    "date": "2026-12-27T01:53:01Z",
    "map": "Delta Siege Dry v5.7.1",
    "durationSec": 2784,
-   "aiVersion": "unknown",
+   "aiVersion": "0.5.0",
+   "versionSource": "install date",
+   "gameId": "7d6f306b885fdd5c95b0e08ab223dfe1",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -2528,7 +2634,9 @@
    "date": "2026-12-27T13:01:50Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.6.0",
+   "versionSource": "install date",
+   "gameId": "3e0c316bf2bcef8a278bbd94654677d6",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -2575,7 +2683,9 @@
    "date": "2026-12-27T13:18:26Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.6.0",
+   "versionSource": "install date",
+   "gameId": "2210316b8a298b553377870aeccbf2ef",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -2622,7 +2732,9 @@
    "date": "2026-12-27T13:55:30Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.7.0",
+   "versionSource": "install date",
+   "gameId": "d218316bfc338232454e24d56dc538bf",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -2669,50 +2781,52 @@
    "date": "2026-12-27T14:41:00Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 1866,
-   "aiVersion": "unknown",
+   "aiVersion": "0.7.0",
+   "versionSource": "install date",
+   "gameId": "7c23316bd9e1e84208e82a0e06bae1eb",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "JAKEtheMONARCH",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.91,
+     "uncertainty": 3.44
     },
     {
      "name": "LUKE97",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Ricochet_Master",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Si_mpl",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Wildcardalpha",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.67,
+     "uncertainty": 8.33
     },
     {
      "name": "namamome",
-     "rating": null,
-     "uncertainty": null
+     "rating": 20.82,
+     "uncertainty": 5.54
     },
     {
      "name": "quejour",
-     "rating": null,
-     "uncertainty": null
+     "rating": 29.76,
+     "uncertainty": 2.7
+    },
+    {
+     "name": "Ricochet_Master",
+     "rating": 10.05,
+     "uncertainty": 3.4
+    },
+    {
+     "name": "Si_mpl",
+     "rating": 13.86,
+     "uncertainty": 4.85
     },
     {
      "name": "timisan",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.08,
+     "uncertainty": 6.06
+    },
+    {
+     "name": "Wildcardalpha",
+     "rating": 8.59,
+     "uncertainty": 7.55
     }
    ],
    "vs": "people",
@@ -2724,50 +2838,52 @@
    "date": "2026-12-27T15:22:32Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.7.0",
+   "versionSource": "install date",
+   "gameId": "372d316b75c29ec53d331c006d08832a",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
    "opponents": [
     {
      "name": "Gallay",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.52,
+     "uncertainty": 7.51
     },
     {
      "name": "JAKEtheMONARCH",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.91,
+     "uncertainty": 3.44
     },
     {
      "name": "Leszek12191",
-     "rating": null,
-     "uncertainty": null
+     "rating": 10.35,
+     "uncertainty": 5.5
     },
     {
      "name": "Notes_of_the_Archive",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.02,
+     "uncertainty": 7.96
     },
     {
      "name": "RSV4RF",
-     "rating": null,
-     "uncertainty": null
+     "rating": 12.8,
+     "uncertainty": 4.67
     },
     {
      "name": "Si_mpl",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.86,
+     "uncertainty": 4.85
     },
     {
      "name": "W1CKEDD",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.15,
+     "uncertainty": 5.64
     },
     {
      "name": "Wildcardalpha",
-     "rating": null,
-     "uncertainty": null
+     "rating": 8.59,
+     "uncertainty": 7.55
     }
    ],
    "vs": "people",
@@ -2779,50 +2895,52 @@
    "date": "2026-12-27T15:26:06Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 1650,
-   "aiVersion": "unknown",
+   "aiVersion": "0.7.0",
+   "versionSource": "install date",
+   "gameId": "0e2e316b548388d339967f504a3079d6",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "JAKEtheMONARCH",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.91,
+     "uncertainty": 3.44
     },
     {
      "name": "Leszek12191",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "RSV4RF",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Si_mpl",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "W1CKEDD",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "WanderingStranger",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Wildcardalpha",
-     "rating": null,
-     "uncertainty": null
+     "rating": 10.35,
+     "uncertainty": 5.5
     },
     {
      "name": "papy_panda",
-     "rating": null,
-     "uncertainty": null
+     "rating": 3.69,
+     "uncertainty": 3.38
+    },
+    {
+     "name": "RSV4RF",
+     "rating": 12.8,
+     "uncertainty": 4.67
+    },
+    {
+     "name": "Si_mpl",
+     "rating": 13.86,
+     "uncertainty": 4.85
+    },
+    {
+     "name": "W1CKEDD",
+     "rating": 13.15,
+     "uncertainty": 5.64
+    },
+    {
+     "name": "WanderingStranger",
+     "rating": 18.41,
+     "uncertainty": 4.38
+    },
+    {
+     "name": "Wildcardalpha",
+     "rating": 8.59,
+     "uncertainty": 7.55
     }
    ],
    "vs": "people",
@@ -2834,50 +2952,52 @@
    "date": "2026-12-27T15:57:27Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 3564,
-   "aiVersion": "unknown",
+   "aiVersion": "0.7.0",
+   "versionSource": "install date",
+   "gameId": "6635316b84e71f43cd6ced947d9b080c",
    "aiSlots": 8,
    "result": "loss",
    "teammates": [],
    "opponents": [
     {
+     "name": "[FEAR]JijiDu95",
+     "rating": 27.05,
+     "uncertainty": 3.06
+    },
+    {
      "name": "AirborneC1501",
-     "rating": null,
-     "uncertainty": null
+     "rating": 9.37,
+     "uncertainty": 4.28
     },
     {
      "name": "LD_Peg",
-     "rating": null,
-     "uncertainty": null
+     "rating": 7.51,
+     "uncertainty": 7.37
     },
     {
      "name": "Leszek12191",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "RSV4RF",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Si_mpl",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Wildcardalpha",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "[FEAR]JijiDu95",
-     "rating": null,
-     "uncertainty": null
+     "rating": 10.35,
+     "uncertainty": 5.5
     },
     {
      "name": "papy_panda",
-     "rating": null,
-     "uncertainty": null
+     "rating": 3.69,
+     "uncertainty": 3.38
+    },
+    {
+     "name": "RSV4RF",
+     "rating": 12.8,
+     "uncertainty": 4.67
+    },
+    {
+     "name": "Si_mpl",
+     "rating": 13.86,
+     "uncertainty": 4.85
+    },
+    {
+     "name": "Wildcardalpha",
+     "rating": 8.59,
+     "uncertainty": 7.55
     }
    ],
    "vs": "people",
@@ -2889,7 +3009,9 @@
    "date": "2026-12-27T18:07:52Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.7.0",
+   "versionSource": "install date",
+   "gameId": "f853316b73e46eea0dbec8a564db15c9",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -2936,7 +3058,9 @@
    "date": "2026-12-27T19:15:44Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 2094,
-   "aiVersion": "unknown",
+   "aiVersion": "0.8.0",
+   "versionSource": "install date",
+   "gameId": "e063316b28e1bbcc4cd6cb815c3ff1ec",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -2983,50 +3107,52 @@
    "date": "2026-12-27T20:18:45Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 1620,
-   "aiVersion": "unknown",
+   "aiVersion": "0.8.0",
+   "versionSource": "install date",
+   "gameId": "a572316bb8b04fa3eaa2deae1739a63f",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
+     "name": "[NEEF]Sukael",
+     "rating": 31.19,
+     "uncertainty": 4.06
+    },
+    {
      "name": "Arei",
-     "rating": null,
-     "uncertainty": null
+     "rating": 18.46,
+     "uncertainty": 6.67
     },
     {
      "name": "ErikaMustermannn",
-     "rating": null,
-     "uncertainty": null
+     "rating": 5.08,
+     "uncertainty": 6.06
     },
     {
      "name": "Flyingdragon",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Leszek12191",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Skullhead",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Zorga",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "[NEEF]Sukael",
-     "rating": null,
-     "uncertainty": null
+     "rating": 9.67,
+     "uncertainty": 4.93
     },
     {
      "name": "jt1233",
-     "rating": null,
-     "uncertainty": null
+     "rating": 18.97,
+     "uncertainty": 7.52
+    },
+    {
+     "name": "Leszek12191",
+     "rating": 10.35,
+     "uncertainty": 5.5
+    },
+    {
+     "name": "Skullhead",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "Zorga",
+     "rating": 4.55,
+     "uncertainty": 3.84
     }
    ],
    "vs": "people",
@@ -3038,50 +3164,52 @@
    "date": "2026-12-27T20:50:32Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 1560,
-   "aiVersion": "unknown",
+   "aiVersion": "0.8.0",
+   "versionSource": "install date",
+   "gameId": "187a316b87463c36dcf2d8f759d09c60",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
    "opponents": [
     {
+     "name": "[NEEF]Sukael",
+     "rating": 31.19,
+     "uncertainty": 4.06
+    },
+    {
      "name": "Arei",
-     "rating": null,
-     "uncertainty": null
+     "rating": 18.46,
+     "uncertainty": 6.67
     },
     {
      "name": "Crpl_Blues",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.18,
+     "uncertainty": 5.0
     },
     {
      "name": "ErikaMustermannn",
-     "rating": null,
-     "uncertainty": null
+     "rating": 5.08,
+     "uncertainty": 6.06
     },
     {
      "name": "Flyingdragon",
-     "rating": null,
-     "uncertainty": null
+     "rating": 9.67,
+     "uncertainty": 4.93
     },
     {
      "name": "Kanenas",
-     "rating": null,
-     "uncertainty": null
+     "rating": 6.56,
+     "uncertainty": 5.0
     },
     {
      "name": "Lorotor",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.67,
+     "uncertainty": 8.33
     },
     {
      "name": "Zorga",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "[NEEF]Sukael",
-     "rating": null,
-     "uncertainty": null
+     "rating": 4.55,
+     "uncertainty": 3.84
     }
    ],
    "vs": "people",
@@ -3093,50 +3221,52 @@
    "date": "2026-12-27T21:20:32Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 1710,
-   "aiVersion": "unknown",
+   "aiVersion": "0.8.0",
+   "versionSource": "install date",
+   "gameId": "2081316b0d69e93ea5887b4665450c22",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
+     "name": "brazys",
+     "rating": 11.73,
+     "uncertainty": 3.11
+    },
+    {
      "name": "Exltlum",
-     "rating": null,
-     "uncertainty": null
+     "rating": 11.83,
+     "uncertainty": 6.79
     },
     {
      "name": "Flyingdragon",
-     "rating": null,
-     "uncertainty": null
+     "rating": 9.67,
+     "uncertainty": 4.93
     },
     {
      "name": "JossKM",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Mooldi",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Visage",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Zorga",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "brazys",
-     "rating": null,
-     "uncertainty": null
+     "rating": 18.04,
+     "uncertainty": 4.72
     },
     {
      "name": "justdvl",
-     "rating": null,
-     "uncertainty": null
+     "rating": 17.29,
+     "uncertainty": 5.94
+    },
+    {
+     "name": "Mooldi",
+     "rating": 6.35,
+     "uncertainty": 5.12
+    },
+    {
+     "name": "Visage",
+     "rating": 19.09,
+     "uncertainty": 3.63
+    },
+    {
+     "name": "Zorga",
+     "rating": 4.55,
+     "uncertainty": 3.84
     }
    ],
    "vs": "people",
@@ -3148,50 +3278,52 @@
    "date": "2026-12-27T22:09:31Z",
    "map": "Bismuth Valley v2.4.1",
    "durationSec": 2082,
-   "aiVersion": "unknown",
+   "aiVersion": "0.8.0",
+   "versionSource": "install date",
+   "gameId": "9b8c316bd718fb34f051914648da8107",
    "aiSlots": 8,
    "result": "loss",
    "teammates": [],
    "opponents": [
     {
      "name": "AcidGirl",
-     "rating": null,
-     "uncertainty": null
+     "rating": 19.08,
+     "uncertainty": 4.45
     },
     {
      "name": "CMA311",
-     "rating": null,
-     "uncertainty": null
+     "rating": 15.77,
+     "uncertainty": 7.79
     },
     {
      "name": "Frydac",
-     "rating": null,
-     "uncertainty": null
+     "rating": 25.29,
+     "uncertainty": 5.0
     },
     {
      "name": "Imperium_Of_Men",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Kicurek",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Lord_LeoZ",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Unit_05",
-     "rating": null,
-     "uncertainty": null
+     "rating": 12.08,
+     "uncertainty": 6.6
     },
     {
      "name": "iwillshowu",
-     "rating": null,
-     "uncertainty": null
+     "rating": 17.48,
+     "uncertainty": 6.3
+    },
+    {
+     "name": "Kicurek",
+     "rating": 15.78,
+     "uncertainty": 4.51
+    },
+    {
+     "name": "Lord_LeoZ",
+     "rating": 3.62,
+     "uncertainty": 5.8
+    },
+    {
+     "name": "Unit_05",
+     "rating": 16.67,
+     "uncertainty": 8.33
     }
    ],
    "vs": "people",
@@ -3203,7 +3335,9 @@
    "date": "2026-12-28T11:13:47Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 1944,
-   "aiVersion": "unknown",
+   "aiVersion": "0.8.0",
+   "versionSource": "install date",
+   "gameId": "6b44326bb4aba8dbe2554eee10a78ee7",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -3250,7 +3384,9 @@
    "date": "2026-12-28T13:35:11Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 1854,
-   "aiVersion": "unknown",
+   "aiVersion": "0.8.0",
+   "versionSource": "install date",
+   "gameId": "8f65326bd09af377b34f0f87f3334587",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
@@ -3297,50 +3433,52 @@
    "date": "2026-12-28T14:05:42Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 1212,
-   "aiVersion": "unknown",
+   "aiVersion": "0.9.0",
+   "versionSource": "install date",
+   "gameId": "b66c326bcf08dab7ba9ec1f402ea5894",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "Brucey557",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "BuCuo",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "DeadlyDale",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Goofslayer",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Poupoune67",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
      "name": "[Cookie]limchuanzhe",
-     "rating": null,
-     "uncertainty": null
+     "rating": 20.07,
+     "uncertainty": 2.88
     },
     {
      "name": "[FEAR]JijiDu95",
-     "rating": null,
-     "uncertainty": null
+     "rating": 26.82,
+     "uncertainty": 3.05
+    },
+    {
+     "name": "Brucey557",
+     "rating": 27.1,
+     "uncertainty": 2.73
+    },
+    {
+     "name": "BuCuo",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "DeadlyDale",
+     "rating": 10.37,
+     "uncertainty": 4.8
+    },
+    {
+     "name": "Goofslayer",
+     "rating": 11.94,
+     "uncertainty": 5.41
     },
     {
      "name": "notimetowaste",
-     "rating": null,
-     "uncertainty": null
+     "rating": 29.44,
+     "uncertainty": 4.16
+    },
+    {
+     "name": "Poupoune67",
+     "rating": 18.29,
+     "uncertainty": 8.21
     }
    ],
    "vs": "people",
@@ -3352,50 +3490,52 @@
    "date": "2026-12-28T14:34:09Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 1752,
-   "aiVersion": "unknown",
+   "aiVersion": "0.9.0",
+   "versionSource": "install date",
+   "gameId": "6173326b1de89934e0055b9d8075ea4e",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "Bodyguard78",
-     "rating": null,
-     "uncertainty": null
+     "rating": 3.06,
+     "uncertainty": 4.97
     },
     {
      "name": "DeadlyDale",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "MasterKizur32[AI]",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Miserable_Bastard",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Polarknight",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "RonnyPickering",
-     "rating": null,
-     "uncertainty": null
+     "rating": 10.37,
+     "uncertainty": 4.8
     },
     {
      "name": "gyk250",
-     "rating": null,
-     "uncertainty": null
+     "rating": 21.03,
+     "uncertainty": 4.52
+    },
+    {
+     "name": "MasterKizur32[AI]",
+     "rating": 13.18,
+     "uncertainty": 6.48
+    },
+    {
+     "name": "Miserable_Bastard",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "Polarknight",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "RonnyPickering",
+     "rating": 17.68,
+     "uncertainty": 4.98
     },
     {
      "name": "terraforma",
-     "rating": null,
-     "uncertainty": null
+     "rating": 5.24,
+     "uncertainty": 3.83
     }
    ],
    "vs": "people",
@@ -3407,50 +3547,52 @@
    "date": "2026-12-28T15:06:04Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 1476,
-   "aiVersion": "unknown",
+   "aiVersion": "0.9.0",
+   "versionSource": "install date",
+   "gameId": "dc7a326bcbd653cc7124ff78f2134a15",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "Exltlum",
-     "rating": null,
-     "uncertainty": null
+     "rating": 11.83,
+     "uncertainty": 6.79
     },
     {
      "name": "Megasoma",
-     "rating": null,
-     "uncertainty": null
+     "rating": 27.03,
+     "uncertainty": 2.78
     },
     {
      "name": "Miserable_Bastard",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.67,
+     "uncertainty": 8.33
     },
     {
      "name": "Polarknight",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "RonnyPickering",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.67,
+     "uncertainty": 8.33
     },
     {
      "name": "rezigrene",
-     "rating": null,
-     "uncertainty": null
+     "rating": 10.18,
+     "uncertainty": 5.05
+    },
+    {
+     "name": "RonnyPickering",
+     "rating": 17.68,
+     "uncertainty": 4.98
     },
     {
      "name": "sebas2334",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.67,
+     "uncertainty": 8.33
     },
     {
      "name": "terraforma",
-     "rating": null,
-     "uncertainty": null
+     "rating": 5.24,
+     "uncertainty": 3.83
     }
    ],
    "vs": "people",
@@ -3462,50 +3604,52 @@
    "date": "2026-12-28T15:39:09Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 1290,
-   "aiVersion": "unknown",
+   "aiVersion": "0.9.0",
+   "versionSource": "install date",
+   "gameId": "9c82326b6e620d96c7c4dad340afc56b",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "FERO",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Nisseball",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "StanleyBigNuts",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "TheOperative",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
      "name": "echoo",
-     "rating": null,
-     "uncertainty": null
+     "rating": 6.53,
+     "uncertainty": 3.47
     },
     {
      "name": "evilknievel",
-     "rating": null,
-     "uncertainty": null
+     "rating": 2.08,
+     "uncertainty": 3.97
+    },
+    {
+     "name": "FERO",
+     "rating": 8.61,
+     "uncertainty": 4.58
     },
     {
      "name": "karamsande",
-     "rating": null,
-     "uncertainty": null
+     "rating": 9.96,
+     "uncertainty": 4.61
+    },
+    {
+     "name": "Nisseball",
+     "rating": 8.09,
+     "uncertainty": 3.43
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": 4.3,
+     "uncertainty": 4.25
+    },
+    {
+     "name": "TheOperative",
+     "rating": 16.67,
+     "uncertainty": 8.33
     },
     {
      "name": "yohanan3391",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.35,
+     "uncertainty": 2.89
     }
    ],
    "vs": "people",
@@ -3517,50 +3661,52 @@
    "date": "2026-12-28T16:04:35Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 1632,
-   "aiVersion": "unknown",
+   "aiVersion": "0.9.0",
+   "versionSource": "install date",
+   "gameId": "9388326bd4c3375ae88d7c5fba3a489c",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "FERO",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Megasoma",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Nisseball",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Ricochet_Master",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "StanleyBigNuts",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "TheOperative",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
      "name": "echoo",
-     "rating": null,
-     "uncertainty": null
+     "rating": 6.53,
+     "uncertainty": 3.47
+    },
+    {
+     "name": "FERO",
+     "rating": 8.61,
+     "uncertainty": 4.58
     },
     {
      "name": "karamsande",
-     "rating": null,
-     "uncertainty": null
+     "rating": 9.96,
+     "uncertainty": 4.61
+    },
+    {
+     "name": "Megasoma",
+     "rating": 27.33,
+     "uncertainty": 2.78
+    },
+    {
+     "name": "Nisseball",
+     "rating": 8.09,
+     "uncertainty": 3.43
+    },
+    {
+     "name": "Ricochet_Master",
+     "rating": 10.62,
+     "uncertainty": 3.4
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": 4.3,
+     "uncertainty": 4.25
+    },
+    {
+     "name": "TheOperative",
+     "rating": 16.67,
+     "uncertainty": 8.33
     }
    ],
    "vs": "people",
@@ -3572,50 +3718,52 @@
    "date": "2026-12-28T16:41:47Z",
    "map": "Baryon Tar Lake v1.1",
    "durationSec": 2100,
-   "aiVersion": "unknown",
+   "aiVersion": "0.9.0",
+   "versionSource": "install date",
+   "gameId": "4b91326ba185ce58175df99aae36f5fc",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "JAKEtheMONARCH",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Krzyn8",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Miserable_Bastard",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "NasiLemak",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "StanleyBigNuts",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
      "name": "cyster",
-     "rating": null,
-     "uncertainty": null
+     "rating": 17.69,
+     "uncertainty": 8.22
     },
     {
      "name": "echoo",
-     "rating": null,
-     "uncertainty": null
+     "rating": 6.53,
+     "uncertainty": 3.47
+    },
+    {
+     "name": "JAKEtheMONARCH",
+     "rating": 13.91,
+     "uncertainty": 3.44
     },
     {
      "name": "k9oN",
-     "rating": null,
-     "uncertainty": null
+     "rating": 5.79,
+     "uncertainty": 3.44
+    },
+    {
+     "name": "Krzyn8",
+     "rating": 7.02,
+     "uncertainty": 7.5
+    },
+    {
+     "name": "Miserable_Bastard",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "NasiLemak",
+     "rating": 23.09,
+     "uncertainty": 3.64
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": 4.3,
+     "uncertainty": 4.25
     }
    ],
    "vs": "people",
@@ -3627,50 +3775,52 @@
    "date": "2026-12-28T17:33:41Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.9.0",
+   "versionSource": "install date",
+   "gameId": "749d326b9868ebc7cbe962949d538836",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
    "opponents": [
     {
      "name": "Hexanio",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.65,
+     "uncertainty": 7.04
     },
     {
      "name": "Leszek12191",
-     "rating": null,
-     "uncertainty": null
+     "rating": 10.35,
+     "uncertainty": 5.5
     },
     {
      "name": "Olezha1",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Ragesapien",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "StanleyBigNuts",
-     "rating": null,
-     "uncertainty": null
+     "rating": 21.09,
+     "uncertainty": 6.9
     },
     {
      "name": "papy_panda",
-     "rating": null,
-     "uncertainty": null
+     "rating": 3.69,
+     "uncertainty": 3.38
+    },
+    {
+     "name": "Ragesapien",
+     "rating": 14.86,
+     "uncertainty": 8.21
     },
     {
      "name": "ss123",
-     "rating": null,
-     "uncertainty": null
+     "rating": 15.07,
+     "uncertainty": 7.94
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": 4.3,
+     "uncertainty": 4.25
     },
     {
      "name": "unum_magnus_rufus",
-     "rating": null,
-     "uncertainty": null
+     "rating": 11.8,
+     "uncertainty": 3.69
     }
    ],
    "vs": "people",
@@ -3682,50 +3832,52 @@
    "date": "2026-12-28T17:35:04Z",
    "map": "All That Glitters v2.2.3",
    "durationSec": 2196,
-   "aiVersion": "unknown",
+   "aiVersion": "0.9.0",
+   "versionSource": "install date",
+   "gameId": "c89d326b4a46af1f64a76b9edeb58926",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "Hexanio",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.65,
+     "uncertainty": 7.04
     },
     {
      "name": "Leszek12191",
-     "rating": null,
-     "uncertainty": null
+     "rating": 10.35,
+     "uncertainty": 5.5
     },
     {
      "name": "Olezha1",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Ragesapien",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "StanleyBigNuts",
-     "rating": null,
-     "uncertainty": null
+     "rating": 21.09,
+     "uncertainty": 6.9
     },
     {
      "name": "papy_panda",
-     "rating": null,
-     "uncertainty": null
+     "rating": 3.69,
+     "uncertainty": 3.38
+    },
+    {
+     "name": "Ragesapien",
+     "rating": 14.86,
+     "uncertainty": 8.21
     },
     {
      "name": "ss123",
-     "rating": null,
-     "uncertainty": null
+     "rating": 15.07,
+     "uncertainty": 7.94
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": 4.3,
+     "uncertainty": 4.25
     },
     {
      "name": "unum_magnus_rufus",
-     "rating": null,
-     "uncertainty": null
+     "rating": 11.8,
+     "uncertainty": 3.69
     }
    ],
    "vs": "people",
@@ -3737,50 +3889,52 @@
    "date": "2026-12-28T18:17:53Z",
    "map": "Coastlines_Dry_V2.2.1",
    "durationSec": 156,
-   "aiVersion": "unknown",
+   "aiVersion": "0.9.0",
+   "versionSource": "install date",
+   "gameId": "d1a7326b6fd5395b4776e48ab8eff5f1",
    "aiSlots": 8,
    "result": "short",
    "teammates": [],
    "opponents": [
     {
+     "name": "[KAMI]",
+     "rating": 11.02,
+     "uncertainty": 6.75
+    },
+    {
      "name": "Hexanio",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.65,
+     "uncertainty": 7.04
     },
     {
      "name": "Olezha1",
-     "rating": null,
-     "uncertainty": null
+     "rating": 21.09,
+     "uncertainty": 6.9
     },
     {
      "name": "Seljuin",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "StanleyBigNuts",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "THE_ALPHA_GOD",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "[KAMI]",
-     "rating": null,
-     "uncertainty": null
+     "rating": 20.51,
+     "uncertainty": 4.98
     },
     {
      "name": "ss123",
-     "rating": null,
-     "uncertainty": null
+     "rating": 15.07,
+     "uncertainty": 7.94
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": 4.3,
+     "uncertainty": 4.25
+    },
+    {
+     "name": "THE_ALPHA_GOD",
+     "rating": 6.21,
+     "uncertainty": 5.56
     },
     {
      "name": "unum_magnus_rufus",
-     "rating": null,
-     "uncertainty": null
+     "rating": 11.8,
+     "uncertainty": 3.69
     }
    ],
    "vs": "people",
@@ -3792,50 +3946,52 @@
    "date": "2026-12-28T18:23:20Z",
    "map": "Proving Grounds v1.0",
    "durationSec": 3192,
-   "aiVersion": "unknown",
+   "aiVersion": "0.9.0",
+   "versionSource": "install date",
+   "gameId": "0fa9326b353e9485e049462f3c8a7553",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
+     "name": "[KAMI]",
+     "rating": 11.02,
+     "uncertainty": 6.75
+    },
+    {
      "name": "Aaren",
-     "rating": null,
-     "uncertainty": null
+     "rating": 0.0,
+     "uncertainty": 5.84
     },
     {
      "name": "Hexanio",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.65,
+     "uncertainty": 7.04
     },
     {
      "name": "Seljuin",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "StanleyBigNuts",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "THE_ALPHA_GOD",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "[KAMI]",
-     "rating": null,
-     "uncertainty": null
+     "rating": 20.51,
+     "uncertainty": 4.98
     },
     {
      "name": "ss123",
-     "rating": null,
-     "uncertainty": null
+     "rating": 15.07,
+     "uncertainty": 7.94
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": 4.3,
+     "uncertainty": 4.25
+    },
+    {
+     "name": "THE_ALPHA_GOD",
+     "rating": 6.21,
+     "uncertainty": 5.56
     },
     {
      "name": "unum_magnus_rufus",
-     "rating": null,
-     "uncertainty": null
+     "rating": 11.8,
+     "uncertainty": 3.69
     }
    ],
    "vs": "people",
@@ -3847,50 +4003,52 @@
    "date": "2026-12-28T19:24:42Z",
    "map": "Bismuth Valley v2.4.1",
    "durationSec": 1476,
-   "aiVersion": "unknown",
+   "aiVersion": "0.9.0",
+   "versionSource": "install date",
+   "gameId": "79b7326bb0cad60789a00e09359e0fe7",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "Aaren",
-     "rating": null,
-     "uncertainty": null
+     "rating": 0.0,
+     "uncertainty": 5.84
     },
     {
      "name": "Exltlum",
-     "rating": null,
-     "uncertainty": null
+     "rating": 11.83,
+     "uncertainty": 6.79
     },
     {
      "name": "Hexanio",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.65,
+     "uncertainty": 7.04
     },
     {
      "name": "Nusscreme",
-     "rating": null,
-     "uncertainty": null
+     "rating": 12.94,
+     "uncertainty": 4.35
     },
     {
      "name": "Overset",
-     "rating": null,
-     "uncertainty": null
+     "rating": 11.13,
+     "uncertainty": 7.22
     },
     {
      "name": "StanleyBigNuts",
-     "rating": null,
-     "uncertainty": null
+     "rating": 4.3,
+     "uncertainty": 4.25
     },
     {
      "name": "StealthJediPro",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.18,
+     "uncertainty": 7.28
     },
     {
      "name": "THE_ALPHA_GOD",
-     "rating": null,
-     "uncertainty": null
+     "rating": 6.21,
+     "uncertainty": 5.56
     }
    ],
    "vs": "people",
@@ -3902,7 +4060,9 @@
    "date": "2026-12-28T23:15:31Z",
    "map": "Stronghold v5.0.1",
    "durationSec": 0,
-   "aiVersion": "unknown",
+   "aiVersion": "0.10.0",
+   "versionSource": "install date",
+   "gameId": "93ed326bccfeea772cd8568e3678ac77",
    "aiSlots": 8,
    "result": "unknown",
    "teammates": [],
@@ -3949,50 +4109,52 @@
    "date": "2026-12-29T09:54:31Z",
    "map": "Rosetta 1.4.4",
    "durationSec": 930,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "5883336b1a3642bf2b3b2adbf8e33c5c",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "Amoronix",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.27,
+     "uncertainty": 6.09
     },
     {
      "name": "CharoSArKhanOS",
-     "rating": null,
-     "uncertainty": null
+     "rating": 18.17,
+     "uncertainty": 5.0
     },
     {
      "name": "Doxylamine",
-     "rating": null,
-     "uncertainty": null
+     "rating": 2.88,
+     "uncertainty": 6.04
     },
     {
      "name": "Go_Ten",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.67,
+     "uncertainty": 8.33
     },
     {
      "name": "LuKashS69",
-     "rating": null,
-     "uncertainty": null
+     "rating": 11.63,
+     "uncertainty": 4.45
     },
     {
      "name": "MagicWalrus",
-     "rating": null,
-     "uncertainty": null
+     "rating": 3.04,
+     "uncertainty": 4.85
     },
     {
      "name": "Novemberkiller",
-     "rating": null,
-     "uncertainty": null
+     "rating": 19.65,
+     "uncertainty": 4.08
     },
     {
      "name": "pondlover",
-     "rating": null,
-     "uncertainty": null
+     "rating": 14.32,
+     "uncertainty": 3.32
     }
    ],
    "vs": "people",
@@ -4004,50 +4166,52 @@
    "date": "2026-12-29T10:20:20Z",
    "map": "Salt Reef 1.1",
    "durationSec": 1800,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "6489336b647b7dc17ccf1842ca15633a",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "Amoronix",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "CharoSArKhanOS",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Go_Ten",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "MagicWalrus",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "NoMore",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Novemberkiller",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Staatistics",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.27,
+     "uncertainty": 6.09
     },
     {
      "name": "ayoe",
-     "rating": null,
-     "uncertainty": null
+     "rating": 14.74,
+     "uncertainty": 3.68
+    },
+    {
+     "name": "CharoSArKhanOS",
+     "rating": 18.17,
+     "uncertainty": 5.0
+    },
+    {
+     "name": "Go_Ten",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "MagicWalrus",
+     "rating": 3.04,
+     "uncertainty": 4.85
+    },
+    {
+     "name": "NoMore",
+     "rating": 16.98,
+     "uncertainty": 7.58
+    },
+    {
+     "name": "Novemberkiller",
+     "rating": 19.65,
+     "uncertainty": 4.08
+    },
+    {
+     "name": "Staatistics",
+     "rating": 12.24,
+     "uncertainty": 7.51
     }
    ],
    "vs": "people",
@@ -4059,50 +4223,52 @@
    "date": "2026-12-29T11:06:15Z",
    "map": "Bismuth Valley v2.4.1",
    "durationSec": 1302,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "2794336b8ea7d65deaa699f264cdc4d8",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "FAJUK21",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Go_Ten",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "RelaxYouDoinFine",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Rupitox",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "StanleyBigNuts",
-     "rating": null,
-     "uncertainty": null
+     "rating": 3.76,
+     "uncertainty": 5.71
     },
     {
      "name": "fuy2",
-     "rating": null,
-     "uncertainty": null
+     "rating": 15.85,
+     "uncertainty": 5.71
+    },
+    {
+     "name": "Go_Ten",
+     "rating": 16.67,
+     "uncertainty": 8.33
     },
     {
      "name": "monster_dsd",
-     "rating": null,
-     "uncertainty": null
+     "rating": 8.91,
+     "uncertainty": 4.38
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": 15.9,
+     "uncertainty": 2.64
+    },
+    {
+     "name": "Rupitox",
+     "rating": 8.85,
+     "uncertainty": 6.93
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": 4.3,
+     "uncertainty": 4.25
     },
     {
      "name": "wen0010",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.84,
+     "uncertainty": 4.8
     }
    ],
    "vs": "people",
@@ -4114,50 +4280,52 @@
    "date": "2026-12-29T11:35:59Z",
    "map": "Swirly Rock v1.1",
    "durationSec": 2214,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "1f9b336bd74a2a88dfd5860c3b73d08a",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "Go_Ten",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Orgetorix",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "RelaxYouDoinFine",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Rupitox",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "StanleyBigNuts",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
      "name": "fuy2",
-     "rating": null,
-     "uncertainty": null
+     "rating": 15.85,
+     "uncertainty": 5.71
+    },
+    {
+     "name": "Go_Ten",
+     "rating": 16.67,
+     "uncertainty": 8.33
     },
     {
      "name": "monster_dsd",
-     "rating": null,
-     "uncertainty": null
+     "rating": 8.91,
+     "uncertainty": 4.38
+    },
+    {
+     "name": "Orgetorix",
+     "rating": 17.39,
+     "uncertainty": 3.02
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": 15.9,
+     "uncertainty": 2.64
+    },
+    {
+     "name": "Rupitox",
+     "rating": 8.85,
+     "uncertainty": 6.93
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": 4.3,
+     "uncertainty": 4.25
     },
     {
      "name": "theChiefSmith",
-     "rating": null,
-     "uncertainty": null
+     "rating": 21.36,
+     "uncertainty": 7.85
     }
    ],
    "vs": "people",
@@ -4169,50 +4337,52 @@
    "date": "2026-12-29T12:20:33Z",
    "map": "Ice Scream v2.5.2",
    "durationSec": 2010,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "91a5336bab5e108bdf18c4e95627cf06",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "EndlessAmbitions",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "QuasarNova",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "RelaxYouDoinFine",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "StanleyBigNuts",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Warhark",
-     "rating": null,
-     "uncertainty": null
+     "rating": 7.51,
+     "uncertainty": 6.13
     },
     {
      "name": "ihatemylife",
-     "rating": null,
-     "uncertainty": null
+     "rating": 8.73,
+     "uncertainty": 3.26
     },
     {
      "name": "monster_dsd",
-     "rating": null,
-     "uncertainty": null
+     "rating": 8.91,
+     "uncertainty": 4.38
+    },
+    {
+     "name": "QuasarNova",
+     "rating": 12.37,
+     "uncertainty": 6.44
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": 15.9,
+     "uncertainty": 2.64
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": 4.3,
+     "uncertainty": 4.25
     },
     {
      "name": "theChiefSmith",
-     "rating": null,
-     "uncertainty": null
+     "rating": 21.36,
+     "uncertainty": 7.85
+    },
+    {
+     "name": "Warhark",
+     "rating": 10.85,
+     "uncertainty": 6.06
     }
    ],
    "vs": "people",
@@ -4224,50 +4394,52 @@
    "date": "2026-12-29T12:59:33Z",
    "map": "Nuclear Winter Bar 1.4",
    "durationSec": 2316,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "b5ae336b596cd9e9b34b6c8229d7fb44",
    "aiSlots": 8,
    "result": "loss",
    "teammates": [],
    "opponents": [
     {
-     "name": "Go_Ten",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "JabberWock",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "RelaxYouDoinFine",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "StanleyBigNuts",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Warhark",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
      "name": "[BRP]kuroblitz",
-     "rating": null,
-     "uncertainty": null
+     "rating": 25.79,
+     "uncertainty": 3.23
     },
     {
      "name": "badsektor",
-     "rating": null,
-     "uncertainty": null
+     "rating": 15.1,
+     "uncertainty": 7.84
+    },
+    {
+     "name": "Go_Ten",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "JabberWock",
+     "rating": 21.09,
+     "uncertainty": 3.81
     },
     {
      "name": "kiwirose",
-     "rating": null,
-     "uncertainty": null
+     "rating": 19.85,
+     "uncertainty": 3.24
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": 15.9,
+     "uncertainty": 2.64
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": 4.3,
+     "uncertainty": 4.25
+    },
+    {
+     "name": "Warhark",
+     "rating": 10.85,
+     "uncertainty": 6.06
     }
    ],
    "vs": "people",
@@ -4279,50 +4451,52 @@
    "date": "2026-12-29T13:42:00Z",
    "map": "Scylla and Charybdis 1.1",
    "durationSec": 1542,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "a8b8336bea7cf79bb53ebea89a845134",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "RelaxYouDoinFine",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "StanleyBigNuts",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Warhark",
-     "rating": null,
-     "uncertainty": null
+     "name": "[BRP]kuroblitz",
+     "rating": 25.79,
+     "uncertainty": 3.23
     },
     {
      "name": "[BRP]WAFFLEMAKER",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "[BRP]kuroblitz",
-     "rating": null,
-     "uncertainty": null
+     "rating": 20.01,
+     "uncertainty": 4.22
     },
     {
      "name": "badsektor",
-     "rating": null,
-     "uncertainty": null
+     "rating": 15.1,
+     "uncertainty": 7.84
     },
     {
      "name": "kiwirose",
-     "rating": null,
-     "uncertainty": null
+     "rating": 19.85,
+     "uncertainty": 3.24
     },
     {
      "name": "raadyn",
-     "rating": null,
-     "uncertainty": null
+     "rating": 22.85,
+     "uncertainty": 4.58
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": 15.9,
+     "uncertainty": 2.64
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": 4.3,
+     "uncertainty": 4.25
+    },
+    {
+     "name": "Warhark",
+     "rating": 10.85,
+     "uncertainty": 6.06
     }
    ],
    "vs": "people",
@@ -4334,50 +4508,52 @@
    "date": "2026-12-29T14:14:19Z",
    "map": "Coastlines_Dry_V2.2.1",
    "durationSec": 2214,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "3bc0336b9521507bcb7f6c2846c8ab32",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "NoMore",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "RelaxYouDoinFine",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "StanleyBigNuts",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Warhark",
-     "rating": null,
-     "uncertainty": null
+     "name": "[BRP]kuroblitz",
+     "rating": 25.79,
+     "uncertainty": 3.23
     },
     {
      "name": "[BRP]WAFFLEMAKER",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "[BRP]kuroblitz",
-     "rating": null,
-     "uncertainty": null
+     "rating": 20.01,
+     "uncertainty": 4.22
     },
     {
      "name": "badsektor",
-     "rating": null,
-     "uncertainty": null
+     "rating": 15.1,
+     "uncertainty": 7.84
     },
     {
      "name": "kiwirose",
-     "rating": null,
-     "uncertainty": null
+     "rating": 19.85,
+     "uncertainty": 3.24
+    },
+    {
+     "name": "NoMore",
+     "rating": 16.98,
+     "uncertainty": 7.58
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": 15.9,
+     "uncertainty": 2.64
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": 4.3,
+     "uncertainty": 4.25
+    },
+    {
+     "name": "Warhark",
+     "rating": 10.85,
+     "uncertainty": 6.06
     }
    ],
    "vs": "people",
@@ -4389,50 +4565,52 @@
    "date": "2026-12-29T14:54:59Z",
    "map": "Hotlips Remake v3.2",
    "durationSec": 3366,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "c3c9336b681e1f3857376653f62ee04f",
    "aiSlots": 8,
    "result": "loss",
    "teammates": [],
    "opponents": [
     {
-     "name": "NoMore",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "RelaxYouDoinFine",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "StanleyBigNuts",
-     "rating": null,
-     "uncertainty": null
+     "name": "[BRP]kuroblitz",
+     "rating": 25.79,
+     "uncertainty": 3.23
     },
     {
      "name": "[BRP]WAFFLEMAKER",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "[BRP]kuroblitz",
-     "rating": null,
-     "uncertainty": null
+     "rating": 20.01,
+     "uncertainty": 4.22
     },
     {
      "name": "badsektor",
-     "rating": null,
-     "uncertainty": null
+     "rating": 15.1,
+     "uncertainty": 7.84
     },
     {
      "name": "kiwirose",
-     "rating": null,
-     "uncertainty": null
+     "rating": 19.85,
+     "uncertainty": 3.24
     },
     {
      "name": "moonfoxy",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "NoMore",
+     "rating": 16.98,
+     "uncertainty": 7.58
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": 15.9,
+     "uncertainty": 2.64
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": 4.3,
+     "uncertainty": 4.25
     }
    ],
    "vs": "people",
@@ -4444,50 +4622,52 @@
    "date": "2026-12-29T16:02:29Z",
    "map": "Cells 1.2",
    "durationSec": 1578,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "95d9336bb1b2970a33e2c2d9e7c684e7",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "Hexanio",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.65,
+     "uncertainty": 7.04
     },
     {
      "name": "RelaxYouDoinFine",
-     "rating": null,
-     "uncertainty": null
+     "rating": 15.9,
+     "uncertainty": 2.64
     },
     {
      "name": "SikesOut4U",
-     "rating": null,
-     "uncertainty": null
+     "rating": 9.69,
+     "uncertainty": 7.9
     },
     {
      "name": "StanleyBigNuts",
-     "rating": null,
-     "uncertainty": null
+     "rating": 4.3,
+     "uncertainty": 4.25
     },
     {
      "name": "VioletTusk",
-     "rating": null,
-     "uncertainty": null
+     "rating": 8.38,
+     "uncertainty": 5.19
     },
     {
      "name": "Warhark",
-     "rating": null,
-     "uncertainty": null
+     "rating": 10.85,
+     "uncertainty": 6.06
     },
     {
      "name": "Whiskeyjack1011",
-     "rating": null,
-     "uncertainty": null
+     "rating": 20.38,
+     "uncertainty": 4.89
     },
     {
      "name": "Zabka",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.37,
+     "uncertainty": 5.45
     }
    ],
    "vs": "people",
@@ -4499,50 +4679,52 @@
    "date": "2026-12-29T16:33:33Z",
    "map": "Thermal Shock v1.1",
    "durationSec": 60,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "dde0336b95cf2b5e100fef3f10360a07",
    "aiSlots": 8,
    "result": "short",
    "teammates": [],
    "opponents": [
     {
      "name": "Arei",
-     "rating": null,
-     "uncertainty": null
+     "rating": 18.46,
+     "uncertainty": 6.67
     },
     {
      "name": "Hexanio",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.65,
+     "uncertainty": 7.04
     },
     {
      "name": "Iajgreed",
-     "rating": null,
-     "uncertainty": null
+     "rating": 6.29,
+     "uncertainty": 4.79
     },
     {
      "name": "Krzyn8",
-     "rating": null,
-     "uncertainty": null
+     "rating": 3.0,
+     "uncertainty": 7.11
     },
     {
      "name": "RelaxYouDoinFine",
-     "rating": null,
-     "uncertainty": null
+     "rating": 15.9,
+     "uncertainty": 2.64
     },
     {
      "name": "Whiskeyjack1011",
-     "rating": null,
-     "uncertainty": null
+     "rating": 20.38,
+     "uncertainty": 4.89
     },
     {
      "name": "Yokitosama",
-     "rating": null,
-     "uncertainty": null
+     "rating": 20.17,
+     "uncertainty": 3.3
     },
     {
      "name": "Zabka",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.37,
+     "uncertainty": 5.45
     }
    ],
    "vs": "people",
@@ -4554,50 +4736,52 @@
    "date": "2026-12-29T16:37:52Z",
    "map": "Thermal Shock v1.1",
    "durationSec": 2814,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "e0e1336b0fa31b254d396e0da171aa7e",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "Arei",
-     "rating": null,
-     "uncertainty": null
+     "rating": 18.46,
+     "uncertainty": 6.67
     },
     {
      "name": "Hexanio",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.65,
+     "uncertainty": 7.04
     },
     {
      "name": "Iajgreed",
-     "rating": null,
-     "uncertainty": null
+     "rating": 6.29,
+     "uncertainty": 4.79
     },
     {
      "name": "PhantomEvo",
-     "rating": null,
-     "uncertainty": null
+     "rating": 5.35,
+     "uncertainty": 4.4
     },
     {
      "name": "RelaxYouDoinFine",
-     "rating": null,
-     "uncertainty": null
+     "rating": 15.9,
+     "uncertainty": 2.64
     },
     {
      "name": "Whiskeyjack1011",
-     "rating": null,
-     "uncertainty": null
+     "rating": 20.38,
+     "uncertainty": 4.89
     },
     {
      "name": "Yokitosama",
-     "rating": null,
-     "uncertainty": null
+     "rating": 20.17,
+     "uncertainty": 3.3
     },
     {
      "name": "Zabka",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.37,
+     "uncertainty": 5.45
     }
    ],
    "vs": "people",
@@ -4609,50 +4793,52 @@
    "date": "2026-12-29T17:30:03Z",
    "map": "Esker Creek 1.3",
    "durationSec": 1686,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "1bee336bd00cc32cbe9b5f94b1e97bf7",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "Arei",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Iajgreed",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Ratch99",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "ReaperofKnights",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "RelaxYouDoinFine",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Whiskeyjack1011",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Zabka",
-     "rating": null,
-     "uncertainty": null
+     "rating": 18.46,
+     "uncertainty": 6.67
     },
     {
      "name": "havefun",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.01,
+     "uncertainty": 5.0
+    },
+    {
+     "name": "Iajgreed",
+     "rating": 6.29,
+     "uncertainty": 4.79
+    },
+    {
+     "name": "Ratch99",
+     "rating": 15.46,
+     "uncertainty": 2.76
+    },
+    {
+     "name": "ReaperofKnights",
+     "rating": 12.42,
+     "uncertainty": 7.66
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": 15.9,
+     "uncertainty": 2.64
+    },
+    {
+     "name": "Whiskeyjack1011",
+     "rating": 20.38,
+     "uncertainty": 4.89
+    },
+    {
+     "name": "Zabka",
+     "rating": 16.37,
+     "uncertainty": 5.45
     }
    ],
    "vs": "people",
@@ -4664,50 +4850,52 @@
    "date": "2026-12-29T18:02:36Z",
    "map": "Hera Planum 0.9.2",
    "durationSec": 1362,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "bdf5336b1b3049010aef62b4708d2d24",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "Arei",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Iajgreed",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Leszek12191",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Ratch99",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "RelaxYouDoinFine",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Whiskeyjack1011",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Zabka",
-     "rating": null,
-     "uncertainty": null
+     "rating": 18.46,
+     "uncertainty": 6.67
     },
     {
      "name": "havefun",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.01,
+     "uncertainty": 5.0
+    },
+    {
+     "name": "Iajgreed",
+     "rating": 6.29,
+     "uncertainty": 4.79
+    },
+    {
+     "name": "Leszek12191",
+     "rating": 10.35,
+     "uncertainty": 5.5
+    },
+    {
+     "name": "Ratch99",
+     "rating": 15.46,
+     "uncertainty": 2.76
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": 15.9,
+     "uncertainty": 2.64
+    },
+    {
+     "name": "Whiskeyjack1011",
+     "rating": 20.38,
+     "uncertainty": 4.89
+    },
+    {
+     "name": "Zabka",
+     "rating": 16.37,
+     "uncertainty": 5.45
     }
    ],
    "vs": "people",
@@ -4719,50 +4907,52 @@
    "date": "2026-12-29T18:30:46Z",
    "map": "Proving Grounds v1.0",
    "durationSec": 1476,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "57fc336b9ecf623f3d4c1bd2ec895d25",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "Arei",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Hexanio",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Iajgreed",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Julesz",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "RelaxYouDoinFine",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "TheEnzo",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Whiskeyjack1011",
-     "rating": null,
-     "uncertainty": null
+     "rating": 18.46,
+     "uncertainty": 6.67
     },
     {
      "name": "havefun",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.01,
+     "uncertainty": 5.0
+    },
+    {
+     "name": "Hexanio",
+     "rating": 13.65,
+     "uncertainty": 7.04
+    },
+    {
+     "name": "Iajgreed",
+     "rating": 6.29,
+     "uncertainty": 4.79
+    },
+    {
+     "name": "Julesz",
+     "rating": 11.78,
+     "uncertainty": 7.68
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": 15.9,
+     "uncertainty": 2.64
+    },
+    {
+     "name": "TheEnzo",
+     "rating": 14.63,
+     "uncertainty": 7.73
+    },
+    {
+     "name": "Whiskeyjack1011",
+     "rating": 20.38,
+     "uncertainty": 4.89
     }
    ],
    "vs": "people",
@@ -4774,50 +4964,52 @@
    "date": "2026-12-29T18:59:16Z",
    "map": "Darkside v3.0",
    "durationSec": 1932,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "0503346b6c3eee2c4a90d63c7cf2759e",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "Arei",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Hexanio",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Julesz",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "RelaxYouDoinFine",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "TheEnzo",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Whiskeyjack1011",
-     "rating": null,
-     "uncertainty": null
+     "rating": 18.46,
+     "uncertainty": 6.67
     },
     {
      "name": "goodzilla",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.15,
+     "uncertainty": 7.38
     },
     {
      "name": "havefun",
-     "rating": null,
-     "uncertainty": null
+     "rating": 16.01,
+     "uncertainty": 5.0
+    },
+    {
+     "name": "Hexanio",
+     "rating": 13.65,
+     "uncertainty": 7.04
+    },
+    {
+     "name": "Julesz",
+     "rating": 11.78,
+     "uncertainty": 7.68
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": 15.9,
+     "uncertainty": 2.64
+    },
+    {
+     "name": "TheEnzo",
+     "rating": 14.63,
+     "uncertainty": 7.73
+    },
+    {
+     "name": "Whiskeyjack1011",
+     "rating": 20.38,
+     "uncertainty": 4.89
     }
    ],
    "vs": "people",
@@ -4829,50 +5021,52 @@
    "date": "2026-12-29T19:34:41Z",
    "map": "Baryon Tar Lake v1.1",
    "durationSec": 2232,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "510b346b81c7886aaf5db585b81941ae",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "Agent_V",
-     "rating": null,
-     "uncertainty": null
+     "rating": 20.37,
+     "uncertainty": 7.26
     },
     {
      "name": "Arei",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Hexanio",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "RelaxYouDoinFine",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "TheOperative",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Whiskeyjack1011",
-     "rating": null,
-     "uncertainty": null
+     "rating": 18.46,
+     "uncertainty": 6.67
     },
     {
      "name": "goodzilla",
-     "rating": null,
-     "uncertainty": null
+     "rating": 13.15,
+     "uncertainty": 7.38
+    },
+    {
+     "name": "Hexanio",
+     "rating": 13.65,
+     "uncertainty": 7.04
     },
     {
      "name": "quejour",
-     "rating": null,
-     "uncertainty": null
+     "rating": 29.76,
+     "uncertainty": 2.7
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": 15.9,
+     "uncertainty": 2.64
+    },
+    {
+     "name": "TheOperative",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "Whiskeyjack1011",
+     "rating": 20.38,
+     "uncertainty": 4.89
     }
    ],
    "vs": "people",
@@ -4884,50 +5078,52 @@
    "date": "2026-12-29T20:20:15Z",
    "map": "White Fire Remake 1.3",
    "durationSec": 2766,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "ff15346b53e8b599bfb0109aad4f2245",
    "aiSlots": 8,
    "result": "loss",
    "teammates": [],
    "opponents": [
     {
      "name": "Arei",
-     "rating": null,
-     "uncertainty": null
+     "rating": 18.46,
+     "uncertainty": 6.67
     },
     {
      "name": "Chardski123",
-     "rating": null,
-     "uncertainty": null
+     "rating": 11.69,
+     "uncertainty": 3.24
     },
     {
      "name": "DanBoon",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "MRmessier",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Whiskeyjack1011",
-     "rating": null,
-     "uncertainty": null
+     "rating": 28.02,
+     "uncertainty": 2.89
     },
     {
      "name": "ddx_p9",
-     "rating": null,
-     "uncertainty": null
+     "rating": 14.96,
+     "uncertainty": 8.27
     },
     {
      "name": "izzeporra",
-     "rating": null,
-     "uncertainty": null
+     "rating": 12.14,
+     "uncertainty": 3.19
+    },
+    {
+     "name": "MRmessier",
+     "rating": 17.33,
+     "uncertainty": 6.53
     },
     {
      "name": "sssova",
-     "rating": null,
-     "uncertainty": null
+     "rating": 12.55,
+     "uncertainty": 7.8
+    },
+    {
+     "name": "Whiskeyjack1011",
+     "rating": 20.38,
+     "uncertainty": 4.89
     }
    ],
    "vs": "people",
@@ -4939,50 +5135,52 @@
    "date": "2026-12-29T21:11:48Z",
    "map": "Otago 1.43",
    "durationSec": 1710,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "1522346bb5c3b60abe2b740ff50b4ced",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "Karoshi",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Sions",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Veviistyle",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "WhiteChimpGhost",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
      "name": "ddx_p9",
-     "rating": null,
-     "uncertainty": null
+     "rating": 14.96,
+     "uncertainty": 8.27
+    },
+    {
+     "name": "Karoshi",
+     "rating": 7.76,
+     "uncertainty": 4.48
     },
     {
      "name": "oversize",
-     "rating": null,
-     "uncertainty": null
+     "rating": 11.58,
+     "uncertainty": 3.47
+    },
+    {
+     "name": "Sions",
+     "rating": 12.22,
+     "uncertainty": 7.31
     },
     {
      "name": "sssova",
-     "rating": null,
-     "uncertainty": null
+     "rating": 14.57,
+     "uncertainty": 7.68
+    },
+    {
+     "name": "Veviistyle",
+     "rating": 14.05,
+     "uncertainty": 8.15
+    },
+    {
+     "name": "WhiteChimpGhost",
+     "rating": 24.06,
+     "uncertainty": 3.92
     },
     {
      "name": "xoxlandia",
-     "rating": null,
-     "uncertainty": null
+     "rating": 9.38,
+     "uncertainty": 4.89
     }
    ],
    "vs": "people",
@@ -4994,50 +5192,52 @@
    "date": "2026-12-29T21:45:13Z",
    "map": "All That Simmers v1.1.1",
    "durationSec": 2016,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "e929346b9e9aa9271103b804c514e760",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
      "name": "DeadlyDale",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "RSV4RF",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Sions",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Veviistyle",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "WhiteChimpGhost",
-     "rating": null,
-     "uncertainty": null
+     "rating": 10.37,
+     "uncertainty": 4.8
     },
     {
      "name": "oversize",
-     "rating": null,
-     "uncertainty": null
+     "rating": 11.58,
+     "uncertainty": 3.47
+    },
+    {
+     "name": "RSV4RF",
+     "rating": 12.99,
+     "uncertainty": 4.59
+    },
+    {
+     "name": "Sions",
+     "rating": 12.22,
+     "uncertainty": 7.31
     },
     {
      "name": "sssova",
-     "rating": null,
-     "uncertainty": null
+     "rating": 14.57,
+     "uncertainty": 7.68
+    },
+    {
+     "name": "Veviistyle",
+     "rating": 14.05,
+     "uncertainty": 8.15
+    },
+    {
+     "name": "WhiteChimpGhost",
+     "rating": 24.06,
+     "uncertainty": 3.92
     },
     {
      "name": "xoxlandia",
-     "rating": null,
-     "uncertainty": null
+     "rating": 9.38,
+     "uncertainty": 4.89
     }
    ],
    "vs": "people",
@@ -5049,50 +5249,52 @@
    "date": "2026-12-29T22:22:10Z",
    "map": "Starwatcher 1.0",
    "durationSec": 2928,
-   "aiVersion": "unknown",
+   "aiVersion": "0.11.0",
+   "versionSource": "install date",
+   "gameId": "9232346b90c0dbd9e0ad13c92fe959b6",
    "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "Hexanio",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Sions",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "Sir_Meow",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
-     "name": "WoodenStick",
-     "rating": null,
-     "uncertainty": null
-    },
-    {
      "name": "dYEST",
-     "rating": null,
-     "uncertainty": null
+     "rating": 18.56,
+     "uncertainty": 4.95
+    },
+    {
+     "name": "Hexanio",
+     "rating": 13.65,
+     "uncertainty": 7.04
     },
     {
      "name": "oversize",
-     "rating": null,
-     "uncertainty": null
+     "rating": 11.58,
+     "uncertainty": 3.47
+    },
+    {
+     "name": "Sions",
+     "rating": 12.22,
+     "uncertainty": 7.31
+    },
+    {
+     "name": "Sir_Meow",
+     "rating": 9.6,
+     "uncertainty": 3.81
     },
     {
      "name": "sssova",
-     "rating": null,
-     "uncertainty": null
+     "rating": 14.57,
+     "uncertainty": 7.68
+    },
+    {
+     "name": "WoodenStick",
+     "rating": 12.95,
+     "uncertainty": 4.53
     },
     {
      "name": "xoxlandia",
-     "rating": null,
-     "uncertainty": null
+     "rating": 9.38,
+     "uncertainty": 4.89
     }
    ],
    "vs": "people",
@@ -5100,5 +5302,5 @@
    "source": "match_data"
   }
  ],
- "updated": "2026-12-30T09:26:29Z"
+ "updated": "2026-12-30T09:41:57Z"
 }

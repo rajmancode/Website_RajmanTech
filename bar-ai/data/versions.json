@@ -1,3 +1,64 @@
 {
- "versions": []
+ "versions": [
+  {
+   "version": "0.1.0",
+   "firstSeen": "2026-12-24T22:32:10Z",
+   "notes": "First version, still called QarbarianAI. Every bot takes a role from its start position: front, tech, air or sea."
+  },
+  {
+   "version": "0.2.0",
+   "firstSeen": "2026-12-24T22:58:20Z",
+   "notes": "First changes after watching matches. The Tech bot upgrades only its own extractors, builds one advanced fusion at a time and an anti-nuke right after the first."
+  },
+  {
+   "version": "0.3.0",
+   "firstSeen": "2026-12-26T00:03:05Z",
+   "notes": "Nukes with scout planes that look for targets first. Fronts send spare units into a lane where a team mate broke through, and factory exits stay free."
+  },
+  {
+   "version": "0.4.0",
+   "firstSeen": "2026-12-26T08:25:00Z",
+   "notes": "First night of tests for fronts and air. Bots that were overrun rebuild, and weak Fronts get metal from the Tech bot. Renamed to Barbariq two hours later."
+  },
+  {
+   "version": "0.5.0",
+   "firstSeen": "2026-12-26T10:54:07Z",
+   "notes": "Fronts order the upgrades of their outer extractors themselves, every bot rebuilds lost extractors at home, and commanders only go for what their D-gun can reach."
+  },
+  {
+   "version": "0.6.0",
+   "firstSeen": "2026-12-27T07:14:00Z",
+   "notes": "Commanders turn spare metal into solars at the start, and all Fronts attack together once the team is confident. The version before won 22 of 22 test matches on 11 maps."
+  },
+  {
+   "version": "0.7.0",
+   "firstSeen": "2026-12-27T13:52:00Z",
+   "notes": "The Tech bot no longer gives constructors away in the middle of a job, so advanced fusions get finished. Fronts build geothermal plants."
+  },
+  {
+   "version": "0.8.0",
+   "firstSeen": "2026-12-27T19:04:00Z",
+   "notes": "Fronts no longer sit still: the number of defenders follows the real threat, and pushes count what units are worth instead of how many there are."
+  },
+  {
+   "version": "0.9.0",
+   "firstSeen": "2026-12-28T13:49:58Z",
+   "notes": "Compact Tech base with converters around the advanced fusions, small gunship packs over the lanes, and Gremlins that sneak on their own."
+  },
+  {
+   "version": "0.10.0",
+   "firstSeen": "2026-12-28T23:15:00Z",
+   "notes": "Lanes are planned per map, around voids, lava and hills, with own notes for single maps."
+  },
+  {
+   "version": "0.11.0",
+   "firstSeen": "2026-12-29T07:01:00Z",
+   "notes": "Tested on 36 maps. Planes take extractors on islands and guard them with anti-air, and T2 constructors are flown to the bases of the team."
+  },
+  {
+   "version": "0.12.0",
+   "firstSeen": "2026-12-30T05:58:00Z",
+   "notes": "All-in attacks count the defences at the end of the lane and follow the lane. Upgrades are planned per start position with construction turrets nearby, and spare towers fly to the front."
+  }
+ ]
 }
