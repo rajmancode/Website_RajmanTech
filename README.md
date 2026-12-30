@@ -87,37 +87,45 @@ to that app's `links` in `apps.js`.
 
 Clicking a card opens the app's own page, `app.html#<id>` (built from `about`, `more`, `needs`, `screenshots` and `models` in `apps.js`).
 
-## babariq stats (Beyond All Reason AI)
+## Barbariq stats (Beyond All Reason AI)
 
-`bar-ai/` is a separate page with babariq's record against human players: rating over time, win % and expected win %, maps, versions with what changed, every player's current and expected rating, and recent games. It's linked from the Gaming section on the home page and from the Gaming page.
+`bar-ai/` is a separate page with Barbariq's record against people: win % over time, its record against people and against the Barbarian AI, maps, versions, everyone who has played it and recent games. Once ratings are imported it also shows Barbariq's rating, expected win %, and each player's current and expected rating. It's linked from the Gaming section on the home page and from the Gaming page.
 
 The page works everything out from three files in `bar-ai/data/`:
 
 | File | What |
 |---|---|
-| `games.json` | Every game babariq played against humans (written by the updater) |
-| `versions.json` | Each babariq version, when it was first played, and your notes on what changed |
-| `config.json` | The AI's name as it appears in games (`aiNames`), the page title and extra replay folders |
+| `games.json` | Every match, written by the two scripts below |
+| `versions.json` | Notes on what changed in each Barbariq version (optional) |
+| `config.json` | The AI's names as they appear in games (`aiNames`), the page title, extra replay folders, and the 5-minute rule |
 
-The data in there now is **sample data**, marked on the page. The first real import replaces it.
+Counted games follow the QarbarianAI rules: a match needs a winner and at least 5 minutes of game time. Matches against the Barbarian AI are shown for comparison but kept out of the ratings and the player table.
 
-### Updating it every day
+### Updating it
 
-The updater reads Beyond All Reason's replay files (`.sdfz`) on the PC that hosts the games, finds the ones where babariq played against humans, and adds any new ones. It reads the map, the players and their ratings, the winner, and babariq's version straight from each replay. It needs only Python 3, with nothing extra to install.
+**From match_data.py (what's on the page now).** After `E:/QarbarianAI/tools/match_data.py` has run, copy its matches into the website:
 
 ```bash
-py tools/bar-ai/update.py
+py tools/bar-ai/import_match_data.py "E:/QarbarianAI/<folder>/matches.json"
 ```
 
-- It looks in the usual BAR replay folders. If yours is elsewhere, add it to `demoFolders` in `config.json`, or pass `--demos "D:/Games/Beyond-All-Reason/data/demos"`.
-- `--version-note "Better anti-air"` adds a note to the newest version's changelog. You can also edit `versions.json` by hand.
+`matches.json` has no ratings and no Barbariq version, so those columns stay empty for these games.
+
+**From the replays (adds ratings and versions).** `tools/bar-ai/update.py` reads the replay files (`.sdfz`) in `%LOCALAPPDATA%/Programs/Beyond-All-Reason/data/demos` and takes the map, every player's rating, Barbariq's version, the winner and the length straight from each replay. A game already imported from `matches.json` is replaced by the fuller one from its replay. It needs only Python 3.
+
+```bash
+py tools/bar-ai/update.py --git
+```
+
+- `--version-note "Better anti-air"` adds a note to the newest version. You can also edit `versions.json` by hand.
 - `--dry-run` shows what would be added without changing anything.
 - `--git` commits and pushes the new data, so the website picks it up.
+- If the replays are elsewhere, add the folder to `demoFolders` in `config.json` or pass `--demos "D:/path/to/demos"`.
 
-The version comes from babariq's own version setting (the `version` in its AI info), so give each release a new version number and it's tracked automatically.
+The version comes from the `version` in Barbariq's AI info, so give each release a new version number and it's tracked automatically.
 
-To run it daily on Windows, create a task in Task Scheduler that runs `py C:\path\to\Website_RajmanTech\tools\bar-ai\update.py --git`. On Linux, add a cron line:
+To run it daily on Windows, create a task in Task Scheduler that runs `py C:\path\to\Website_RajmanTech\tools\bar-ai\update.py --git`.
 
-```
-30 6 * * * cd /path/to/Website_RajmanTech && python3 tools/bar-ai/update.py --git
-```
+### Names on the page
+
+The page lists the in-game names of people who played Barbariq, as the owner asked, but no rank, country, account or chat. Replays are never copied to the website. If somebody doesn't want to be listed, remove their name from `games.json` (or replace it with "Player") and it disappears from the page.

@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """
-babariq stats updater.
+Barbariq stats updater.
 
 Reads Beyond All Reason replay files (.sdfz) on this PC, picks out the games
-babariq played against humans, and writes them to bar-ai/data/games.json.
+Barbariq played, and writes them to bar-ai/data/games.json: the map, every
+player's rating, Barbariq's version, the winner and the length. Games against
+people make the stats; games against other AIs are kept for comparison.
 The stats page (bar-ai/index.html) works out ratings, win rates, maps,
 versions and players from that file.
 
@@ -16,7 +18,7 @@ Options:
     --demos PATH      Replay folder (repeatable). Default: the paths in
                       bar-ai/data/config.json, then the usual BAR folders.
     --version-note "text"
-                      Add a changelog note to the newest babariq version seen.
+                      Add a changelog note to the newest Barbariq version seen.
     --dry-run         Show what would be added, change nothing.
     --git             Commit and push the updated data afterwards.
 
@@ -123,7 +125,13 @@ def number(v, default=None):
     return float(m.group(0)) if m else default
 
 
-def game_from_replay(path, ai_names):
+def is_ours(ai, ai_names):
+    """An AI slot is ours when its name or short name contains one of the configured names."""
+    text = (ai.get("name", "") + " " + ai.get("shortname", "")).lower()
+    return any(n in text for n in ai_names)
+
+
+def game_from_replay(path, ai_names, short_minutes=5):
     header, script, winners = read_replay(path)
     g = parse_script(script)
     sections = lambda prefix: {k: v for k, v in g.items() if isinstance(v, dict) and re.fullmatch(prefix + r"\d+", k)}
@@ -135,7 +143,7 @@ def game_from_replay(path, ai_names):
         t = teams.get("team%s" % team_no, {})
         return int(number(t.get("allyteam"), -1))
 
-    ours = [a for a in ais.values() if a.get("name", "").strip().lower() in ai_names]
+    ours = [a for a in ais.values() if is_ours(a, ai_names)]
     if not ours:
         return None
     ai_ally = ally_of(ours[0].get("team"))
@@ -158,16 +166,19 @@ def game_from_replay(path, ai_names):
         for a in ais.values()
         if a not in ours and ally_of(a.get("team")) != ai_ally
     ]
-    if not opponents:
-        return None  # only interested in games against humans
+    if not opponents and not other_ais:
+        return None  # nobody on the other side
 
-    result = "unknown"
+    result = "unknown"  # left or stopped before anyone won
     if winners:
         result = "win" if ai_ally in winners else "loss"
+    if header["gameTime"] < short_minutes * 60:
+        result = "short"  # people left early: listed, but not counted
     start = dt.datetime.fromtimestamp(header["unixTime"], dt.timezone.utc) if header["unixTime"] else \
         dt.datetime.fromtimestamp(Path(path).stat().st_mtime, dt.timezone.utc)
     return {
-        "id": header["gameId"],
+        "id": Path(path).name,  # the replay file name, as in match_data.py's matches.json
+        "gameId": header["gameId"],
         "date": start.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "map": g.get("mapname", "Unknown map"),
         "durationSec": header["gameTime"],
@@ -176,8 +187,8 @@ def game_from_replay(path, ai_names):
         "result": result,
         "teammates": teammates,
         "opponents": opponents + other_ais,
+        "vs": "people" if opponents else "ai",
         "source": "replay",
-        "file": Path(path).name,
     }
 
 
@@ -214,12 +225,12 @@ def main():
     args = ap.parse_args()
 
     cfg = load(CONFIG, {})
-    ai_names = {n.lower() for n in cfg.get("aiNames", ["babariq"])}
+    ai_names = {n.lower() for n in cfg.get("aiNames", ["barbariq"])}
     data = load(GAMES, {"games": []})
     if data.get("sample"):
         print("Removing the sample games (first real import).")
         data = {"games": []}
-    known = {g["id"] for g in data["games"]}
+    known = {g["id"]: g for g in data["games"]}
 
     dirs = demo_dirs(cfg, args.demos)
     if not dirs:
@@ -231,7 +242,7 @@ def main():
         print("Reading", d)
         for f in sorted(d.rglob("*.sdf*")):
             try:
-                game = game_from_replay(f, ai_names)
+                game = game_from_replay(f, ai_names, cfg.get("shortGameMinutes", 5))
             except Exception as e:  # damaged or unfinished replay
                 errors += 1
                 print("  skipped %s: %s" % (f.name, e))
@@ -239,9 +250,12 @@ def main():
             if not game:
                 skipped += 1
                 continue
-            if game["id"] in known:
+            old = known.get(game["id"])
+            if old and old.get("source") == "replay":
                 continue
-            known.add(game["id"])
+            if old:  # listed by match_data.py without ratings: replace with the full replay
+                data["games"].remove(old)
+            known[game["id"]] = game
             added.append(game)
             print("  + %s  %-28s %-6s v%s vs %s" % (
                 game["date"][:16].replace("T", " "), game["map"][:28], game["result"], game["aiVersion"],
@@ -268,7 +282,7 @@ def main():
         latest = versions["versions"][-1]
         latest["notes"] = (latest["notes"] + "\n" if latest["notes"] else "") + args.version_note
 
-    print("\n%d new game(s), %d total. %d replay(s) without babariq vs humans, %d unreadable."
+    print("\n%d new game(s), %d total. %d replay(s) without Barbariq, %d unreadable."
           % (len(added), len(data["games"]), skipped, errors))
     if args.dry_run:
         print("Dry run: nothing written.")
@@ -279,7 +293,7 @@ def main():
 
     if args.git:
         subprocess.run(["git", "-C", str(ROOT), "add", "bar-ai/data"], check=True)
-        msg = "babariq stats: %d new game(s)" % len(added)
+        msg = "Barbariq stats: %d new game(s)" % len(added)
         if subprocess.run(["git", "-C", str(ROOT), "commit", "-m", msg]).returncode == 0:
             subprocess.run(["git", "-C", str(ROOT), "push"], check=True)
 

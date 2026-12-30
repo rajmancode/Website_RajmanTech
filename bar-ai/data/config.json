@@ -1,7 +1,8 @@
 {
- "aiNames": ["babariq"],
- "displayName": "babariq",
- "description": "A custom Beyond All Reason AI by RajmanTech, built from the Barbarian AI, playing against human players.",
+ "aiNames": ["barbariq", "qarbarian"],
+ "displayName": "Barbariq",
+ "description": "RajmanTech's own AI for Beyond All Reason, built from the Barbarian AI, playing against human players.",
  "demoFolders": [],
- "minGamesForPlayerTable": 1
+ "minGamesForPlayerTable": 1,
+ "shortGameMinutes": 5
 }

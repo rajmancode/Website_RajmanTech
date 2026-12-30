@@ -706,7 +706,7 @@ p { margin: 0; }
 .gp-video .ap-video { border-color: rgba(232,196,106,.3); }
 .ap-video-link a { display: inline-block; padding: 12px 18px; border-radius: 10px; border: 1px solid var(--line-2); color: var(--ink); text-decoration: none; font-weight: 600; }
 .ap-video-link a:hover { border-color: var(--teal); color: var(--teal); }
-/* Link to the babariq stats page */
+/* Link to the Barbariq stats page */
 .bar-link {
   display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-top: 20px;
   padding: 22px 26px; border-radius: var(--radius); text-decoration: none;

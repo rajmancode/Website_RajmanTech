@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>babariq stats: a Beyond All Reason AI against humans</title>
-  <meta name="claude:search" content="Statistics page for babariq, a custom Beyond All Reason AI by RajmanTech Gaming that plays against human players. Shows the AI's rating over time, win percentages by version, map and team size, which players do best against it, each player's rating and expected rating, and recent games. Dark dashboard with gold accents, a rating chart and sortable tables.">
-  <meta name="description" content="babariq, a custom Beyond All Reason AI, against human players: rating, win rates, maps, versions and the players who beat it.">
+  <title>Barbariq stats: a Beyond All Reason AI against humans</title>
+  <meta name="claude:search" content="Statistics page for Barbariq, a custom Beyond All Reason AI by RajmanTech Gaming that plays 8 v 8 games against human players. Shows its win percentage over time, its record against people and against the Barbarian AI, win percentages by version and map, which players do best against it, each player's rating and expected rating, and recent games. Dark dashboard with gold accents, a rating chart and sortable tables.">
+  <meta name="description" content="Barbariq, a custom Beyond All Reason AI, against human players: rating, win rates, maps, versions and the players who beat it.">
   <meta name="theme-color" content="#0c1117">
   <link rel="icon" href="../assets/img/brand/rajmantech-gaming-mark.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,11 +36,14 @@
     <section class="bar-hero">
       <div class="wrap">
         <p class="bar-eyebrow">Beyond All Reason AI · against human players</p>
-        <h1 id="ai-name">babariq</h1>
+        <h1 id="ai-name">Barbariq</h1>
         <p class="lede" id="ai-desc">A custom Beyond All Reason AI by RajmanTech, built from the Barbarian AI.</p>
         <p class="bar-updated" id="updated"></p>
         <div class="sample-note" id="sample-note" hidden>
           <strong>Sample data.</strong> These games are made up to show the layout. They're replaced automatically the first time the updater imports real replays.
+        </div>
+        <div class="sample-note" id="rating-note" hidden>
+          <strong>Ratings are on their way.</strong> These results come from Barbariq's match list, which doesn't record the players' ratings or Barbariq's version. Importing the replays with the updater adds both, and the rating columns fill in.
         </div>
         <div class="kpis" id="kpis"></div>
       </div>
@@ -55,10 +58,10 @@
           <option value="7">Last 7 days</option>
           <option value="1">Last 24 hours</option>
         </select></label>
-        <label>Format <select id="f-format">
-          <option value="all">All games</option>
-          <option value="1">1 v 1</option>
-          <option value="team">Team games</option>
+        <label>Against <select id="f-against">
+          <option value="people">People</option>
+          <option value="ai">Barbarian AI (tests)</option>
+          <option value="all">Everyone</option>
         </select></label>
         <p class="filter-count" id="filter-count"></p>
       </div>
@@ -66,10 +69,10 @@
 
     <section class="section bar-sec" id="rating">
       <div class="wrap">
-        <h2>Rating over time</h2>
-        <p class="section-sub">babariq's rating after every game against humans. The shaded band is the uncertainty; dashed lines mark new versions.</p>
+        <h2 id="chart-title">Rating over time</h2>
+        <p class="section-sub" id="chart-sub"></p>
         <div class="chart-card">
-          <svg id="chart" role="img" aria-label="babariq rating after each game"></svg>
+          <svg id="chart" role="img" aria-label="Barbariq's rating or win % after each game"></svg>
           <div class="chart-tip" id="chart-tip" hidden></div>
         </div>
       </div>
@@ -77,19 +80,20 @@
 
     <section class="section bar-sec" id="players">
       <div class="wrap">
-        <h2>Who does best against babariq</h2>
-        <p class="section-sub">Every human who has played it. <b>Win %</b> is the player's side winning; <b>Expected win %</b> is what the ratings predicted before each game. <b>Expected rating</b> is the rating the player's results against babariq point to; <b>Current rating</b> is their latest Beyond All Reason rating.</p>
+        <h2>Who does best against Barbariq</h2>
+        <p class="section-sub">Everyone who has played against it, sorted by how often their side beat Barbariq. <b>Win %</b> is the player's side winning; <b>Expected win %</b> is what the ratings predicted before each game. <b>Current rating</b> is their latest Beyond All Reason rating; <b>Expected rating</b> is the rating their results against Barbariq point to. Click a column to sort.</p>
         <div class="table-tools">
           <input type="search" id="player-search" placeholder="Find a player" aria-label="Find a player">
         </div>
         <div class="scroll"><table class="data" id="t-players"></table></div>
+        <button class="btn btn-ghost btn-sm more" id="more-players" type="button" hidden>Show all players</button>
       </div>
     </section>
 
     <section class="section bar-sec" id="maps">
       <div class="wrap">
         <h2>Maps</h2>
-        <p class="section-sub">babariq's win % on each map, against what the ratings expected.</p>
+        <p class="section-sub">Barbariq's win % on each map, against what the ratings expected.</p>
         <div class="scroll"><table class="data" id="t-maps"></table></div>
       </div>
     </section>
@@ -97,7 +101,7 @@
     <section class="section bar-sec" id="versions">
       <div class="wrap">
         <h2>Versions</h2>
-        <p class="section-sub">Each version of babariq, how it did and what changed.</p>
+        <p class="section-sub">Each version of Barbariq, how it did and what changed.</p>
         <div class="scroll"><table class="data" id="t-versions"></table></div>
       </div>
     </section>
@@ -114,10 +118,12 @@
       <div class="wrap">
         <h2>How the numbers work</h2>
         <div class="how-grid">
-          <p><b>Ratings</b> use the same OpenSkill system as Beyond All Reason. Humans' ratings come from the replay of each game. babariq starts at 25 with an uncertainty of 8.3, and its rating moves after every game by how surprising the result was: beating a stronger side moves it more.</p>
-          <p><b>Team games</b> count the whole side: a team's strength is the sum of its players. Where several copies of babariq play on one side, each copy counts.</p>
-          <p><b>Expected rating</b> is the rating a player would need for their results against babariq to be exactly what the system predicts. It's only a rough guide until a player has several games.</p>
-          <p><b>Updates</b> come from the replay files on the host PC, imported once a day. Games without a winner (left early or crashed) are listed but don't count.</p>
+          <p><b>Counted games</b> are the ones with a winner that lasted at least 5 minutes. Games that were left or stopped, and games where people left in the first 5 minutes, are listed but don't count towards any win %.</p>
+          <p><b>Ratings</b> use the same OpenSkill system as Beyond All Reason. People's ratings come from the replay of each game. Barbariq starts at 25 with an uncertainty of 8.3, and its rating moves after every game against people by how surprising the result was: beating a stronger side moves it more.</p>
+          <p><b>Team games</b> count the whole side: a team's strength is the sum of its players. Each Barbariq on a side counts, so 8 Barbariqs against 8 people is a fair fight on paper only if they're rated alike.</p>
+          <p><b>Expected rating</b> is the rating a player would need for their results against Barbariq to be exactly what the system predicts. It's only a rough guide until a player has several games.</p>
+          <p><b>Test matches</b> against the Barbarian AI, the AI Barbariq was built from, are shown for comparison but kept out of the ratings and the player table.</p>
+          <p><b>Updates</b> come from the replay files on the PC that hosts the games, imported once a day.</p>
         </div>
       </div>
     </section>
@@ -134,7 +140,7 @@
         <a href="../gaming.html">Gaming</a>
         <a href="../index.html#contact">Contact</a>
       </nav>
-      <p class="copy">Beyond All Reason is a free, open-source game by its community. babariq is an independent fan project.</p>
+      <p class="copy">Beyond All Reason is a free, open-source game by its community. Barbariq is an independent fan project.</p>
     </div>
   </footer>
 

@@ -1,3035 +1,5104 @@
 {
- "sample": true,
- "updated": "2026-12-30T08:00:00Z",
  "games": [
   {
-   "id": "sample0001",
-   "date": "2026-11-08T18:16:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 1743,
-   "aiVersion": "0.1.0",
-   "aiSlots": 1,
+   "id": "2026-12-24_22-42-29-718_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-24T22:42:29Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-24_23-00-34-327_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-24T23:00:34Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-25_01-34-10-440_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T01:34:10Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 4338,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "lowgroundpete",
-     "rating": 9.61,
-     "uncertainty": 2.99
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
     }
    ],
-   "source": "sample"
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0000",
-   "date": "2026-11-08T19:14:00Z",
-   "map": "Throne v8",
-   "durationSec": 1382,
-   "aiVersion": "0.1.0",
-   "aiSlots": 1,
+   "id": "2026-12-25_02-01-40-400_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T02:01:40Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 3870,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "loss",
    "teammates": [],
    "opponents": [
     {
-     "name": "Ironclad_IE",
-     "rating": 25.18,
-     "uncertainty": 3.21
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
     }
    ],
-   "source": "sample"
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0002",
-   "date": "2026-11-08T19:16:00Z",
-   "map": "Throne v8",
-   "durationSec": 1636,
-   "aiVersion": "0.1.0",
-   "aiSlots": 1,
+   "id": "2026-12-25_02-15-48-892_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T02:15:48Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 3030,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "loss",
    "teammates": [],
    "opponents": [
     {
-     "name": "Hexfire",
-     "rating": 15.02,
-     "uncertainty": 3.6
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
     }
    ],
-   "source": "sample"
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0003",
-   "date": "2026-11-08T21:06:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 1199,
-   "aiVersion": "0.1.0",
-   "aiSlots": 1,
-   "result": "loss",
+   "id": "2026-12-25_02-27-07-465_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T02:27:07Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
    "teammates": [],
    "opponents": [
     {
-     "name": "zeroflux",
-     "rating": 23.3,
-     "uncertainty": 1.85
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
     }
    ],
-   "source": "sample"
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0005",
-   "date": "2026-11-09T19:09:00Z",
-   "map": "Hellas Basin v1.4",
-   "durationSec": 1148,
-   "aiVersion": "0.1.0",
-   "aiSlots": 2,
+   "id": "2026-12-25_09-02-13-698_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T09:02:13Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-25_09-44-42-449_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T09:44:42Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 4074,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "calibrator",
-     "rating": 17.83,
-     "uncertainty": 3.69
+     "name": "BARb",
+     "ai": true
     },
     {
-     "name": "Hexfire",
-     "rating": 15.22,
-     "uncertainty": 2.43
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0004",
-   "date": "2026-11-09T20:51:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 2185,
-   "aiVersion": "0.1.0",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Vargr",
-     "rating": 40.87,
-     "uncertainty": 2.52
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0006",
-   "date": "2026-11-09T22:00:00Z",
-   "map": "Tempest Dry 1.2",
-   "durationSec": 1588,
-   "aiVersion": "0.1.0",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "pewpewlazer",
-     "rating": 23.02,
-     "uncertainty": 3.33
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0008",
-   "date": "2026-11-10T19:11:00Z",
-   "map": "Tempest Dry 1.2",
-   "durationSec": 2458,
-   "aiVersion": "0.1.0",
-   "aiSlots": 2,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Fennec",
-     "rating": 36.84,
-     "uncertainty": 4.37
+     "name": "BARb",
+     "ai": true
     },
     {
-     "name": "mossyrock",
-     "rating": 13.49,
-     "uncertainty": 1.95
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0007",
-   "date": "2026-11-10T19:40:00Z",
-   "map": "Supreme Isthmus v2.1",
-   "durationSec": 2933,
-   "aiVersion": "0.1.0",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
+     "name": "BARb",
+     "ai": true
+    },
     {
-     "name": "zeroflux",
-     "rating": 23.73,
-     "uncertainty": 1.74
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
     }
    ],
-   "source": "sample"
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0009",
-   "date": "2026-11-10T21:32:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 1976,
-   "aiVersion": "0.1.0",
-   "aiSlots": 1,
+   "id": "2026-12-25_10-11-33-772_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T10:11:33Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 3354,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "Ironclad_IE",
-     "rating": 25.31,
-     "uncertainty": 2.35
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
     }
    ],
-   "source": "sample"
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0011",
-   "date": "2026-11-11T18:15:00Z",
-   "map": "Throne v8",
-   "durationSec": 2704,
-   "aiVersion": "0.1.0",
-   "aiSlots": 2,
+   "id": "2026-12-25_10-44-14-574_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T10:44:14Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-25_11-03-48-411_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T11:03:48Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-25_11-16-27-354_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T11:16:27Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-25_11-34-24-666_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T11:34:24Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 882,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "loss",
    "teammates": [],
    "opponents": [
     {
-     "name": "pewpewlazer",
-     "rating": 22.79,
-     "uncertainty": 1.99
+     "name": "BARb",
+     "ai": true
     },
     {
-     "name": "Fennec",
-     "rating": 37.33,
-     "uncertainty": 2.52
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
     }
    ],
-   "source": "sample"
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0010",
-   "date": "2026-11-11T20:38:00Z",
-   "map": "Throne v8",
-   "durationSec": 2770,
-   "aiVersion": "0.1.0",
-   "aiSlots": 2,
+   "id": "2026-12-25_11-51-44-907_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T11:51:44Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-25_14-27-42-832_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T14:27:42Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-25_15-53-26-238_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T15:53:26Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-25_17-17-18-114_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T17:17:18Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-25_18-19-39-111_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T18:19:39Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-25_19-34-05-889_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T19:34:05Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-25_20-12-42-018_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T20:12:42Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 3036,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "QuietStorm",
-     "rating": 14.59,
-     "uncertainty": 4.2
+     "name": "BARb",
+     "ai": true
     },
     {
-     "name": "Brannagh",
-     "rating": 14.07,
-     "uncertainty": 3.84
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0012",
-   "date": "2026-11-12T20:37:00Z",
-   "map": "All That Glitters v2.2",
-   "durationSec": 1751,
-   "aiVersion": "0.1.0",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
+     "name": "BARb",
+     "ai": true
+    },
     {
-     "name": "Vargr",
-     "rating": 40.49,
-     "uncertainty": 3.34
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0014",
-   "date": "2026-11-13T19:07:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 1561,
-   "aiVersion": "0.1.0",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
+     "name": "BARb",
+     "ai": true
+    },
     {
-     "name": "Vargr",
-     "rating": 40.52,
-     "uncertainty": 3.05
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
     }
    ],
-   "source": "sample"
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0013",
-   "date": "2026-11-13T20:04:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 2808,
-   "aiVersion": "0.1.0",
-   "aiSlots": 1,
+   "id": "2026-12-25_21-00-14-686_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T21:00:14Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 3552,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "QuietStorm",
-     "rating": 15.08,
-     "uncertainty": 2.94
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
     }
    ],
-   "source": "sample"
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0015",
-   "date": "2026-11-14T19:16:00Z",
-   "map": "Hellas Basin v1.4",
-   "durationSec": 1272,
-   "aiVersion": "0.1.0",
-   "aiSlots": 1,
-   "result": "loss",
+   "id": "2026-12-25_22-16-54-079_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T22:16:54Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
    "teammates": [],
    "opponents": [
     {
-     "name": "Fennec",
-     "rating": 37.81,
-     "uncertainty": 3.59
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
     }
    ],
-   "source": "sample"
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0016",
-   "date": "2026-11-14T20:18:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 1813,
-   "aiVersion": "0.1.0",
-   "aiSlots": 2,
+   "id": "2026-12-25_23-03-49-429_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-25T23:03:49Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 3738,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "QuietStorm",
-     "rating": 15.38,
-     "uncertainty": 3.34
+     "name": "BARb",
+     "ai": true
     },
     {
-     "name": "TankMommy",
-     "rating": 21.4,
-     "uncertainty": 3.87
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
     }
    ],
-   "source": "sample"
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0017",
-   "date": "2026-11-15T18:07:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 2834,
-   "aiVersion": "0.1.0",
-   "aiSlots": 2,
+   "id": "2026-12-26_00-03-24-231_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-26T00:03:24Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 4086,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "Ironclad_IE",
-     "rating": 25.8,
-     "uncertainty": 2.28
+     "name": "BARb",
+     "ai": true
     },
     {
-     "name": "lowgroundpete",
-     "rating": 9.92,
-     "uncertainty": 3.58
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
     }
    ],
-   "source": "sample"
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0018",
-   "date": "2026-11-15T20:00:00Z",
-   "map": "Hellas Basin v1.4",
-   "durationSec": 907,
-   "aiVersion": "0.1.0",
-   "aiSlots": 2,
-   "result": "loss",
+   "id": "2026-12-26_10-20-04-743_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-26T10:20:04Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 3846,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "QuietStorm",
-     "rating": 15.16,
-     "uncertainty": 2.94
+     "name": "BARb",
+     "ai": true
     },
     {
-     "name": "Fennec",
-     "rating": 37.59,
-     "uncertainty": 3.46
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
     }
    ],
-   "source": "sample"
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0019",
-   "date": "2026-11-16T18:22:00Z",
-   "map": "All That Glitters v2.2",
-   "durationSec": 2521,
-   "aiVersion": "0.1.0",
-   "aiSlots": 2,
-   "result": "loss",
+   "id": "2026-12-26_11-10-35-200_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-26T11:10:35Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 3126,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "lowgroundpete",
-     "rating": 10.24,
-     "uncertainty": 2.89
+     "name": "BARb",
+     "ai": true
     },
     {
-     "name": "calibrator",
-     "rating": 18.3,
-     "uncertainty": 3.73
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
     }
    ],
-   "source": "sample"
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0020",
-   "date": "2026-11-17T19:59:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 1498,
-   "aiVersion": "0.1.0",
-   "aiSlots": 1,
-   "result": "loss",
+   "id": "2026-12-26_11-37-01-853_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-26T11:37:01Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 2484,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "Vargr",
-     "rating": 40.85,
-     "uncertainty": 3.33
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
     }
    ],
-   "source": "sample"
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0023",
-   "date": "2026-11-18T18:38:00Z",
-   "map": "Supreme Isthmus v2.1",
+   "id": "2026-12-26_12-10-24-860_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-26T12:10:24Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 2820,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-26_12-26-04-668_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-26T12:26:04Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 2610,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-26_13-30-13-681_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-26T13:30:13Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 2232,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-26_13-44-54-068_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-26T13:44:54Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 2310,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-26_13-55-51-128_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-26T13:55:51Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 2298,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-26_14-16-03-617_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-26T14:16:03Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 2004,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-26_14-36-10-925_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-26T14:36:10Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 1902,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-26_15-18-49-210_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-26T15:18:49Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 2058,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-26_15-48-44-651_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-26T15:48:44Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-26_16-15-49-272_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-26T16:15:49Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-26_16-53-47-978_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-26T16:53:47Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 2442,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-26_17-48-23-262_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-26T17:48:23Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-26_18-41-03-166_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-26T18:41:03Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 1902,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Champy",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Copacetic",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Flyingdragon",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "NoobsLivesMatter",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "PitViperSCV",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "lodschi",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "notox",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "oversize",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-26_19-25-09-236_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-26T19:25:09Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 3438,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-26_20-24-18-664_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-26T20:24:18Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-26_21-07-25-043_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-26T21:07:25Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 2304,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-26_21-35-51-578_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-26T21:35:51Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-26_23-14-28-217_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-26T23:14:28Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Darth_Sexist",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Dive",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "LastCommander",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Rhinehard",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Swordfishplays",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "TrollHardGoPro",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "[V]ic",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "_Zeros_",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-26_23-19-47-250_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-26T23:19:47Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 2070,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Darth_Sexist",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Dive",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "MasterKizur32[AI]",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Rhinehard",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "[V]ic",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "_Zeros_",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "quejour",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "sorakibr",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-27_00-01-03-729_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-27T00:01:03Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 2184,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Abnorma1",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Bearded_Glizzy",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Big_Cheese",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Rhinehard",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Tach",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Zedsan",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "gluejay",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "sorakibr",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-27_00-41-51-189_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-27T00:41:51Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-27_00-57-33-103_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-27T00:57:33Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-27_01-12-49-281_Bismuth Valley v2.4.1_2026.09.03.sdfz",
+   "date": "2026-12-27T01:12:49Z",
+   "map": "Bismuth Valley v2.4.1",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-27_01-36-10-795_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-27T01:36:10Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-27_01-41-14-427_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-27T01:41:14Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 1704,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-27_01-53-01-382_Delta Siege Dry v5.7.1_2026.09.03.sdfz",
+   "date": "2026-12-27T01:53:01Z",
+   "map": "Delta Siege Dry v5.7.1",
+   "durationSec": 2784,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-27_13-01-50-077_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-27T13:01:50Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-27_13-18-26-722_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-27T13:18:26Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-27_13-55-30-759_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-27T13:55:30Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-27_14-41-00-588_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-27T14:41:00Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 1866,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "JAKEtheMONARCH",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "LUKE97",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Ricochet_Master",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Si_mpl",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Wildcardalpha",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "namamome",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "quejour",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "timisan",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-27_15-22-32-324_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-27T15:22:32Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Gallay",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "JAKEtheMONARCH",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Leszek12191",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Notes_of_the_Archive",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "RSV4RF",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Si_mpl",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "W1CKEDD",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Wildcardalpha",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-27_15-26-06-966_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-27T15:26:06Z",
+   "map": "Rosetta 1.4.4",
    "durationSec": 1650,
-   "aiVersion": "0.1.0",
-   "aiSlots": 3,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "JAKEtheMONARCH",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Leszek12191",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "RSV4RF",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Si_mpl",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "W1CKEDD",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "WanderingStranger",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Wildcardalpha",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "papy_panda",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-27_15-57-27-305_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-27T15:57:27Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 3564,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "loss",
    "teammates": [],
    "opponents": [
     {
-     "name": "QuietStorm",
-     "rating": 15.41,
-     "uncertainty": 3.33
+     "name": "AirborneC1501",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "Hexfire",
-     "rating": 14.84,
-     "uncertainty": 3.83
+     "name": "LD_Peg",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "OakAndAsh",
-     "rating": 33.5,
-     "uncertainty": 1.95
+     "name": "Leszek12191",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "RSV4RF",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Si_mpl",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Wildcardalpha",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "[FEAR]JijiDu95",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "papy_panda",
+     "rating": null,
+     "uncertainty": null
     }
    ],
-   "source": "sample"
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0024",
-   "date": "2026-11-18T20:22:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 1132,
-   "aiVersion": "0.1.0",
-   "aiSlots": 2,
+   "id": "2026-12-27_18-07-52-284_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-27T18:07:52Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-27_19-15-44-764_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-27T19:15:44Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 2094,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "sunnyside",
-     "rating": 13.93,
-     "uncertainty": 2.25
+     "name": "BARb",
+     "ai": true
     },
     {
-     "name": "Kestrel_7",
-     "rating": 16.2,
-     "uncertainty": 2.33
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
     }
    ],
-   "source": "sample"
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0022",
-   "date": "2026-11-18T20:30:00Z",
-   "map": "Supreme Isthmus v2.1",
-   "durationSec": 2616,
-   "aiVersion": "0.1.0",
-   "aiSlots": 1,
+   "id": "2026-12-27_20-18-45-911_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-27T20:18:45Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 1620,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "lowgroundpete",
-     "rating": 10.13,
-     "uncertainty": 4.0
+     "name": "Arei",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "ErikaMustermannn",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Flyingdragon",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Leszek12191",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Skullhead",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Zorga",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "[NEEF]Sukael",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "jt1233",
+     "rating": null,
+     "uncertainty": null
     }
    ],
-   "source": "sample"
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0021",
-   "date": "2026-11-18T21:05:00Z",
-   "map": "Tempest Dry 1.2",
-   "durationSec": 2676,
-   "aiVersion": "0.1.0",
-   "aiSlots": 3,
+   "id": "2026-12-27_20-50-32-655_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-27T20:50:32Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 1560,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Arei",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Crpl_Blues",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "ErikaMustermannn",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Flyingdragon",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Kanenas",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Lorotor",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Zorga",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "[NEEF]Sukael",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-27_21-20-32-752_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-27T21:20:32Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 1710,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Exltlum",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Flyingdragon",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "JossKM",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Mooldi",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Visage",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Zorga",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "brazys",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "justdvl",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-27_22-09-31-610_Bismuth Valley v2.4.1_2026.09.03.sdfz",
+   "date": "2026-12-27T22:09:31Z",
+   "map": "Bismuth Valley v2.4.1",
+   "durationSec": 2082,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "loss",
    "teammates": [],
    "opponents": [
     {
-     "name": "QuietStorm",
-     "rating": 15.34,
-     "uncertainty": 4.46
+     "name": "AcidGirl",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "Vargr",
-     "rating": 40.92,
-     "uncertainty": 2.08
+     "name": "CMA311",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "SlowRoller",
-     "rating": 28.74,
-     "uncertainty": 4.12
+     "name": "Frydac",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Imperium_Of_Men",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Kicurek",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Lord_LeoZ",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Unit_05",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "iwillshowu",
+     "rating": null,
+     "uncertainty": null
     }
    ],
-   "source": "sample"
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0025",
-   "date": "2026-11-19T20:09:00Z",
-   "map": "Tempest Dry 1.2",
-   "durationSec": 2035,
-   "aiVersion": "0.2.0",
-   "aiSlots": 2,
+   "id": "2026-12-28_11-13-47-454_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-28T11:13:47Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 1944,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-28_13-35-11-089_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-28T13:35:11Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 1854,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-28_14-05-42-655_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-28T14:05:42Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 1212,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Brucey557",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "BuCuo",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "DeadlyDale",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Goofslayer",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Poupoune67",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "[Cookie]limchuanzhe",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "[FEAR]JijiDu95",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "notimetowaste",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-28_14-34-09-690_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-28T14:34:09Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 1752,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Bodyguard78",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "DeadlyDale",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "MasterKizur32[AI]",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Miserable_Bastard",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Polarknight",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "RonnyPickering",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "gyk250",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "terraforma",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-28_15-06-04-726_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-28T15:06:04Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 1476,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Exltlum",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Megasoma",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Miserable_Bastard",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Polarknight",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "RonnyPickering",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "rezigrene",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "sebas2334",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "terraforma",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-28_15-39-09-111_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-28T15:39:09Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 1290,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "FERO",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Nisseball",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "TheOperative",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "echoo",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "evilknievel",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "karamsande",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "yohanan3391",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-28_16-04-35-397_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-28T16:04:35Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 1632,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "FERO",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Megasoma",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Nisseball",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Ricochet_Master",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "TheOperative",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "echoo",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "karamsande",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-28_16-41-47-612_Baryon Tar Lake v1.1_2026.09.03.sdfz",
+   "date": "2026-12-28T16:41:47Z",
+   "map": "Baryon Tar Lake v1.1",
+   "durationSec": 2100,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "JAKEtheMONARCH",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Krzyn8",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Miserable_Bastard",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "NasiLemak",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "cyster",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "echoo",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "k9oN",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-28_17-33-41-097_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-28T17:33:41Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Hexanio",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Leszek12191",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Olezha1",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Ragesapien",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "papy_panda",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "ss123",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "unum_magnus_rufus",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-28_17-35-04-841_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-28T17:35:04Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 2196,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Hexanio",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Leszek12191",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Olezha1",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Ragesapien",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "papy_panda",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "ss123",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "unum_magnus_rufus",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-28_18-17-53-451_Coastlines_Dry_V2.2.1_2026.09.03.sdfz",
+   "date": "2026-12-28T18:17:53Z",
+   "map": "Coastlines_Dry_V2.2.1",
+   "durationSec": 156,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "short",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Hexanio",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Olezha1",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Seljuin",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "THE_ALPHA_GOD",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "[KAMI]",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "ss123",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "unum_magnus_rufus",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-28_18-23-20-728_Proving Grounds v1.0_2026.09.03.sdfz",
+   "date": "2026-12-28T18:23:20Z",
+   "map": "Proving Grounds v1.0",
+   "durationSec": 3192,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Aaren",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Hexanio",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Seljuin",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "THE_ALPHA_GOD",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "[KAMI]",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "ss123",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "unum_magnus_rufus",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-28_19-24-42-109_Bismuth Valley v2.4.1_2026.09.03.sdfz",
+   "date": "2026-12-28T19:24:42Z",
+   "map": "Bismuth Valley v2.4.1",
+   "durationSec": 1476,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Aaren",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Exltlum",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Hexanio",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Nusscreme",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Overset",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "StealthJediPro",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "THE_ALPHA_GOD",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-28_23-15-31-332_Stronghold v5.0.1_2026.09.03.sdfz",
+   "date": "2026-12-28T23:15:31Z",
+   "map": "Stronghold v5.0.1",
+   "durationSec": 0,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    },
+    {
+     "name": "BARb",
+     "ai": true
+    }
+   ],
+   "vs": "ai",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-29_09-54-31-935_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-29T09:54:31Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 930,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Amoronix",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "CharoSArKhanOS",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Doxylamine",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Go_Ten",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "LuKashS69",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "MagicWalrus",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Novemberkiller",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "pondlover",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-29_10-20-20-726_Salt Reef 1.1_2026.09.03.sdfz",
+   "date": "2026-12-29T10:20:20Z",
+   "map": "Salt Reef 1.1",
+   "durationSec": 1800,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Amoronix",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "CharoSArKhanOS",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Go_Ten",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "MagicWalrus",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "NoMore",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Novemberkiller",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Staatistics",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "ayoe",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-29_11-06-15-748_Bismuth Valley v2.4.1_2026.09.03.sdfz",
+   "date": "2026-12-29T11:06:15Z",
+   "map": "Bismuth Valley v2.4.1",
+   "durationSec": 1302,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "FAJUK21",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Go_Ten",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Rupitox",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "fuy2",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "monster_dsd",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "wen0010",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-29_11-35-59-577_Swirly Rock v1.1_2026.09.03.sdfz",
+   "date": "2026-12-29T11:35:59Z",
+   "map": "Swirly Rock v1.1",
+   "durationSec": 2214,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Go_Ten",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Orgetorix",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Rupitox",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "fuy2",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "monster_dsd",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "theChiefSmith",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-29_12-20-33-755_Ice Scream v2.5.2_2026.09.03.sdfz",
+   "date": "2026-12-29T12:20:33Z",
+   "map": "Ice Scream v2.5.2",
+   "durationSec": 2010,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "EndlessAmbitions",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "QuasarNova",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Warhark",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "ihatemylife",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "monster_dsd",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "theChiefSmith",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-29_12-59-33-249_Nuclear Winter Bar 1.4_2026.09.03.sdfz",
+   "date": "2026-12-29T12:59:33Z",
+   "map": "Nuclear Winter Bar 1.4",
+   "durationSec": 2316,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "loss",
    "teammates": [],
    "opponents": [
     {
-     "name": "NorthWind",
-     "rating": 20.55,
-     "uncertainty": 2.86
+     "name": "Go_Ten",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "DrPolymer",
-     "rating": 36.58,
-     "uncertainty": 3.1
+     "name": "JabberWock",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Warhark",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "[BRP]kuroblitz",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "badsektor",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "kiwirose",
+     "rating": null,
+     "uncertainty": null
     }
    ],
-   "source": "sample"
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0028",
-   "date": "2026-11-20T18:04:00Z",
-   "map": "Hellas Basin v1.4",
-   "durationSec": 974,
-   "aiVersion": "0.2.0",
-   "aiSlots": 2,
+   "id": "2026-12-29_13-42-00-000_Scylla and Charybdis 1.1_2026.09.03.sdfz",
+   "date": "2026-12-29T13:42:00Z",
+   "map": "Scylla and Charybdis 1.1",
+   "durationSec": 1542,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "lowgroundpete",
-     "rating": 10.02,
-     "uncertainty": 2.65
+     "name": "RelaxYouDoinFine",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "QuietStorm",
-     "rating": 15.38,
-     "uncertainty": 3.05
+     "name": "StanleyBigNuts",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Warhark",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "[BRP]WAFFLEMAKER",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "[BRP]kuroblitz",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "badsektor",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "kiwirose",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "raadyn",
+     "rating": null,
+     "uncertainty": null
     }
    ],
-   "source": "sample"
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0027",
-   "date": "2026-11-20T18:24:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 1816,
-   "aiVersion": "0.2.0",
-   "aiSlots": 3,
+   "id": "2026-12-29_14-14-19-859_Coastlines_Dry_V2.2.1_2026.09.03.sdfz",
+   "date": "2026-12-29T14:14:19Z",
+   "map": "Coastlines_Dry_V2.2.1",
+   "durationSec": 2214,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "QuietStorm",
-     "rating": 15.37,
-     "uncertainty": 1.98
+     "name": "NoMore",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "Vargr",
-     "rating": 40.96,
-     "uncertainty": 2.79
+     "name": "RelaxYouDoinFine",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "mossyrock",
-     "rating": 14.18,
-     "uncertainty": 3.05
+     "name": "StanleyBigNuts",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Warhark",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "[BRP]WAFFLEMAKER",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "[BRP]kuroblitz",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "badsektor",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "kiwirose",
+     "rating": null,
+     "uncertainty": null
     }
    ],
-   "source": "sample"
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0026",
-   "date": "2026-11-20T19:53:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 1771,
-   "aiVersion": "0.2.0",
-   "aiSlots": 3,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "SlowRoller",
-     "rating": 28.62,
-     "uncertainty": 3.51
-    },
-    {
-     "name": "mossyrock",
-     "rating": 13.69,
-     "uncertainty": 3.85
-    },
-    {
-     "name": "lowgroundpete",
-     "rating": 10.12,
-     "uncertainty": 4.19
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0029",
-   "date": "2026-11-21T19:07:00Z",
-   "map": "All That Glitters v2.2",
-   "durationSec": 1643,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Ironclad_IE",
-     "rating": 25.64,
-     "uncertainty": 2.31
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0030",
-   "date": "2026-11-21T20:26:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 2043,
-   "aiVersion": "0.2.0",
-   "aiSlots": 2,
+   "id": "2026-12-29_14-54-59-044_Hotlips Remake v3.2_2026.09.03.sdfz",
+   "date": "2026-12-29T14:54:59Z",
+   "map": "Hotlips Remake v3.2",
+   "durationSec": 3366,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "loss",
    "teammates": [],
    "opponents": [
     {
-     "name": "mossyrock",
-     "rating": 14.23,
-     "uncertainty": 1.67
+     "name": "NoMore",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "pewpewlazer",
-     "rating": 22.68,
-     "uncertainty": 3.56
+     "name": "RelaxYouDoinFine",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "[BRP]WAFFLEMAKER",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "[BRP]kuroblitz",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "badsektor",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "kiwirose",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "moonfoxy",
+     "rating": null,
+     "uncertainty": null
     }
    ],
-   "source": "sample"
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0031",
-   "date": "2026-11-21T21:25:00Z",
-   "map": "Throne v8",
-   "durationSec": 1810,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
+   "id": "2026-12-29_16-02-29-267_Cells 1.2_2026.09.03.sdfz",
+   "date": "2026-12-29T16:02:29Z",
+   "map": "Cells 1.2",
+   "durationSec": 1578,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "mossyrock",
-     "rating": 14.06,
-     "uncertainty": 1.7
+     "name": "Hexanio",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "SikesOut4U",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "VioletTusk",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Warhark",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Whiskeyjack1011",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Zabka",
+     "rating": null,
+     "uncertainty": null
     }
    ],
-   "source": "sample"
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0032",
-   "date": "2026-11-22T21:54:00Z",
-   "map": "Tempest Dry 1.2",
-   "durationSec": 1429,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
+   "id": "2026-12-29_16-33-33-094_Thermal Shock v1.1_2026.09.03.sdfz",
+   "date": "2026-12-29T16:33:33Z",
+   "map": "Thermal Shock v1.1",
+   "durationSec": 60,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "short",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Arei",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Hexanio",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Iajgreed",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Krzyn8",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Whiskeyjack1011",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Yokitosama",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Zabka",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-29_16-37-52-093_Thermal Shock v1.1_2026.09.03.sdfz",
+   "date": "2026-12-29T16:37:52Z",
+   "map": "Thermal Shock v1.1",
+   "durationSec": 2814,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "Brannagh",
-     "rating": 13.91,
-     "uncertainty": 1.63
+     "name": "Arei",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Hexanio",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Iajgreed",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "PhantomEvo",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Whiskeyjack1011",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Yokitosama",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Zabka",
+     "rating": null,
+     "uncertainty": null
     }
    ],
-   "source": "sample"
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0034",
-   "date": "2026-11-23T18:09:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 2971,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
+   "id": "2026-12-29_17-30-03-204_Esker Creek 1.3_2026.09.03.sdfz",
+   "date": "2026-12-29T17:30:03Z",
+   "map": "Esker Creek 1.3",
+   "durationSec": 1686,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Arei",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Iajgreed",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Ratch99",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "ReaperofKnights",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Whiskeyjack1011",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Zabka",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "havefun",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-29_18-02-36-799_Hera Planum 0.9.2_2026.09.03.sdfz",
+   "date": "2026-12-29T18:02:36Z",
+   "map": "Hera Planum 0.9.2",
+   "durationSec": 1362,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Arei",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Iajgreed",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Leszek12191",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Ratch99",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Whiskeyjack1011",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Zabka",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "havefun",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-29_18-30-46-950_Proving Grounds v1.0_2026.09.03.sdfz",
+   "date": "2026-12-29T18:30:46Z",
+   "map": "Proving Grounds v1.0",
+   "durationSec": 1476,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Arei",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Hexanio",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Iajgreed",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Julesz",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "TheEnzo",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Whiskeyjack1011",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "havefun",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-29_18-59-16-999_Darkside v3.0_2026.09.03.sdfz",
+   "date": "2026-12-29T18:59:16Z",
+   "map": "Darkside v3.0",
+   "durationSec": 1932,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Arei",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Hexanio",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Julesz",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "TheEnzo",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Whiskeyjack1011",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "goodzilla",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "havefun",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-29_19-34-41-714_Baryon Tar Lake v1.1_2026.09.03.sdfz",
+   "date": "2026-12-29T19:34:41Z",
+   "map": "Baryon Tar Lake v1.1",
+   "durationSec": 2232,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Agent_V",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Arei",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Hexanio",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "RelaxYouDoinFine",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "TheOperative",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "Whiskeyjack1011",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "goodzilla",
+     "rating": null,
+     "uncertainty": null
+    },
+    {
+     "name": "quejour",
+     "rating": null,
+     "uncertainty": null
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-29_20-20-15-148_White Fire Remake 1.3_2026.09.03.sdfz",
+   "date": "2026-12-29T20:20:15Z",
+   "map": "White Fire Remake 1.3",
+   "durationSec": 2766,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "loss",
    "teammates": [],
    "opponents": [
     {
-     "name": "QuietStorm",
-     "rating": 14.99,
-     "uncertainty": 3.15
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0033",
-   "date": "2026-11-23T19:19:00Z",
-   "map": "All That Glitters v2.2",
-   "durationSec": 1743,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "mossyrock",
-     "rating": 14.23,
-     "uncertainty": 2.37
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0035",
-   "date": "2026-11-24T19:50:00Z",
-   "map": "Tempest Dry 1.2",
-   "durationSec": 2510,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Hexfire",
-     "rating": 15.03,
-     "uncertainty": 4.41
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0036",
-   "date": "2026-11-24T21:06:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 1122,
-   "aiVersion": "0.2.0",
-   "aiSlots": 3,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "lowgroundpete",
-     "rating": 10.19,
-     "uncertainty": 4.01
-    },
-    {
-     "name": "Ironclad_IE",
-     "rating": 25.6,
-     "uncertainty": 1.54
-    },
-    {
-     "name": "Brannagh",
-     "rating": 13.82,
-     "uncertainty": 3.38
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0038",
-   "date": "2026-11-25T18:00:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 2247,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Hexfire",
-     "rating": 14.87,
-     "uncertainty": 4.42
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0039",
-   "date": "2026-11-25T19:31:00Z",
-   "map": "Hellas Basin v1.4",
-   "durationSec": 2273,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Kestrel_7",
-     "rating": 16.02,
-     "uncertainty": 2.64
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0037",
-   "date": "2026-11-25T21:42:00Z",
-   "map": "Throne v8",
-   "durationSec": 2054,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Kestrel_7",
-     "rating": 16.26,
-     "uncertainty": 3.3
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0042",
-   "date": "2026-11-26T18:11:00Z",
-   "map": "Tempest Dry 1.2",
-   "durationSec": 2658,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "zeroflux",
-     "rating": 24.07,
-     "uncertainty": 3.7
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0040",
-   "date": "2026-11-26T19:07:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 1070,
-   "aiVersion": "0.2.0",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "lowgroundpete",
-     "rating": 10.53,
-     "uncertainty": 2.68
-    },
-    {
-     "name": "Ironclad_IE",
-     "rating": 25.33,
-     "uncertainty": 2.4
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0041",
-   "date": "2026-11-26T21:48:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 2495,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "SlowRoller",
-     "rating": 28.86,
-     "uncertainty": 3.79
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0046",
-   "date": "2026-11-27T20:02:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 2076,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Hexfire",
-     "rating": 15.29,
-     "uncertainty": 3.8
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0044",
-   "date": "2026-11-27T20:40:00Z",
-   "map": "Hellas Basin v1.4",
-   "durationSec": 1901,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "pewpewlazer",
-     "rating": 22.3,
-     "uncertainty": 2.97
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0043",
-   "date": "2026-11-27T20:54:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 1248,
-   "aiVersion": "0.2.0",
-   "aiSlots": 2,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "SlowRoller",
-     "rating": 29.32,
-     "uncertainty": 1.59
-    },
-    {
-     "name": "NorthWind",
-     "rating": 20.73,
-     "uncertainty": 1.9
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0045",
-   "date": "2026-11-27T21:10:00Z",
-   "map": "Supreme Isthmus v2.1",
-   "durationSec": 1204,
-   "aiVersion": "0.2.0",
-   "aiSlots": 2,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "DrPolymer",
-     "rating": 36.84,
-     "uncertainty": 4.04
-    },
-    {
-     "name": "SlowRoller",
-     "rating": 29.15,
-     "uncertainty": 2.2
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0048",
-   "date": "2026-11-28T20:12:00Z",
-   "map": "Supreme Isthmus v2.1",
-   "durationSec": 1385,
-   "aiVersion": "0.2.0",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "mossyrock",
-     "rating": 14.09,
-     "uncertainty": 4.48
-    },
-    {
-     "name": "sunnyside",
-     "rating": 13.95,
-     "uncertainty": 3.15
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0047",
-   "date": "2026-11-28T20:57:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 1446,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Vargr",
-     "rating": 40.83,
-     "uncertainty": 1.54
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0050",
-   "date": "2026-11-28T21:11:00Z",
-   "map": "Throne v8",
-   "durationSec": 2372,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "lowgroundpete",
-     "rating": 10.6,
-     "uncertainty": 1.9
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0049",
-   "date": "2026-11-28T21:29:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 2740,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "calibrator",
-     "rating": 18.36,
-     "uncertainty": 4.48
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0052",
-   "date": "2026-11-29T18:30:00Z",
-   "map": "Tempest Dry 1.2",
-   "durationSec": 2531,
-   "aiVersion": "0.2.0",
-   "aiSlots": 3,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Hexfire",
-     "rating": 15.65,
-     "uncertainty": 1.86
-    },
-    {
-     "name": "pewpewlazer",
-     "rating": 21.9,
-     "uncertainty": 4.28
-    },
-    {
-     "name": "zeroflux",
-     "rating": 24.35,
-     "uncertainty": 3.64
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0054",
-   "date": "2026-11-29T19:13:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 1509,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "mossyrock",
-     "rating": 14.26,
-     "uncertainty": 2.25
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0051",
-   "date": "2026-11-29T20:04:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 1551,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "QuietStorm",
-     "rating": 14.94,
-     "uncertainty": 1.51
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0053",
-   "date": "2026-11-29T21:42:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 2377,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "QuietStorm",
-     "rating": 15.07,
-     "uncertainty": 4.28
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0055",
-   "date": "2026-11-30T18:07:00Z",
-   "map": "Throne v8",
-   "durationSec": 1733,
-   "aiVersion": "0.2.0",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Brannagh",
-     "rating": 14.15,
-     "uncertainty": 3.66
-    },
-    {
-     "name": "lowgroundpete",
-     "rating": 10.77,
-     "uncertainty": 1.65
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0057",
-   "date": "2026-11-30T18:30:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 1751,
-   "aiVersion": "0.2.0",
-   "aiSlots": 2,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Ironclad_IE",
-     "rating": 25.08,
-     "uncertainty": 3.0
-    },
-    {
-     "name": "zeroflux",
-     "rating": 24.12,
-     "uncertainty": 3.94
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0056",
-   "date": "2026-11-30T20:20:00Z",
-   "map": "Throne v8",
-   "durationSec": 2307,
-   "aiVersion": "0.2.0",
-   "aiSlots": 2,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Vargr",
-     "rating": 40.54,
-     "uncertainty": 2.35
-    },
-    {
-     "name": "zeroflux",
-     "rating": 24.37,
-     "uncertainty": 2.27
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0059",
-   "date": "2026-12-01T18:53:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 2285,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "OakAndAsh",
-     "rating": 33.44,
-     "uncertainty": 3.76
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0058",
-   "date": "2026-12-01T19:02:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 1273,
-   "aiVersion": "0.2.0",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Brannagh",
-     "rating": 13.83,
-     "uncertainty": 2.46
-    },
-    {
-     "name": "Hexfire",
-     "rating": 15.56,
-     "uncertainty": 2.6
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0060",
-   "date": "2026-12-01T20:41:00Z",
-   "map": "Tempest Dry 1.2",
-   "durationSec": 1784,
-   "aiVersion": "0.2.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "QuietStorm",
-     "rating": 15.38,
-     "uncertainty": 1.78
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0061",
-   "date": "2026-12-01T21:28:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 1032,
-   "aiVersion": "0.2.0",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "pewpewlazer",
-     "rating": 22.29,
-     "uncertainty": 2.78
-    },
-    {
-     "name": "Hexfire",
-     "rating": 15.18,
-     "uncertainty": 3.79
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0064",
-   "date": "2026-12-02T20:45:00Z",
-   "map": "Supreme Isthmus v2.1",
-   "durationSec": 1424,
-   "aiVersion": "0.3.0",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Vargr",
-     "rating": 40.78,
-     "uncertainty": 3.38
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0063",
-   "date": "2026-12-02T20:54:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 2773,
-   "aiVersion": "0.3.0",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Ironclad_IE",
-     "rating": 24.78,
-     "uncertainty": 1.76
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0062",
-   "date": "2026-12-02T21:31:00Z",
-   "map": "Tempest Dry 1.2",
-   "durationSec": 2817,
-   "aiVersion": "0.3.0",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "DrPolymer",
-     "rating": 36.92,
-     "uncertainty": 4.42
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0065",
-   "date": "2026-12-03T18:49:00Z",
-   "map": "Throne v8",
-   "durationSec": 942,
-   "aiVersion": "0.3.0",
-   "aiSlots": 3,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "sunnyside",
-     "rating": 13.9,
-     "uncertainty": 3.11
-    },
-    {
-     "name": "Fennec",
-     "rating": 37.39,
-     "uncertainty": 4.49
-    },
-    {
-     "name": "DrPolymer",
-     "rating": 37.06,
-     "uncertainty": 2.34
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0066",
-   "date": "2026-12-03T19:45:00Z",
-   "map": "Hellas Basin v1.4",
-   "durationSec": 2941,
-   "aiVersion": "0.3.0",
-   "aiSlots": 3,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Ironclad_IE",
-     "rating": 25.01,
-     "uncertainty": 4.15
-    },
-    {
-     "name": "calibrator",
-     "rating": 18.24,
-     "uncertainty": 3.44
-    },
-    {
-     "name": "Fennec",
-     "rating": 37.01,
-     "uncertainty": 1.74
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0067",
-   "date": "2026-12-03T21:03:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 2096,
-   "aiVersion": "0.3.0",
-   "aiSlots": 3,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "OakAndAsh",
-     "rating": 33.42,
-     "uncertainty": 3.72
-    },
-    {
-     "name": "QuietStorm",
-     "rating": 15.59,
-     "uncertainty": 3.01
-    },
-    {
-     "name": "Ironclad_IE",
-     "rating": 24.79,
-     "uncertainty": 2.12
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0068",
-   "date": "2026-12-03T21:14:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 1346,
-   "aiVersion": "0.3.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "lowgroundpete",
-     "rating": 11.17,
-     "uncertainty": 4.36
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0070",
-   "date": "2026-12-04T19:40:00Z",
-   "map": "Supreme Isthmus v2.1",
-   "durationSec": 2186,
-   "aiVersion": "0.3.0",
-   "aiSlots": 2,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Vargr",
-     "rating": 40.78,
-     "uncertainty": 3.7
-    },
-    {
-     "name": "OakAndAsh",
-     "rating": 33.66,
-     "uncertainty": 4.49
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0069",
-   "date": "2026-12-04T20:32:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 2511,
-   "aiVersion": "0.3.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "calibrator",
-     "rating": 17.97,
-     "uncertainty": 1.66
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0071",
-   "date": "2026-12-04T21:11:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 2177,
-   "aiVersion": "0.3.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "lowgroundpete",
-     "rating": 11.19,
-     "uncertainty": 3.49
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0074",
-   "date": "2026-12-05T18:07:00Z",
-   "map": "Tempest Dry 1.2",
-   "durationSec": 1915,
-   "aiVersion": "0.3.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Brannagh",
-     "rating": 14.0,
-     "uncertainty": 3.94
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0072",
-   "date": "2026-12-05T19:11:00Z",
-   "map": "Hellas Basin v1.4",
-   "durationSec": 2621,
-   "aiVersion": "0.3.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Hexfire",
-     "rating": 14.85,
-     "uncertainty": 4.37
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0073",
-   "date": "2026-12-05T21:30:00Z",
-   "map": "All That Glitters v2.2",
-   "durationSec": 2839,
-   "aiVersion": "0.3.0",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "lowgroundpete",
-     "rating": 11.51,
-     "uncertainty": 2.09
-    },
-    {
-     "name": "pewpewlazer",
-     "rating": 21.97,
-     "uncertainty": 3.12
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0075",
-   "date": "2026-12-06T19:05:00Z",
-   "map": "Supreme Isthmus v2.1",
-   "durationSec": 2288,
-   "aiVersion": "0.3.0",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Kestrel_7",
-     "rating": 15.8,
-     "uncertainty": 2.59
-    },
-    {
-     "name": "Hexfire",
-     "rating": 14.51,
-     "uncertainty": 2.5
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0076",
-   "date": "2026-12-06T21:04:00Z",
-   "map": "Supreme Isthmus v2.1",
-   "durationSec": 1167,
-   "aiVersion": "0.3.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Brannagh",
-     "rating": 14.28,
-     "uncertainty": 1.57
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0077",
-   "date": "2026-12-06T21:18:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 1928,
-   "aiVersion": "0.3.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "calibrator",
-     "rating": 17.92,
-     "uncertainty": 4.24
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0079",
-   "date": "2026-12-07T18:08:00Z",
-   "map": "All That Glitters v2.2",
-   "durationSec": 1558,
-   "aiVersion": "0.3.0",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "lowgroundpete",
-     "rating": 11.54,
-     "uncertainty": 4.44
-    },
-    {
-     "name": "pewpewlazer",
-     "rating": 22.06,
-     "uncertainty": 4.15
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0080",
-   "date": "2026-12-07T21:01:00Z",
-   "map": "All That Glitters v2.2",
-   "durationSec": 1609,
-   "aiVersion": "0.3.0",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "DrPolymer",
-     "rating": 37.53,
-     "uncertainty": 2.2
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0078",
-   "date": "2026-12-07T21:17:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 2208,
-   "aiVersion": "0.3.0",
-   "aiSlots": 2,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "TankMommy",
-     "rating": 21.14,
-     "uncertainty": 2.88
-    },
-    {
-     "name": "NorthWind",
-     "rating": 20.54,
-     "uncertainty": 3.85
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0081",
-   "date": "2026-12-08T19:08:00Z",
-   "map": "Tempest Dry 1.2",
-   "durationSec": 1715,
-   "aiVersion": "0.3.0",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Ironclad_IE",
-     "rating": 24.73,
-     "uncertainty": 2.82
-    },
-    {
-     "name": "sunnyside",
-     "rating": 14.16,
-     "uncertainty": 2.06
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0082",
-   "date": "2026-12-08T19:23:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 1930,
-   "aiVersion": "0.3.0",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "zeroflux",
-     "rating": 23.78,
-     "uncertainty": 4.48
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0083",
-   "date": "2026-12-08T21:29:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 2102,
-   "aiVersion": "0.3.0",
-   "aiSlots": 3,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "sunnyside",
-     "rating": 13.97,
-     "uncertainty": 2.2
-    },
-    {
-     "name": "Hexfire",
-     "rating": 14.51,
-     "uncertainty": 1.65
-    },
-    {
-     "name": "Kestrel_7",
-     "rating": 15.74,
-     "uncertainty": 3.3
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0085",
-   "date": "2026-12-09T18:52:00Z",
-   "map": "Hellas Basin v1.4",
-   "durationSec": 1056,
-   "aiVersion": "0.3.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Kestrel_7",
-     "rating": 16.24,
-     "uncertainty": 3.3
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0084",
-   "date": "2026-12-09T20:34:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 925,
-   "aiVersion": "0.3.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "QuietStorm",
-     "rating": 15.42,
-     "uncertainty": 1.82
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0086",
-   "date": "2026-12-09T20:38:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 1733,
-   "aiVersion": "0.3.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Brannagh",
-     "rating": 14.16,
-     "uncertainty": 1.59
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0087",
-   "date": "2026-12-09T20:49:00Z",
-   "map": "Tempest Dry 1.2",
-   "durationSec": 1273,
-   "aiVersion": "0.3.0",
-   "aiSlots": 2,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "calibrator",
-     "rating": 18.02,
-     "uncertainty": 3.46
-    },
-    {
-     "name": "DrPolymer",
-     "rating": 37.71,
-     "uncertainty": 2.69
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0089",
-   "date": "2026-12-10T18:01:00Z",
-   "map": "Supreme Isthmus v2.1",
-   "durationSec": 1541,
-   "aiVersion": "0.3.1",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "lowgroundpete",
-     "rating": 11.53,
-     "uncertainty": 2.77
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0090",
-   "date": "2026-12-10T18:36:00Z",
-   "map": "All That Glitters v2.2",
-   "durationSec": 1264,
-   "aiVersion": "0.3.1",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "QuietStorm",
-     "rating": 15.6,
-     "uncertainty": 3.22
-    },
-    {
-     "name": "Hexfire",
-     "rating": 14.93,
-     "uncertainty": 4.28
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0088",
-   "date": "2026-12-10T21:10:00Z",
-   "map": "Throne v8",
-   "durationSec": 2363,
-   "aiVersion": "0.3.1",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "zeroflux",
-     "rating": 23.89,
-     "uncertainty": 2.74
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0094",
-   "date": "2026-12-11T19:38:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 1688,
-   "aiVersion": "0.3.1",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "lowgroundpete",
-     "rating": 11.45,
-     "uncertainty": 1.62
-    },
-    {
-     "name": "Kestrel_7",
-     "rating": 15.97,
-     "uncertainty": 3.19
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0093",
-   "date": "2026-12-11T20:38:00Z",
-   "map": "Throne v8",
-   "durationSec": 1703,
-   "aiVersion": "0.3.1",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "TankMommy",
-     "rating": 21.1,
-     "uncertainty": 3.99
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0092",
-   "date": "2026-12-11T21:53:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 1118,
-   "aiVersion": "0.3.1",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Vargr",
-     "rating": 40.81,
-     "uncertainty": 3.32
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0091",
-   "date": "2026-12-11T21:56:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 2471,
-   "aiVersion": "0.3.1",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "QuietStorm",
-     "rating": 15.26,
-     "uncertainty": 2.97
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0095",
-   "date": "2026-12-12T20:40:00Z",
-   "map": "Hellas Basin v1.4",
-   "durationSec": 2620,
-   "aiVersion": "0.3.1",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "pewpewlazer",
-     "rating": 22.36,
-     "uncertainty": 2.42
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0096",
-   "date": "2026-12-13T18:00:00Z",
-   "map": "Throne v8",
-   "durationSec": 1863,
-   "aiVersion": "0.3.1",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "QuietStorm",
-     "rating": 15.42,
-     "uncertainty": 2.84
-    },
-    {
-     "name": "Hexfire",
-     "rating": 14.97,
-     "uncertainty": 3.36
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0097",
-   "date": "2026-12-13T19:31:00Z",
-   "map": "Tempest Dry 1.2",
-   "durationSec": 1275,
-   "aiVersion": "0.3.1",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "calibrator",
-     "rating": 18.01,
-     "uncertainty": 3.91
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0101",
-   "date": "2026-12-14T18:46:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 2039,
-   "aiVersion": "0.3.1",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "SlowRoller",
-     "rating": 29.11,
-     "uncertainty": 3.54
-    },
-    {
-     "name": "Ironclad_IE",
-     "rating": 24.9,
-     "uncertainty": 4.19
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0099",
-   "date": "2026-12-14T18:49:00Z",
-   "map": "Throne v8",
-   "durationSec": 1576,
-   "aiVersion": "0.3.1",
-   "aiSlots": 3,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Vargr",
-     "rating": 40.78,
-     "uncertainty": 3.56
-    },
-    {
-     "name": "NorthWind",
-     "rating": 20.94,
-     "uncertainty": 3.66
-    },
-    {
-     "name": "DrPolymer",
-     "rating": 37.57,
-     "uncertainty": 2.16
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0098",
-   "date": "2026-12-14T21:19:00Z",
-   "map": "Supreme Isthmus v2.1",
-   "durationSec": 1227,
-   "aiVersion": "0.3.1",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Vargr",
-     "rating": 41.06,
-     "uncertainty": 1.66
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0100",
-   "date": "2026-12-14T21:51:00Z",
-   "map": "Hellas Basin v1.4",
-   "durationSec": 2957,
-   "aiVersion": "0.3.1",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "mossyrock",
-     "rating": 14.59,
-     "uncertainty": 4.39
-    },
-    {
-     "name": "TankMommy",
-     "rating": 20.83,
-     "uncertainty": 2.94
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0103",
-   "date": "2026-12-15T21:15:00Z",
-   "map": "Throne v8",
-   "durationSec": 1097,
-   "aiVersion": "0.3.1",
-   "aiSlots": 3,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "QuietStorm",
-     "rating": 15.09,
-     "uncertainty": 2.39
-    },
-    {
-     "name": "mossyrock",
-     "rating": 14.4,
-     "uncertainty": 3.05
-    },
-    {
-     "name": "pewpewlazer",
-     "rating": 22.51,
-     "uncertainty": 2.43
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0102",
-   "date": "2026-12-15T21:43:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 1328,
-   "aiVersion": "0.3.1",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "SlowRoller",
-     "rating": 29.12,
-     "uncertainty": 2.26
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0105",
-   "date": "2026-12-16T18:57:00Z",
-   "map": "Supreme Isthmus v2.1",
-   "durationSec": 1447,
-   "aiVersion": "0.3.1",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "QuietStorm",
-     "rating": 15.06,
-     "uncertainty": 2.11
-    },
-    {
-     "name": "zeroflux",
-     "rating": 23.76,
-     "uncertainty": 3.37
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0104",
-   "date": "2026-12-16T19:50:00Z",
-   "map": "Hellas Basin v1.4",
-   "durationSec": 2900,
-   "aiVersion": "0.3.1",
-   "aiSlots": 3,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "NorthWind",
-     "rating": 20.92,
-     "uncertainty": 2.18
-    },
-    {
-     "name": "Kestrel_7",
-     "rating": 15.9,
-     "uncertainty": 3.46
-    },
-    {
-     "name": "Ironclad_IE",
-     "rating": 24.54,
-     "uncertainty": 1.57
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0106",
-   "date": "2026-12-16T21:01:00Z",
-   "map": "Tempest Dry 1.2",
-   "durationSec": 1292,
-   "aiVersion": "0.3.1",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Vargr",
-     "rating": 40.51,
-     "uncertainty": 1.69
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0107",
-   "date": "2026-12-16T21:48:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 2918,
-   "aiVersion": "0.3.1",
-   "aiSlots": 3,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "mossyrock",
-     "rating": 14.32,
-     "uncertainty": 2.25
+     "name": "Arei",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "pewpewlazer",
-     "rating": 22.69,
-     "uncertainty": 4.21
+     "name": "Chardski123",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "Fennec",
-     "rating": 37.01,
-     "uncertainty": 1.63
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0109",
-   "date": "2026-12-17T18:12:00Z",
-   "map": "Throne v8",
-   "durationSec": 2857,
-   "aiVersion": "0.3.1",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "TankMommy",
-     "rating": 20.93,
-     "uncertainty": 3.65
-    },
-    {
-     "name": "SlowRoller",
-     "rating": 29.37,
-     "uncertainty": 1.52
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0108",
-   "date": "2026-12-17T18:26:00Z",
-   "map": "Supreme Isthmus v2.1",
-   "durationSec": 1707,
-   "aiVersion": "0.3.1",
-   "aiSlots": 2,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "TankMommy",
-     "rating": 20.44,
-     "uncertainty": 1.93
-    },
-    {
-     "name": "Ironclad_IE",
-     "rating": 24.64,
-     "uncertainty": 2.1
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0110",
-   "date": "2026-12-17T19:06:00Z",
-   "map": "Throne v8",
-   "durationSec": 1978,
-   "aiVersion": "0.3.1",
-   "aiSlots": 3,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Hexfire",
-     "rating": 14.78,
-     "uncertainty": 3.64
+     "name": "DanBoon",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "DrPolymer",
-     "rating": 37.2,
-     "uncertainty": 2.3
+     "name": "MRmessier",
+     "rating": null,
+     "uncertainty": null
     },
-    {
-     "name": "Fennec",
-     "rating": 36.91,
-     "uncertainty": 3.16
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0111",
-   "date": "2026-12-17T21:45:00Z",
-   "map": "Throne v8",
-   "durationSec": 1730,
-   "aiVersion": "0.3.1",
-   "aiSlots": 3,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
     {
-     "name": "SlowRoller",
-     "rating": 29.43,
-     "uncertainty": 4.33
+     "name": "Whiskeyjack1011",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "mossyrock",
-     "rating": 14.07,
-     "uncertainty": 3.74
+     "name": "ddx_p9",
+     "rating": null,
+     "uncertainty": null
     },
-    {
-     "name": "zeroflux",
-     "rating": 24.17,
-     "uncertainty": 2.48
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0114",
-   "date": "2026-12-18T18:35:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 1074,
-   "aiVersion": "0.4.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Vargr",
-     "rating": 40.73,
-     "uncertainty": 3.59
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0113",
-   "date": "2026-12-18T20:24:00Z",
-   "map": "Supreme Isthmus v2.1",
-   "durationSec": 1010,
-   "aiVersion": "0.4.0",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
     {
-     "name": "Ironclad_IE",
-     "rating": 25.42,
-     "uncertainty": 1.84
+     "name": "izzeporra",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "zeroflux",
-     "rating": 23.9,
-     "uncertainty": 3.37
+     "name": "sssova",
+     "rating": null,
+     "uncertainty": null
     }
    ],
-   "source": "sample"
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0112",
-   "date": "2026-12-18T20:50:00Z",
-   "map": "Hellas Basin v1.4",
-   "durationSec": 2833,
-   "aiVersion": "0.4.0",
-   "aiSlots": 2,
+   "id": "2026-12-29_21-11-48-953_Otago 1.43_2026.09.03.sdfz",
+   "date": "2026-12-29T21:11:48Z",
+   "map": "Otago 1.43",
+   "durationSec": 1710,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "Ironclad_IE",
-     "rating": 25.0,
-     "uncertainty": 4.02
+     "name": "Karoshi",
+     "rating": null,
+     "uncertainty": null
     },
-    {
-     "name": "pewpewlazer",
-     "rating": 22.77,
-     "uncertainty": 3.59
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0115",
-   "date": "2026-12-19T18:16:00Z",
-   "map": "All That Glitters v2.2",
-   "durationSec": 2472,
-   "aiVersion": "0.4.0",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
     {
-     "name": "QuietStorm",
-     "rating": 15.45,
-     "uncertainty": 1.82
+     "name": "Sions",
+     "rating": null,
+     "uncertainty": null
     },
-    {
-     "name": "lowgroundpete",
-     "rating": 11.73,
-     "uncertainty": 2.12
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0116",
-   "date": "2026-12-20T19:13:00Z",
-   "map": "Supreme Isthmus v2.1",
-   "durationSec": 1443,
-   "aiVersion": "0.4.0",
-   "aiSlots": 1,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "DrPolymer",
-     "rating": 37.23,
-     "uncertainty": 1.79
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0117",
-   "date": "2026-12-21T19:05:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 1098,
-   "aiVersion": "0.4.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Brannagh",
-     "rating": 14.6,
-     "uncertainty": 3.65
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0118",
-   "date": "2026-12-21T21:10:00Z",
-   "map": "Hellas Basin v1.4",
-   "durationSec": 2591,
-   "aiVersion": "0.4.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "SlowRoller",
-     "rating": 29.06,
-     "uncertainty": 1.59
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0122",
-   "date": "2026-12-22T18:42:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 1231,
-   "aiVersion": "0.4.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "lowgroundpete",
-     "rating": 11.43,
-     "uncertainty": 2.97
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0119",
-   "date": "2026-12-22T18:55:00Z",
-   "map": "All That Glitters v2.2",
-   "durationSec": 1272,
-   "aiVersion": "0.4.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "calibrator",
-     "rating": 18.25,
-     "uncertainty": 3.22
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0121",
-   "date": "2026-12-22T20:06:00Z",
-   "map": "Tempest Dry 1.2",
-   "durationSec": 1967,
-   "aiVersion": "0.4.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "calibrator",
-     "rating": 18.38,
-     "uncertainty": 3.23
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0120",
-   "date": "2026-12-22T21:15:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 1121,
-   "aiVersion": "0.4.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "OakAndAsh",
-     "rating": 33.94,
-     "uncertainty": 1.51
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0126",
-   "date": "2026-12-23T18:48:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 1574,
-   "aiVersion": "0.4.0",
-   "aiSlots": 3,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
     {
-     "name": "Vargr",
-     "rating": 40.56,
-     "uncertainty": 4.39
+     "name": "Veviistyle",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "Ironclad_IE",
-     "rating": 26.16,
-     "uncertainty": 1.8
+     "name": "WhiteChimpGhost",
+     "rating": null,
+     "uncertainty": null
     },
-    {
-     "name": "Brannagh",
-     "rating": 15.08,
-     "uncertainty": 2.65
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0125",
-   "date": "2026-12-23T19:05:00Z",
-   "map": "Tempest Dry 1.2",
-   "durationSec": 1874,
-   "aiVersion": "0.4.0",
-   "aiSlots": 3,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
     {
-     "name": "Fennec",
-     "rating": 37.03,
-     "uncertainty": 3.02
+     "name": "ddx_p9",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "Brannagh",
-     "rating": 14.58,
-     "uncertainty": 2.3
+     "name": "oversize",
+     "rating": null,
+     "uncertainty": null
     },
-    {
-     "name": "TankMommy",
-     "rating": 20.95,
-     "uncertainty": 3.76
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0124",
-   "date": "2026-12-23T20:56:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 2327,
-   "aiVersion": "0.4.0",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
     {
-     "name": "Ironclad_IE",
-     "rating": 25.7,
-     "uncertainty": 3.24
+     "name": "sssova",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "Hexfire",
-     "rating": 14.96,
-     "uncertainty": 3.07
+     "name": "xoxlandia",
+     "rating": null,
+     "uncertainty": null
     }
    ],
-   "source": "sample"
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0123",
-   "date": "2026-12-23T21:47:00Z",
-   "map": "All That Glitters v2.2",
-   "durationSec": 2423,
-   "aiVersion": "0.4.0",
-   "aiSlots": 3,
+   "id": "2026-12-29_21-45-13-754_All That Simmers v1.1.1_2026.09.03.sdfz",
+   "date": "2026-12-29T21:45:13Z",
+   "map": "All That Simmers v1.1.1",
+   "durationSec": 2016,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
-    {
-     "name": "Brannagh",
-     "rating": 14.87,
-     "uncertainty": 2.12
-    },
     {
-     "name": "QuietStorm",
-     "rating": 15.43,
-     "uncertainty": 2.29
+     "name": "DeadlyDale",
+     "rating": null,
+     "uncertainty": null
     },
-    {
-     "name": "sunnyside",
-     "rating": 14.15,
-     "uncertainty": 4.2
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0128",
-   "date": "2026-12-24T18:01:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 2661,
-   "aiVersion": "0.4.0",
-   "aiSlots": 2,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
     {
-     "name": "NorthWind",
-     "rating": 21.19,
-     "uncertainty": 3.6
+     "name": "RSV4RF",
+     "rating": null,
+     "uncertainty": null
     },
-    {
-     "name": "Vargr",
-     "rating": 40.98,
-     "uncertainty": 3.26
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0127",
-   "date": "2026-12-24T18:27:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 951,
-   "aiVersion": "0.4.0",
-   "aiSlots": 3,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
     {
-     "name": "zeroflux",
-     "rating": 23.75,
-     "uncertainty": 2.7
+     "name": "Sions",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "OakAndAsh",
-     "rating": 34.34,
-     "uncertainty": 3.87
+     "name": "Veviistyle",
+     "rating": null,
+     "uncertainty": null
     },
-    {
-     "name": "mossyrock",
-     "rating": 14.09,
-     "uncertainty": 3.58
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0129",
-   "date": "2026-12-25T20:40:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 2538,
-   "aiVersion": "0.4.0",
-   "aiSlots": 3,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
     {
-     "name": "Ironclad_IE",
-     "rating": 26.39,
-     "uncertainty": 3.64
+     "name": "WhiteChimpGhost",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "TankMommy",
-     "rating": 21.36,
-     "uncertainty": 3.39
+     "name": "oversize",
+     "rating": null,
+     "uncertainty": null
     },
-    {
-     "name": "sunnyside",
-     "rating": 13.97,
-     "uncertainty": 2.25
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0131",
-   "date": "2026-12-25T21:03:00Z",
-   "map": "Tempest Dry 1.2",
-   "durationSec": 1718,
-   "aiVersion": "0.4.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Kestrel_7",
-     "rating": 16.2,
-     "uncertainty": 3.06
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0130",
-   "date": "2026-12-25T21:58:00Z",
-   "map": "Throne v8",
-   "durationSec": 2243,
-   "aiVersion": "0.4.0",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
     {
-     "name": "Hexfire",
-     "rating": 15.35,
-     "uncertainty": 3.83
+     "name": "sssova",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "NorthWind",
-     "rating": 21.6,
-     "uncertainty": 2.67
+     "name": "xoxlandia",
+     "rating": null,
+     "uncertainty": null
     }
    ],
-   "source": "sample"
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
   },
   {
-   "id": "sample0132",
-   "date": "2026-12-26T21:32:00Z",
-   "map": "Tempest Dry 1.2",
-   "durationSec": 2771,
-   "aiVersion": "0.4.0",
-   "aiSlots": 2,
+   "id": "2026-12-29_22-22-10-070_Starwatcher 1.0_2026.09.03.sdfz",
+   "date": "2026-12-29T22:22:10Z",
+   "map": "Starwatcher 1.0",
+   "durationSec": 2928,
+   "aiVersion": "unknown",
+   "aiSlots": 8,
    "result": "win",
    "teammates": [],
    "opponents": [
     {
-     "name": "lowgroundpete",
-     "rating": 11.36,
-     "uncertainty": 2.13
+     "name": "Hexanio",
+     "rating": null,
+     "uncertainty": null
     },
-    {
-     "name": "calibrator",
-     "rating": 18.29,
-     "uncertainty": 3.55
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0133",
-   "date": "2026-12-27T18:03:00Z",
-   "map": "All That Glitters v2.2",
-   "durationSec": 2342,
-   "aiVersion": "0.4.0",
-   "aiSlots": 3,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
     {
-     "name": "QuietStorm",
-     "rating": 15.1,
-     "uncertainty": 3.24
+     "name": "Sions",
+     "rating": null,
+     "uncertainty": null
     },
     {
-     "name": "Kestrel_7",
-     "rating": 16.62,
-     "uncertainty": 1.83
+     "name": "Sir_Meow",
+     "rating": null,
+     "uncertainty": null
     },
-    {
-     "name": "mossyrock",
-     "rating": 14.26,
-     "uncertainty": 2.41
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0135",
-   "date": "2026-12-27T21:23:00Z",
-   "map": "Altair Crossing v4.1",
-   "durationSec": 2817,
-   "aiVersion": "0.4.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "QuietStorm",
-     "rating": 15.43,
-     "uncertainty": 4.49
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0134",
-   "date": "2026-12-27T21:57:00Z",
-   "map": "Throne v8",
-   "durationSec": 1691,
-   "aiVersion": "0.4.0",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
     {
-     "name": "Ironclad_IE",
-     "rating": 26.69,
-     "uncertainty": 2.91
+     "name": "WoodenStick",
+     "rating": null,
+     "uncertainty": null
     },
-    {
-     "name": "pewpewlazer",
-     "rating": 23.1,
-     "uncertainty": 3.19
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0136",
-   "date": "2026-12-28T19:04:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 2872,
-   "aiVersion": "0.4.0",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
     {
-     "name": "QuietStorm",
-     "rating": 15.91,
-     "uncertainty": 1.51
+     "name": "dYEST",
+     "rating": null,
+     "uncertainty": null
     },
-    {
-     "name": "Ironclad_IE",
-     "rating": 26.9,
-     "uncertainty": 3.67
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0139",
-   "date": "2026-12-28T19:15:00Z",
-   "map": "Red Comet Remake 1.8",
-   "durationSec": 1484,
-   "aiVersion": "0.4.0",
-   "aiSlots": 2,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
     {
-     "name": "QuietStorm",
-     "rating": 15.74,
-     "uncertainty": 4.06
+     "name": "oversize",
+     "rating": null,
+     "uncertainty": null
     },
-    {
-     "name": "NorthWind",
-     "rating": 21.29,
-     "uncertainty": 2.06
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0137",
-   "date": "2026-12-28T20:04:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 1249,
-   "aiVersion": "0.4.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "Ironclad_IE",
-     "rating": 26.89,
-     "uncertainty": 3.48
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0138",
-   "date": "2026-12-28T21:31:00Z",
-   "map": "Hellas Basin v1.4",
-   "durationSec": 2229,
-   "aiVersion": "0.4.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "zeroflux",
-     "rating": 23.86,
-     "uncertainty": 3.85
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0140",
-   "date": "2026-12-29T18:42:00Z",
-   "map": "Hellas Basin v1.4",
-   "durationSec": 1270,
-   "aiVersion": "0.4.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
-    {
-     "name": "lowgroundpete",
-     "rating": 11.51,
-     "uncertainty": 3.51
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0142",
-   "date": "2026-12-29T20:03:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 2912,
-   "aiVersion": "0.4.0",
-   "aiSlots": 2,
-   "result": "loss",
-   "teammates": [],
-   "opponents": [
     {
-     "name": "Ironclad_IE",
-     "rating": 26.91,
-     "uncertainty": 2.24
+     "name": "sssova",
+     "rating": null,
+     "uncertainty": null
     },
-    {
-     "name": "Vargr",
-     "rating": 40.71,
-     "uncertainty": 1.99
-    }
-   ],
-   "source": "sample"
-  },
-  {
-   "id": "sample0141",
-   "date": "2026-12-29T21:09:00Z",
-   "map": "Comet Catcher Redux v3.1",
-   "durationSec": 1379,
-   "aiVersion": "0.4.0",
-   "aiSlots": 1,
-   "result": "win",
-   "teammates": [],
-   "opponents": [
     {
-     "name": "calibrator",
-     "rating": 18.65,
-     "uncertainty": 3.17
+     "name": "xoxlandia",
+     "rating": null,
+     "uncertainty": null
     }
    ],
-   "source": "sample"
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
   }
- ]
+ ],
+ "updated": "2026-12-30T09:26:29Z"
 }
