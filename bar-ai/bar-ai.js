@@ -194,13 +194,17 @@
     let out = "";
     for (let v = lo; v <= hi + 1e-9; v += step) out += `<line class="grid" x1="${pad.l}" x2="${W - pad.r}" y1="${y(v)}" y2="${y(v)}"/><text class="axis" x="${pad.l - 8}" y="${y(v) + 4}" text-anchor="end">${fmt(v)}</text>`;
     const label = (g) => verName(g.aiVersion);
-    let prev = null;
+    let prev = null, lastLabelEnd = -Infinity;
     pts.forEach((p) => {
       if (!p.g) return;
       const l = label(p.g);
       if (l !== prev && (prev !== null || versions.length > 1)) {
         const vx = x(prev === null ? p.i : p.i - 0.5);
-        out += `<line class="vline" x1="${vx}" x2="${vx}" y1="${pad.t}" y2="${H - pad.b}"/><text class="vlabel" x="${vx + 4}" y="${pad.t + 10}">${esc(l)}</text>`;
+        out += `<line class="vline" x1="${vx}" x2="${vx}" y1="${pad.t}" y2="${H - pad.b}"><title>${esc(l)}</title></line>`;
+        if (vx > lastLabelEnd + 4 && vx + 4 + l.length * 7 < W) {  // skip labels that would overlap
+          out += `<text class="vlabel" x="${vx + 4}" y="${pad.t + 10}">${esc(l)}</text>`;
+          lastLabelEnd = vx + 4 + l.length * 7;
+        }
       }
       prev = l;
     });

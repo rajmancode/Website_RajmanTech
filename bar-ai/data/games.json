@@ -7,6 +7,7 @@
    "durationSec": 0,
    "aiVersion": "0.1.0",
    "versionSource": "replay",
+   "aiBonus": 0,
    "gameId": "d59f2d6bb973a036bd778aa6a0fd236d",
    "aiSlots": 8,
    "result": "unknown",
@@ -56,6 +57,7 @@
    "durationSec": 0,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "12a42d6bbb9e4367ccb3498b54189dac",
    "aiSlots": 8,
    "result": "unknown",
@@ -105,6 +107,7 @@
    "durationSec": 4338,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "12c82d6b30bb17da9d27851fb077da6f",
    "aiSlots": 8,
    "result": "win",
@@ -154,6 +157,7 @@
    "durationSec": 3870,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "84ce2d6b1a6c2cc21f478b3fdbbd0f3c",
    "aiSlots": 8,
    "result": "loss",
@@ -203,6 +207,7 @@
    "durationSec": 3030,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "d4d12d6bc584a8ad3ad323aeac24192e",
    "aiSlots": 8,
    "result": "loss",
@@ -252,6 +257,7 @@
    "durationSec": 0,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "7bd42d6b848eefde509fe14f61547f23",
    "aiSlots": 8,
    "result": "unknown",
@@ -301,6 +307,7 @@
    "durationSec": 0,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "15312e6b6420134df676a8af37ffabfb",
    "aiSlots": 8,
    "result": "unknown",
@@ -350,6 +357,7 @@
    "durationSec": 4074,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "0a3b2e6bbdeb9e457bc1b22075a3f6be",
    "aiSlots": 8,
    "result": "win",
@@ -399,6 +407,7 @@
    "durationSec": 3354,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "55412e6b4100b566c9c5c20256e25ae8",
    "aiSlots": 8,
    "result": "win",
@@ -448,6 +457,7 @@
    "durationSec": 0,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "fe482e6be18fb4c6863560ed1bb7c6e6",
    "aiSlots": 8,
    "result": "unknown",
@@ -497,6 +507,7 @@
    "durationSec": 0,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "944d2e6b52d703ca45116aade68deff1",
    "aiSlots": 8,
    "result": "unknown",
@@ -546,6 +557,7 @@
    "durationSec": 0,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "8b502e6bdc3087ac0f3721d80ad06d01",
    "aiSlots": 8,
    "result": "unknown",
@@ -595,6 +607,7 @@
    "durationSec": 882,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "c0542e6be57ca02304106c41cad386bf",
    "aiSlots": 8,
    "result": "loss",
@@ -644,6 +657,7 @@
    "durationSec": 0,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "d0582e6b7254e23500b5103924275bf4",
    "aiSlots": 8,
    "result": "unknown",
@@ -693,6 +707,7 @@
    "durationSec": 0,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "5e7d2e6b76db1300bd1f4b381454e3f5",
    "aiSlots": 8,
    "result": "unknown",
@@ -742,6 +757,7 @@
    "durationSec": 0,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "76912e6b169a7db6dc2a2938fe4ed640",
    "aiSlots": 8,
    "result": "unknown",
@@ -791,6 +807,7 @@
    "durationSec": 0,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "1ea52e6b9437a54855061ff163669466",
    "aiSlots": 8,
    "result": "unknown",
@@ -840,6 +857,7 @@
    "durationSec": 0,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "bbb32e6b10b2683879fd4e9c7c5847b5",
    "aiSlots": 8,
    "result": "unknown",
@@ -889,6 +907,7 @@
    "durationSec": 0,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "2dc52e6bcb7ab67a20f75132c83ade8a",
    "aiSlots": 8,
    "result": "unknown",
@@ -938,6 +957,7 @@
    "durationSec": 3036,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "39ce2e6bc494a8e60da1aadf18e60e88",
    "aiSlots": 8,
    "result": "win",
@@ -987,6 +1007,7 @@
    "durationSec": 3552,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "5ed92e6b51e7b31961e1334eff690b7f",
    "aiSlots": 8,
    "result": "win",
@@ -1036,6 +1057,7 @@
    "durationSec": 0,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "56eb2e6bee1ab7c68f220775f8eaf7fa",
    "aiSlots": 8,
    "result": "unknown",
@@ -1085,6 +1107,7 @@
    "durationSec": 3738,
    "aiVersion": "0.2.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "55f62e6b99a5dee7010374e20158e458",
    "aiSlots": 8,
    "result": "win",
@@ -1134,6 +1157,7 @@
    "durationSec": 4086,
    "aiVersion": "0.3.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "4c042f6bca1936a7ec05cf9a7adf9c2d",
    "aiSlots": 8,
    "result": "win",
@@ -1183,6 +1207,7 @@
    "durationSec": 3846,
    "aiVersion": "0.4.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "d4942f6bdb38c29eb3e344c01760de51",
    "aiSlots": 8,
    "result": "win",
@@ -1232,6 +1257,7 @@
    "durationSec": 3126,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "aba02f6bc38164c7c80ad453534d37c3",
    "aiSlots": 8,
    "result": "win",
@@ -1281,6 +1307,7 @@
    "durationSec": 2484,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "dda62f6b30750f84fb966c4dbe3688d3",
    "aiSlots": 8,
    "result": "win",
@@ -1330,6 +1357,7 @@
    "durationSec": 2820,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "b0ae2f6bf9c8a3c3faf54b007f693b51",
    "aiSlots": 8,
    "result": "win",
@@ -1379,6 +1407,7 @@
    "durationSec": 2610,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "5cb22f6b0deb0597683cdb534325b2c3",
    "aiSlots": 8,
    "result": "win",
@@ -1428,6 +1457,7 @@
    "durationSec": 2232,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "65c12f6b7b4903d9972fec6f388fa0a8",
    "aiSlots": 8,
    "result": "win",
@@ -1477,6 +1507,7 @@
    "durationSec": 2310,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "d6c42f6bc83fc5acd36c458e8db7b98d",
    "aiSlots": 8,
    "result": "win",
@@ -1526,6 +1557,7 @@
    "durationSec": 2298,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 0,
    "gameId": "67c72f6b791c844b3549ac9ac6ccdcae",
    "aiSlots": 8,
    "result": "win",
@@ -1575,6 +1607,7 @@
    "durationSec": 2004,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "23cc2f6b0f48ef54a6e6a686c1197335",
    "aiSlots": 8,
    "result": "win",
@@ -1624,6 +1657,7 @@
    "durationSec": 1902,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "dad02f6bca6c78bfa21ddb81ffcb1cb0",
    "aiSlots": 8,
    "result": "win",
@@ -1673,6 +1707,7 @@
    "durationSec": 2058,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "d9da2f6b4ef288be090719ed63853cfd",
    "aiSlots": 8,
    "result": "win",
@@ -1722,6 +1757,7 @@
    "durationSec": 0,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "dce12f6be2b815f58b82034777c904bb",
    "aiSlots": 8,
    "result": "unknown",
@@ -1771,6 +1807,7 @@
    "durationSec": 0,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "35e82f6bff00fc17eb7f9d261763c550",
    "aiSlots": 8,
    "result": "unknown",
@@ -1820,6 +1857,7 @@
    "durationSec": 2442,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "1bf12f6b6cbc1362d6e1981af5442354",
    "aiSlots": 8,
    "result": "win",
@@ -1869,6 +1907,7 @@
    "durationSec": 0,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "e7fd2f6bbc55a99caefa4f0cdab6b6e6",
    "aiSlots": 8,
    "result": "unknown",
@@ -1918,6 +1957,7 @@
    "durationSec": 1902,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "3e0a306bb40b4b06ef702160aec6948e",
    "aiSlots": 8,
    "result": "win",
@@ -1975,6 +2015,7 @@
    "durationSec": 3438,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "9514306b1b733c61bd038712ef6ef615",
    "aiSlots": 8,
    "result": "win",
@@ -2024,6 +2065,7 @@
    "durationSec": 0,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "7222306be50025cd1cfa43cb23741f1f",
    "aiSlots": 8,
    "result": "unknown",
@@ -2073,6 +2115,7 @@
    "durationSec": 2304,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "8c2c306b7010560c1539968b50761e01",
    "aiSlots": 8,
    "result": "win",
@@ -2122,6 +2165,7 @@
    "durationSec": 0,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "3733306bf1335eeac97e67b7cb336103",
    "aiSlots": 8,
    "result": "unknown",
@@ -2171,6 +2215,7 @@
    "durationSec": 0,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "534a306b981081ea33bdbd1b77c9d1f9",
    "aiSlots": 8,
    "result": "unknown",
@@ -2228,6 +2273,7 @@
    "durationSec": 2070,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "924b306bdbc717dad540d9069b93de47",
    "aiSlots": 8,
    "result": "win",
@@ -2285,6 +2331,7 @@
    "durationSec": 2184,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "3f55306b681347289a013ab8c1f6b54e",
    "aiSlots": 8,
    "result": "win",
@@ -2342,6 +2389,7 @@
    "durationSec": 0,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "cf5e306b97a6f5362a00a7849b28d7ef",
    "aiSlots": 8,
    "result": "unknown",
@@ -2391,6 +2439,7 @@
    "durationSec": 0,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "7d62306b8485cd5564dc7e94dbdfc0eb",
    "aiSlots": 8,
    "result": "unknown",
@@ -2440,6 +2489,7 @@
    "durationSec": 0,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "1166306b2471c4a55f33c8ce78cd1cea",
    "aiSlots": 8,
    "result": "unknown",
@@ -2489,6 +2539,7 @@
    "durationSec": 0,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "8a6b306b38c1f8d25224164ced38e661",
    "aiSlots": 8,
    "result": "unknown",
@@ -2538,6 +2589,7 @@
    "durationSec": 1704,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "ba6c306b18832b4bb4be6529bf91645e",
    "aiSlots": 8,
    "result": "win",
@@ -2587,6 +2639,7 @@
    "durationSec": 2784,
    "aiVersion": "0.5.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "7d6f306b885fdd5c95b0e08ab223dfe1",
    "aiSlots": 8,
    "result": "win",
@@ -2636,6 +2689,7 @@
    "durationSec": 0,
    "aiVersion": "0.6.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "3e0c316bf2bcef8a278bbd94654677d6",
    "aiSlots": 8,
    "result": "unknown",
@@ -2685,6 +2739,7 @@
    "durationSec": 0,
    "aiVersion": "0.6.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "2210316b8a298b553377870aeccbf2ef",
    "aiSlots": 8,
    "result": "unknown",
@@ -2734,6 +2789,7 @@
    "durationSec": 0,
    "aiVersion": "0.7.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "d218316bfc338232454e24d56dc538bf",
    "aiSlots": 8,
    "result": "unknown",
@@ -2783,6 +2839,7 @@
    "durationSec": 1866,
    "aiVersion": "0.7.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "7c23316bd9e1e84208e82a0e06bae1eb",
    "aiSlots": 8,
    "result": "win",
@@ -2840,6 +2897,7 @@
    "durationSec": 0,
    "aiVersion": "0.7.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "372d316b75c29ec53d331c006d08832a",
    "aiSlots": 8,
    "result": "unknown",
@@ -2897,6 +2955,7 @@
    "durationSec": 1650,
    "aiVersion": "0.7.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "0e2e316b548388d339967f504a3079d6",
    "aiSlots": 8,
    "result": "win",
@@ -2954,6 +3013,7 @@
    "durationSec": 3564,
    "aiVersion": "0.7.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "6635316b84e71f43cd6ced947d9b080c",
    "aiSlots": 8,
    "result": "loss",
@@ -3011,6 +3071,7 @@
    "durationSec": 0,
    "aiVersion": "0.7.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "f853316b73e46eea0dbec8a564db15c9",
    "aiSlots": 8,
    "result": "unknown",
@@ -3060,6 +3121,7 @@
    "durationSec": 2094,
    "aiVersion": "0.8.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "e063316b28e1bbcc4cd6cb815c3ff1ec",
    "aiSlots": 8,
    "result": "win",
@@ -3109,6 +3171,7 @@
    "durationSec": 1620,
    "aiVersion": "0.8.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "a572316bb8b04fa3eaa2deae1739a63f",
    "aiSlots": 8,
    "result": "win",
@@ -3166,6 +3229,7 @@
    "durationSec": 1560,
    "aiVersion": "0.8.0",
    "versionSource": "install date",
+   "aiBonus": 40,
    "gameId": "187a316b87463c36dcf2d8f759d09c60",
    "aiSlots": 8,
    "result": "unknown",
@@ -3223,6 +3287,7 @@
    "durationSec": 1710,
    "aiVersion": "0.8.0",
    "versionSource": "install date",
+   "aiBonus": 40,
    "gameId": "2081316b0d69e93ea5887b4665450c22",
    "aiSlots": 8,
    "result": "win",
@@ -3280,6 +3345,7 @@
    "durationSec": 2082,
    "aiVersion": "0.8.0",
    "versionSource": "install date",
+   "aiBonus": 40,
    "gameId": "9b8c316bd718fb34f051914648da8107",
    "aiSlots": 8,
    "result": "loss",
@@ -3337,6 +3403,7 @@
    "durationSec": 1944,
    "aiVersion": "0.8.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "6b44326bb4aba8dbe2554eee10a78ee7",
    "aiSlots": 8,
    "result": "win",
@@ -3386,6 +3453,7 @@
    "durationSec": 1854,
    "aiVersion": "0.8.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "8f65326bd09af377b34f0f87f3334587",
    "aiSlots": 8,
    "result": "win",
@@ -3435,6 +3503,7 @@
    "durationSec": 1212,
    "aiVersion": "0.9.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "b66c326bcf08dab7ba9ec1f402ea5894",
    "aiSlots": 8,
    "result": "win",
@@ -3492,6 +3561,7 @@
    "durationSec": 1752,
    "aiVersion": "0.9.0",
    "versionSource": "install date",
+   "aiBonus": 30,
    "gameId": "6173326b1de89934e0055b9d8075ea4e",
    "aiSlots": 8,
    "result": "win",
@@ -3549,6 +3619,7 @@
    "durationSec": 1476,
    "aiVersion": "0.9.0",
    "versionSource": "install date",
+   "aiBonus": 45,
    "gameId": "dc7a326bcbd653cc7124ff78f2134a15",
    "aiSlots": 8,
    "result": "win",
@@ -3606,6 +3677,7 @@
    "durationSec": 1290,
    "aiVersion": "0.9.0",
    "versionSource": "install date",
+   "aiBonus": 40,
    "gameId": "9c82326b6e620d96c7c4dad340afc56b",
    "aiSlots": 8,
    "result": "win",
@@ -3663,6 +3735,7 @@
    "durationSec": 1632,
    "aiVersion": "0.9.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "9388326bd4c3375ae88d7c5fba3a489c",
    "aiSlots": 8,
    "result": "win",
@@ -3720,6 +3793,7 @@
    "durationSec": 2100,
    "aiVersion": "0.9.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "4b91326ba185ce58175df99aae36f5fc",
    "aiSlots": 8,
    "result": "win",
@@ -3777,6 +3851,7 @@
    "durationSec": 0,
    "aiVersion": "0.9.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "749d326b9868ebc7cbe962949d538836",
    "aiSlots": 8,
    "result": "unknown",
@@ -3834,6 +3909,7 @@
    "durationSec": 2196,
    "aiVersion": "0.9.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "c89d326b4a46af1f64a76b9edeb58926",
    "aiSlots": 8,
    "result": "win",
@@ -3891,6 +3967,7 @@
    "durationSec": 156,
    "aiVersion": "0.9.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "d1a7326b6fd5395b4776e48ab8eff5f1",
    "aiSlots": 8,
    "result": "short",
@@ -3948,6 +4025,7 @@
    "durationSec": 3192,
    "aiVersion": "0.9.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "0fa9326b353e9485e049462f3c8a7553",
    "aiSlots": 8,
    "result": "win",
@@ -4005,6 +4083,7 @@
    "durationSec": 1476,
    "aiVersion": "0.9.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "79b7326bb0cad60789a00e09359e0fe7",
    "aiSlots": 8,
    "result": "win",
@@ -4062,6 +4141,7 @@
    "durationSec": 0,
    "aiVersion": "0.10.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "93ed326bccfeea772cd8568e3678ac77",
    "aiSlots": 8,
    "result": "unknown",
@@ -4111,6 +4191,7 @@
    "durationSec": 930,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "5883336b1a3642bf2b3b2adbf8e33c5c",
    "aiSlots": 8,
    "result": "win",
@@ -4168,6 +4249,7 @@
    "durationSec": 1800,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "6489336b647b7dc17ccf1842ca15633a",
    "aiSlots": 8,
    "result": "win",
@@ -4225,6 +4307,7 @@
    "durationSec": 1302,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "2794336b8ea7d65deaa699f264cdc4d8",
    "aiSlots": 8,
    "result": "win",
@@ -4282,6 +4365,7 @@
    "durationSec": 2214,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 40,
    "gameId": "1f9b336bd74a2a88dfd5860c3b73d08a",
    "aiSlots": 8,
    "result": "win",
@@ -4339,6 +4423,7 @@
    "durationSec": 2010,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 40,
    "gameId": "91a5336bab5e108bdf18c4e95627cf06",
    "aiSlots": 8,
    "result": "win",
@@ -4396,6 +4481,7 @@
    "durationSec": 2316,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 35,
    "gameId": "b5ae336b596cd9e9b34b6c8229d7fb44",
    "aiSlots": 8,
    "result": "loss",
@@ -4453,6 +4539,7 @@
    "durationSec": 1542,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "a8b8336bea7cf79bb53ebea89a845134",
    "aiSlots": 8,
    "result": "win",
@@ -4510,6 +4597,7 @@
    "durationSec": 2214,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "3bc0336b9521507bcb7f6c2846c8ab32",
    "aiSlots": 8,
    "result": "win",
@@ -4567,6 +4655,7 @@
    "durationSec": 3366,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "c3c9336b681e1f3857376653f62ee04f",
    "aiSlots": 8,
    "result": "loss",
@@ -4624,6 +4713,7 @@
    "durationSec": 1578,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "95d9336bb1b2970a33e2c2d9e7c684e7",
    "aiSlots": 8,
    "result": "win",
@@ -4681,6 +4771,7 @@
    "durationSec": 60,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "dde0336b95cf2b5e100fef3f10360a07",
    "aiSlots": 8,
    "result": "short",
@@ -4738,6 +4829,7 @@
    "durationSec": 2814,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "e0e1336b0fa31b254d396e0da171aa7e",
    "aiSlots": 8,
    "result": "win",
@@ -4795,6 +4887,7 @@
    "durationSec": 1686,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "1bee336bd00cc32cbe9b5f94b1e97bf7",
    "aiSlots": 8,
    "result": "win",
@@ -4852,6 +4945,7 @@
    "durationSec": 1362,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "bdf5336b1b3049010aef62b4708d2d24",
    "aiSlots": 8,
    "result": "win",
@@ -4909,6 +5003,7 @@
    "durationSec": 1476,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "57fc336b9ecf623f3d4c1bd2ec895d25",
    "aiSlots": 8,
    "result": "win",
@@ -4966,6 +5061,7 @@
    "durationSec": 1932,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 45,
    "gameId": "0503346b6c3eee2c4a90d63c7cf2759e",
    "aiSlots": 8,
    "result": "win",
@@ -5023,6 +5119,7 @@
    "durationSec": 2232,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "510b346b81c7886aaf5db585b81941ae",
    "aiSlots": 8,
    "result": "win",
@@ -5080,6 +5177,7 @@
    "durationSec": 2766,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 30,
    "gameId": "ff15346b53e8b599bfb0109aad4f2245",
    "aiSlots": 8,
    "result": "loss",
@@ -5137,6 +5235,7 @@
    "durationSec": 1710,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 50,
    "gameId": "1522346bb5c3b60abe2b740ff50b4ced",
    "aiSlots": 8,
    "result": "win",
@@ -5194,6 +5293,7 @@
    "durationSec": 2016,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 40,
    "gameId": "e929346b9e9aa9271103b804c514e760",
    "aiSlots": 8,
    "result": "win",
@@ -5251,6 +5351,7 @@
    "durationSec": 2928,
    "aiVersion": "0.11.0",
    "versionSource": "install date",
+   "aiBonus": 35,
    "gameId": "9232346b90c0dbd9e0ad13c92fe959b6",
    "aiSlots": 8,
    "result": "win",
@@ -5300,7 +5401,1747 @@
    "vs": "people",
    "engine": "2026.09.03",
    "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_11-25-19-168_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-30T11:25:19Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 1152,
+   "aiVersion": "0.13.0",
+   "versionSource": "install date",
+   "aiBonus": 50,
+   "gameId": "1fea346b97dc791f7068aa930d4d531c",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "[SMRT]Felnious",
+     "rating": 32.24,
+     "uncertainty": 2.84
+    },
+    {
+     "name": "Alextronio",
+     "rating": 21.44,
+     "uncertainty": 6.28
+    },
+    {
+     "name": "Bombasek",
+     "rating": 17.69,
+     "uncertainty": 4.92
+    },
+    {
+     "name": "Dev4225",
+     "rating": 7.1,
+     "uncertainty": 4.43
+    },
+    {
+     "name": "Doxylamine",
+     "rating": 2.88,
+     "uncertainty": 6.04
+    },
+    {
+     "name": "echoo",
+     "rating": 6.53,
+     "uncertainty": 3.47
+    },
+    {
+     "name": "ihatemylife",
+     "rating": 8.98,
+     "uncertainty": 3.26
+    },
+    {
+     "name": "zheng8118",
+     "rating": 18.86,
+     "uncertainty": 3.14
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_11-48-28-992_Esker Creek 1.3_2026.09.03.sdfz",
+   "date": "2026-12-30T11:48:28Z",
+   "map": "Esker Creek 1.3",
+   "durationSec": 1578,
+   "aiVersion": "0.13.0",
+   "versionSource": "install date",
+   "aiBonus": 50,
+   "gameId": "8def346b39f0bdab0d3defd94dad25da",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Alextronio",
+     "rating": 21.44,
+     "uncertainty": 6.28
+    },
+    {
+     "name": "Bombasek",
+     "rating": 17.69,
+     "uncertainty": 4.92
+    },
+    {
+     "name": "CarrionSpike",
+     "rating": 19.4,
+     "uncertainty": 5.74
+    },
+    {
+     "name": "CoreAfus",
+     "rating": 9.14,
+     "uncertainty": 4.67
+    },
+    {
+     "name": "Dev4225",
+     "rating": 7.1,
+     "uncertainty": 4.43
+    },
+    {
+     "name": "kakantors",
+     "rating": 18.51,
+     "uncertainty": 8.18
+    },
+    {
+     "name": "PhantomBTW",
+     "rating": 10.19,
+     "uncertainty": 4.98
+    },
+    {
+     "name": "zheng8118",
+     "rating": 18.86,
+     "uncertainty": 3.14
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_12-18-38-397_Hera Planum 0.9.2_2026.09.03.sdfz",
+   "date": "2026-12-30T12:18:38Z",
+   "map": "Hera Planum 0.9.2",
+   "durationSec": 2370,
+   "aiVersion": "0.13.0",
+   "versionSource": "install date",
+   "aiBonus": 40,
+   "gameId": "9ef6346b47700c734b01f8b205e425f8",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Bombasek",
+     "rating": 17.69,
+     "uncertainty": 4.92
+    },
+    {
+     "name": "Brenster",
+     "rating": 15.02,
+     "uncertainty": 2.99
+    },
+    {
+     "name": "Dev4225",
+     "rating": 7.1,
+     "uncertainty": 4.43
+    },
+    {
+     "name": "Heeeee",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "kakantors",
+     "rating": 18.51,
+     "uncertainty": 8.18
+    },
+    {
+     "name": "KrabusCZ",
+     "rating": 17.74,
+     "uncertainty": 4.11
+    },
+    {
+     "name": "Leszek12191",
+     "rating": 10.35,
+     "uncertainty": 5.5
+    },
+    {
+     "name": "zheng8118",
+     "rating": 18.86,
+     "uncertainty": 3.14
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_13-15-15-656_Darkside v3.0_2026.09.03.sdfz",
+   "date": "2026-12-30T13:15:15Z",
+   "map": "Darkside v3.0",
+   "durationSec": 1818,
+   "aiVersion": "0.13.0",
+   "versionSource": "install date",
+   "aiBonus": 40,
+   "gameId": "e403356b7e651aae441ae229ad4b0470",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Archi14",
+     "rating": 16.78,
+     "uncertainty": 6.05
+    },
+    {
+     "name": "BoatyMcBoatface",
+     "rating": 14.67,
+     "uncertainty": 3.78
+    },
+    {
+     "name": "Dev4225",
+     "rating": 7.1,
+     "uncertainty": 4.43
+    },
+    {
+     "name": "ForceAr",
+     "rating": 10.91,
+     "uncertainty": 7.07
+    },
+    {
+     "name": "Jourmungand",
+     "rating": 15.23,
+     "uncertainty": 7.79
+    },
+    {
+     "name": "Kanenas",
+     "rating": 6.56,
+     "uncertainty": 5.0
+    },
+    {
+     "name": "SwordArt",
+     "rating": 14.2,
+     "uncertainty": 5.55
+    },
+    {
+     "name": "xxGrimmxx",
+     "rating": 4.48,
+     "uncertainty": 4.94
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_13-53-34-391_Kings Assault v1.3_2026.09.03.sdfz",
+   "date": "2026-12-30T13:53:34Z",
+   "map": "Kings Assault v1.3",
+   "durationSec": 1512,
+   "aiVersion": "0.14.0",
+   "versionSource": "install date",
+   "aiBonus": 40,
+   "gameId": "de0c356bbbfbf13a21da5494ab0a80fa",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "BoatyMcBoatface",
+     "rating": 14.67,
+     "uncertainty": 3.78
+    },
+    {
+     "name": "ForceAr",
+     "rating": 10.91,
+     "uncertainty": 7.07
+    },
+    {
+     "name": "HKlimeman",
+     "rating": 22.91,
+     "uncertainty": 5.0
+    },
+    {
+     "name": "Krzyn8",
+     "rating": 1.44,
+     "uncertainty": 6.62
+    },
+    {
+     "name": "OBB_at_20",
+     "rating": 15.49,
+     "uncertainty": 5.62
+    },
+    {
+     "name": "PeeBrainPhish",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "SmoothBrainSam",
+     "rating": 9.65,
+     "uncertainty": 6.91
+    },
+    {
+     "name": "SwordArt",
+     "rating": 14.2,
+     "uncertainty": 5.55
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_14-25-24-420_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-30T14:25:24Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 1248,
+   "aiVersion": "0.14.0",
+   "versionSource": "install date",
+   "aiBonus": 40,
+   "gameId": "5414356b85b9f7836eaf311775100ec2",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Archi14",
+     "rating": 16.78,
+     "uncertainty": 6.05
+    },
+    {
+     "name": "BoatyMcBoatface",
+     "rating": 14.67,
+     "uncertainty": 3.78
+    },
+    {
+     "name": "ForceAr",
+     "rating": 10.91,
+     "uncertainty": 7.07
+    },
+    {
+     "name": "HKlimeman",
+     "rating": 22.91,
+     "uncertainty": 5.0
+    },
+    {
+     "name": "Krzyn8",
+     "rating": 1.44,
+     "uncertainty": 6.62
+    },
+    {
+     "name": "PeeBrainPhish",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "SmoothBrainSam",
+     "rating": 9.65,
+     "uncertainty": 6.91
+    },
+    {
+     "name": "SwordArt",
+     "rating": 14.2,
+     "uncertainty": 5.55
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_14-51-07-501_Starwatcher 1.0_2026.09.03.sdfz",
+   "date": "2026-12-30T14:51:07Z",
+   "map": "Starwatcher 1.0",
+   "durationSec": 0,
+   "aiVersion": "0.15.0",
+   "versionSource": "install date",
+   "aiBonus": 40,
+   "gameId": "5b1a356bc80e19c8719835600e053a4f",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Aaren",
+     "rating": 0.0,
+     "uncertainty": 5.84
+    },
+    {
+     "name": "Archi14",
+     "rating": 16.78,
+     "uncertainty": 6.05
+    },
+    {
+     "name": "BoatyMcBoatface",
+     "rating": 14.67,
+     "uncertainty": 3.78
+    },
+    {
+     "name": "ForceAr",
+     "rating": 10.91,
+     "uncertainty": 7.07
+    },
+    {
+     "name": "Leszek12191",
+     "rating": 10.35,
+     "uncertainty": 5.5
+    },
+    {
+     "name": "PeeBrainPhish",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "SmoothBrainSam",
+     "rating": 9.65,
+     "uncertainty": 6.91
+    },
+    {
+     "name": "SwordArt",
+     "rating": 14.2,
+     "uncertainty": 5.55
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_14-55-19-032_Starwatcher 1.0_2026.09.03.sdfz",
+   "date": "2026-12-30T14:55:19Z",
+   "map": "Starwatcher 1.0",
+   "durationSec": 0,
+   "aiVersion": "0.15.0",
+   "versionSource": "install date",
+   "aiBonus": 40,
+   "gameId": "561b356b4ca63831f548a2e54a24b534",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Aaren",
+     "rating": 0.0,
+     "uncertainty": 5.84
+    },
+    {
+     "name": "Archi14",
+     "rating": 16.78,
+     "uncertainty": 6.05
+    },
+    {
+     "name": "BoatyMcBoatface",
+     "rating": 14.67,
+     "uncertainty": 3.78
+    },
+    {
+     "name": "Cocotallyman",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "ForceAr",
+     "rating": 10.91,
+     "uncertainty": 7.07
+    },
+    {
+     "name": "Leszek12191",
+     "rating": 10.35,
+     "uncertainty": 5.5
+    },
+    {
+     "name": "SmoothBrainSam",
+     "rating": 9.65,
+     "uncertainty": 6.91
+    },
+    {
+     "name": "SwordArt",
+     "rating": 14.2,
+     "uncertainty": 5.55
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_14-57-27-820_Starwatcher 1.0_2026.09.03.sdfz",
+   "date": "2026-12-30T14:57:27Z",
+   "map": "Starwatcher 1.0",
+   "durationSec": 1638,
+   "aiVersion": "0.15.0",
+   "versionSource": "install date",
+   "aiBonus": 40,
+   "gameId": "d81b356b709e4d06a9769061bc42ab05",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Aaren",
+     "rating": 0.0,
+     "uncertainty": 5.84
+    },
+    {
+     "name": "Archi14",
+     "rating": 16.78,
+     "uncertainty": 6.05
+    },
+    {
+     "name": "BoatyMcBoatface",
+     "rating": 14.67,
+     "uncertainty": 3.78
+    },
+    {
+     "name": "Cocotallyman",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "ForceAr",
+     "rating": 10.91,
+     "uncertainty": 7.07
+    },
+    {
+     "name": "Leszek12191",
+     "rating": 10.35,
+     "uncertainty": 5.5
+    },
+    {
+     "name": "Mrgood",
+     "rating": 6.97,
+     "uncertainty": 4.59
+    },
+    {
+     "name": "SwordArt",
+     "rating": 14.2,
+     "uncertainty": 5.55
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_15-29-15-233_Scylla and Charybdis 1.1_2026.09.03.sdfz",
+   "date": "2026-12-30T15:29:15Z",
+   "map": "Scylla and Charybdis 1.1",
+   "durationSec": 1500,
+   "aiVersion": "0.15.0",
+   "versionSource": "install date",
+   "aiBonus": 40,
+   "gameId": "4b23356b2a5018841877001c8abde5fd",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Aaren",
+     "rating": 0.0,
+     "uncertainty": 5.84
+    },
+    {
+     "name": "Archi14",
+     "rating": 16.78,
+     "uncertainty": 6.05
+    },
+    {
+     "name": "BoatyMcBoatface",
+     "rating": 14.67,
+     "uncertainty": 3.78
+    },
+    {
+     "name": "Cocotallyman",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "ForceAr",
+     "rating": 10.91,
+     "uncertainty": 7.07
+    },
+    {
+     "name": "Mrgood",
+     "rating": 6.97,
+     "uncertainty": 4.59
+    },
+    {
+     "name": "Ricochet_Master",
+     "rating": 11.02,
+     "uncertainty": 3.39
+    },
+    {
+     "name": "SwordArt",
+     "rating": 14.2,
+     "uncertainty": 5.55
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_15-59-13-251_Twin Lakes Park Redux 1.2.2_2026.09.03.sdfz",
+   "date": "2026-12-30T15:59:13Z",
+   "map": "Twin Lakes Park Redux 1.2.2",
+   "durationSec": 1566,
+   "aiVersion": "0.15.0",
+   "versionSource": "install date",
+   "aiBonus": 35,
+   "gameId": "512a356b0ded26e51e8bf86ec1868079",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Archi14",
+     "rating": 16.78,
+     "uncertainty": 6.05
+    },
+    {
+     "name": "BoatyMcBoatface",
+     "rating": 14.67,
+     "uncertainty": 3.78
+    },
+    {
+     "name": "Cocotallyman",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "dYEST",
+     "rating": 18.56,
+     "uncertainty": 4.95
+    },
+    {
+     "name": "ForceAr",
+     "rating": 10.91,
+     "uncertainty": 7.07
+    },
+    {
+     "name": "Mrgood",
+     "rating": 6.97,
+     "uncertainty": 4.59
+    },
+    {
+     "name": "Ricochet_Master",
+     "rating": 11.02,
+     "uncertainty": 3.39
+    },
+    {
+     "name": "SwordArt",
+     "rating": 14.2,
+     "uncertainty": 5.55
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_16-30-17-481_Swirly Rock v1.1_2026.09.03.sdfz",
+   "date": "2026-12-30T16:30:17Z",
+   "map": "Swirly Rock v1.1",
+   "durationSec": 0,
+   "aiVersion": "0.16.0",
+   "versionSource": "install date",
+   "aiBonus": 35,
+   "gameId": "9931356b0e02925eeb08fc5d3a91977b",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Archi14",
+     "rating": 16.78,
+     "uncertainty": 6.05
+    },
+    {
+     "name": "BoatyMcBoatface",
+     "rating": 14.67,
+     "uncertainty": 3.78
+    },
+    {
+     "name": "Cocotallyman",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "ForceAr",
+     "rating": 10.91,
+     "uncertainty": 7.07
+    },
+    {
+     "name": "Hexanio",
+     "rating": 13.65,
+     "uncertainty": 7.04
+    },
+    {
+     "name": "moonfoxy",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "Mrgood",
+     "rating": 6.97,
+     "uncertainty": 4.59
+    },
+    {
+     "name": "SwordArt",
+     "rating": 14.2,
+     "uncertainty": 5.55
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_17-00-23-295_Rosetta 1.4.4_2026.09.03.sdfz",
+   "date": "2026-12-30T17:00:23Z",
+   "map": "Rosetta 1.4.4",
+   "durationSec": 1350,
+   "aiVersion": "0.16.0",
+   "versionSource": "install date",
+   "aiBonus": 30,
+   "gameId": "a238356bafadd31eccdeeae3bd520ac6",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Alcaros",
+     "rating": 9.39,
+     "uncertainty": 5.52
+    },
+    {
+     "name": "Alextronio",
+     "rating": 21.44,
+     "uncertainty": 6.28
+    },
+    {
+     "name": "aluminium_forger",
+     "rating": 20.8,
+     "uncertainty": 2.78
+    },
+    {
+     "name": "generalsokolov",
+     "rating": 17.82,
+     "uncertainty": 8.21
+    },
+    {
+     "name": "kliopard",
+     "rating": 8.77,
+     "uncertainty": 5.43
+    },
+    {
+     "name": "Novemberkiller",
+     "rating": 19.65,
+     "uncertainty": 4.08
+    },
+    {
+     "name": "popol045",
+     "rating": 18.42,
+     "uncertainty": 8.23
+    },
+    {
+     "name": "SwordArt",
+     "rating": 14.2,
+     "uncertainty": 5.55
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_17-28-22-969_Sunderance V1.3_2026.09.03.sdfz",
+   "date": "2026-12-30T17:28:22Z",
+   "map": "Sunderance V1.3",
+   "durationSec": 1440,
+   "aiVersion": "0.16.1",
+   "versionSource": "install date",
+   "aiBonus": 25,
+   "gameId": "373f356b1a24d681553321f9fa5f1212",
+   "aiSlots": 8,
+   "result": "loss",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Alextronio",
+     "rating": 21.44,
+     "uncertainty": 6.28
+    },
+    {
+     "name": "Coffinmaker",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "kliopard",
+     "rating": 8.77,
+     "uncertainty": 5.43
+    },
+    {
+     "name": "NoMore",
+     "rating": 16.98,
+     "uncertainty": 7.58
+    },
+    {
+     "name": "OBB_at_20",
+     "rating": 15.49,
+     "uncertainty": 5.62
+    },
+    {
+     "name": "SIXTYEIGHT",
+     "rating": 18.15,
+     "uncertainty": 8.22
+    },
+    {
+     "name": "SwordArt",
+     "rating": 14.2,
+     "uncertainty": 5.55
+    },
+    {
+     "name": "ZobbyZ",
+     "rating": 10.79,
+     "uncertainty": 7.31
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_18-05-55-628_Flats and Forests v2.2_2026.09.03.sdfz",
+   "date": "2026-12-30T18:05:55Z",
+   "map": "Flats and Forests v2.2",
+   "durationSec": 1422,
+   "aiVersion": "0.16.1",
+   "versionSource": "install date",
+   "aiBonus": 45,
+   "gameId": "0448356ba14e6720211b9d4f5b278ffa",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "[Dr]Deheck",
+     "rating": 9.58,
+     "uncertainty": 6.92
+    },
+    {
+     "name": "Archi14",
+     "rating": 16.78,
+     "uncertainty": 6.05
+    },
+    {
+     "name": "Avanera",
+     "rating": 14.25,
+     "uncertainty": 8.15
+    },
+    {
+     "name": "biosandbox",
+     "rating": 22.55,
+     "uncertainty": 4.55
+    },
+    {
+     "name": "ErikaMustermannn",
+     "rating": 5.08,
+     "uncertainty": 6.06
+    },
+    {
+     "name": "IvanTheGreat",
+     "rating": 7.41,
+     "uncertainty": 4.24
+    },
+    {
+     "name": "Jimbinek",
+     "rating": 21.69,
+     "uncertainty": 7.44
+    },
+    {
+     "name": "moonfoxy",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_18-33-41-863_Hera Planum 0.9.2_2026.09.03.sdfz",
+   "date": "2026-12-30T18:33:41Z",
+   "map": "Hera Planum 0.9.2",
+   "durationSec": 1350,
+   "aiVersion": "0.17.0",
+   "versionSource": "install date",
+   "aiBonus": 45,
+   "gameId": "864e356bc446a55a18888e2d32345e82",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Abyssal69420",
+     "rating": 21.38,
+     "uncertainty": 4.11
+    },
+    {
+     "name": "Archi14",
+     "rating": 16.78,
+     "uncertainty": 6.05
+    },
+    {
+     "name": "Avanera",
+     "rating": 14.25,
+     "uncertainty": 8.15
+    },
+    {
+     "name": "biosandbox",
+     "rating": 22.55,
+     "uncertainty": 4.55
+    },
+    {
+     "name": "IvanTheGreat",
+     "rating": 7.41,
+     "uncertainty": 4.24
+    },
+    {
+     "name": "moonfoxy",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "NotAClanker",
+     "rating": 15.25,
+     "uncertainty": 2.98
+    },
+    {
+     "name": "zombie9901",
+     "rating": 22.07,
+     "uncertainty": 4.83
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_18-59-58-342_Proving Grounds v1.0_2026.09.03.sdfz",
+   "date": "2026-12-30T18:59:58Z",
+   "map": "Proving Grounds v1.0",
+   "durationSec": 0,
+   "aiVersion": "0.17.0",
+   "versionSource": "install date",
+   "aiBonus": 40,
+   "gameId": "ae54356bc7d7677036da2a846255e315",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Archi14",
+     "rating": 16.78,
+     "uncertainty": 6.05
+    },
+    {
+     "name": "Avanera",
+     "rating": 14.25,
+     "uncertainty": 8.15
+    },
+    {
+     "name": "Azrak",
+     "rating": 20.52,
+     "uncertainty": 4.64
+    },
+    {
+     "name": "Hexanio",
+     "rating": 13.65,
+     "uncertainty": 7.04
+    },
+    {
+     "name": "IvanTheGreat",
+     "rating": 7.41,
+     "uncertainty": 4.24
+    },
+    {
+     "name": "moonfoxy",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "PoliticalyOK",
+     "rating": 17.32,
+     "uncertainty": 8.11
+    },
+    {
+     "name": "zombie9901",
+     "rating": 22.07,
+     "uncertainty": 4.83
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_19-03-13-595_Proving Grounds v1.0_2026.09.03.sdfz",
+   "date": "2026-12-30T19:03:13Z",
+   "map": "Proving Grounds v1.0",
+   "durationSec": 0,
+   "aiVersion": "0.17.1",
+   "versionSource": "install date",
+   "aiBonus": 40,
+   "gameId": "7255356b9b620b245e640f1586fe38ea",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Archi14",
+     "rating": 16.78,
+     "uncertainty": 6.05
+    },
+    {
+     "name": "Avanera",
+     "rating": 14.25,
+     "uncertainty": 8.15
+    },
+    {
+     "name": "Azrak",
+     "rating": 20.52,
+     "uncertainty": 4.64
+    },
+    {
+     "name": "Hexanio",
+     "rating": 13.65,
+     "uncertainty": 7.04
+    },
+    {
+     "name": "moonfoxy",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "OBB_at_20",
+     "rating": 15.49,
+     "uncertainty": 5.62
+    },
+    {
+     "name": "PoliticalyOK",
+     "rating": 17.32,
+     "uncertainty": 8.11
+    },
+    {
+     "name": "zombie9901",
+     "rating": 22.07,
+     "uncertainty": 4.83
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_19-06-14-983_Proving Grounds v1.0_2026.09.03.sdfz",
+   "date": "2026-12-30T19:06:14Z",
+   "map": "Proving Grounds v1.0",
+   "durationSec": 1494,
+   "aiVersion": "0.17.1",
+   "versionSource": "install date",
+   "aiBonus": 40,
+   "gameId": "2756356b8cfb9ee02ad30ca26a2ebacd",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Archi14",
+     "rating": 16.78,
+     "uncertainty": 6.05
+    },
+    {
+     "name": "Avanera",
+     "rating": 14.25,
+     "uncertainty": 8.15
+    },
+    {
+     "name": "Azrak",
+     "rating": 20.52,
+     "uncertainty": 4.64
+    },
+    {
+     "name": "Hexanio",
+     "rating": 13.65,
+     "uncertainty": 7.04
+    },
+    {
+     "name": "moonfoxy",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "PoliticalyOK",
+     "rating": 17.32,
+     "uncertainty": 8.11
+    },
+    {
+     "name": "Wheelienjoyer",
+     "rating": 17.94,
+     "uncertainty": 8.0
+    },
+    {
+     "name": "zombie9901",
+     "rating": 22.07,
+     "uncertainty": 4.83
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_19-39-04-638_Moonshine Run v1.0.1_2026.09.03.sdfz",
+   "date": "2026-12-30T19:39:04Z",
+   "map": "Moonshine Run v1.0.1",
+   "durationSec": 0,
+   "aiVersion": "0.17.1",
+   "versionSource": "install date",
+   "aiBonus": 30,
+   "gameId": "d95d356b6db17231f604b2d41f7ea15a",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Archi14",
+     "rating": 16.78,
+     "uncertainty": 6.05
+    },
+    {
+     "name": "Bolizei112",
+     "rating": 11.27,
+     "uncertainty": 6.0
+    },
+    {
+     "name": "Elneamyo",
+     "rating": 15.0,
+     "uncertainty": 3.31
+    },
+    {
+     "name": "Hexanio",
+     "rating": 13.65,
+     "uncertainty": 7.04
+    },
+    {
+     "name": "LOOKSAUS",
+     "rating": 12.94,
+     "uncertainty": 3.0
+    },
+    {
+     "name": "Matta_tat_tat",
+     "rating": 19.5,
+     "uncertainty": 3.08
+    },
+    {
+     "name": "PM_TheN8",
+     "rating": 4.85,
+     "uncertainty": 5.0
+    },
+    {
+     "name": "TheOperative",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_19-43-16-801_Moonshine Run v1.0.1_2026.09.03.sdfz",
+   "date": "2026-12-30T19:43:16Z",
+   "map": "Moonshine Run v1.0.1",
+   "durationSec": 1704,
+   "aiVersion": "0.17.1",
+   "versionSource": "install date",
+   "aiBonus": 30,
+   "gameId": "d55e356bdba20a960c3e19c858c38ec3",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "AlbinoBurritos",
+     "rating": 16.64,
+     "uncertainty": 3.38
+    },
+    {
+     "name": "Bolizei112",
+     "rating": 11.27,
+     "uncertainty": 6.0
+    },
+    {
+     "name": "Elneamyo",
+     "rating": 15.0,
+     "uncertainty": 3.31
+    },
+    {
+     "name": "Hexanio",
+     "rating": 13.65,
+     "uncertainty": 7.04
+    },
+    {
+     "name": "LOOKSAUS",
+     "rating": 12.94,
+     "uncertainty": 3.0
+    },
+    {
+     "name": "Matta_tat_tat",
+     "rating": 19.5,
+     "uncertainty": 3.08
+    },
+    {
+     "name": "PM_TheN8",
+     "rating": 4.85,
+     "uncertainty": 5.0
+    },
+    {
+     "name": "ScareWare",
+     "rating": 21.78,
+     "uncertainty": 7.31
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_20-28-55-749_All That Glitters v2.2.3_2026.09.03.sdfz",
+   "date": "2026-12-30T20:28:55Z",
+   "map": "All That Glitters v2.2.3",
+   "durationSec": 1242,
+   "aiVersion": "0.18.0",
+   "versionSource": "install date",
+   "aiBonus": 50,
+   "gameId": "8869356b880aceed24dc17ffd6d96225",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Alrath",
+     "rating": 13.85,
+     "uncertainty": 7.74
+    },
+    {
+     "name": "Bischero",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "Liberty_Prime",
+     "rating": 11.39,
+     "uncertainty": 5.2
+    },
+    {
+     "name": "Nusscreme",
+     "rating": 12.94,
+     "uncertainty": 4.35
+    },
+    {
+     "name": "PainfullySweet",
+     "rating": 20.17,
+     "uncertainty": 2.8
+    },
+    {
+     "name": "Pyrrhus1er",
+     "rating": 10.71,
+     "uncertainty": 6.27
+    },
+    {
+     "name": "SolomonScribe",
+     "rating": 24.53,
+     "uncertainty": 2.89
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": 4.3,
+     "uncertainty": 4.25
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_20-53-33-688_Hera Planum 0.9.2_2026.09.03.sdfz",
+   "date": "2026-12-30T20:53:33Z",
+   "map": "Hera Planum 0.9.2",
+   "durationSec": 1224,
+   "aiVersion": "0.18.0",
+   "versionSource": "install date",
+   "aiBonus": 50,
+   "gameId": "4e6f356b3661bfea8761b77d03943423",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "GalaxyRider",
+     "rating": 3.54,
+     "uncertainty": 7.94
+    },
+    {
+     "name": "Hexanio",
+     "rating": 13.65,
+     "uncertainty": 7.04
+    },
+    {
+     "name": "Liberty_Prime",
+     "rating": 11.39,
+     "uncertainty": 5.2
+    },
+    {
+     "name": "maniak323",
+     "rating": 12.49,
+     "uncertainty": 8.03
+    },
+    {
+     "name": "Nusscreme",
+     "rating": 12.94,
+     "uncertainty": 4.35
+    },
+    {
+     "name": "PainfullySweet",
+     "rating": 20.17,
+     "uncertainty": 2.8
+    },
+    {
+     "name": "Pyrrhus1er",
+     "rating": 10.71,
+     "uncertainty": 6.27
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": 4.3,
+     "uncertainty": 4.25
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_21-19-06-702_Mescaline_V2_2026.09.03.sdfz",
+   "date": "2026-12-30T21:19:06Z",
+   "map": "Mescaline_V2",
+   "durationSec": 1608,
+   "aiVersion": "0.18.0",
+   "versionSource": "install date",
+   "aiBonus": 40,
+   "gameId": "4b75356b4215a019412acbaca7cfbc70",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "evil_couch",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "Kicurek",
+     "rating": 15.78,
+     "uncertainty": 4.51
+    },
+    {
+     "name": "Liberty_Prime",
+     "rating": 11.39,
+     "uncertainty": 5.2
+    },
+    {
+     "name": "maniak323",
+     "rating": 12.49,
+     "uncertainty": 8.03
+    },
+    {
+     "name": "Nusscreme",
+     "rating": 12.94,
+     "uncertainty": 4.35
+    },
+    {
+     "name": "PainfullySweet",
+     "rating": 20.17,
+     "uncertainty": 2.8
+    },
+    {
+     "name": "Pyrrhus1er",
+     "rating": 10.71,
+     "uncertainty": 6.27
+    },
+    {
+     "name": "StanleyBigNuts",
+     "rating": 4.3,
+     "uncertainty": 4.25
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_21-50-44-808_Moonshine Run v1.0.1_2026.09.03.sdfz",
+   "date": "2026-12-30T21:50:44Z",
+   "map": "Moonshine Run v1.0.1",
+   "durationSec": 6,
+   "aiVersion": "0.18.1",
+   "versionSource": "install date",
+   "aiBonus": 35,
+   "gameId": "b57c356b1ba2b261a8721674bf291ab4",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Hexanio",
+     "rating": 13.65,
+     "uncertainty": 7.04
+    },
+    {
+     "name": "Kicurek",
+     "rating": 15.78,
+     "uncertainty": 4.51
+    },
+    {
+     "name": "maniak323",
+     "rating": 12.49,
+     "uncertainty": 8.03
+    },
+    {
+     "name": "Nusscreme",
+     "rating": 12.94,
+     "uncertainty": 4.35
+    },
+    {
+     "name": "PainfullySweet",
+     "rating": 20.17,
+     "uncertainty": 2.8
+    },
+    {
+     "name": "Pyrrhus1er",
+     "rating": 10.71,
+     "uncertainty": 6.27
+    },
+    {
+     "name": "Skeety07",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "ZobbyZ",
+     "rating": 10.79,
+     "uncertainty": 7.31
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_21-55-28-875_Moonshine Run v1.0.1_2026.09.03.sdfz",
+   "date": "2026-12-30T21:55:28Z",
+   "map": "Moonshine Run v1.0.1",
+   "durationSec": 1368,
+   "aiVersion": "0.18.1",
+   "versionSource": "install date",
+   "aiBonus": 35,
+   "gameId": "d17d356b270cf92f6318925d3e84a12c",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Hexanio",
+     "rating": 13.65,
+     "uncertainty": 7.04
+    },
+    {
+     "name": "Kicurek",
+     "rating": 15.78,
+     "uncertainty": 4.51
+    },
+    {
+     "name": "maniak323",
+     "rating": 12.49,
+     "uncertainty": 8.03
+    },
+    {
+     "name": "Nusscreme",
+     "rating": 12.94,
+     "uncertainty": 4.35
+    },
+    {
+     "name": "PainfullySweet",
+     "rating": 20.17,
+     "uncertainty": 2.8
+    },
+    {
+     "name": "Pyrrhus1er",
+     "rating": 10.71,
+     "uncertainty": 6.27
+    },
+    {
+     "name": "Skeety07",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "ZobbyZ",
+     "rating": 10.79,
+     "uncertainty": 7.31
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_22-22-28-682_Stronghold v5.0.1_2026.09.03.sdfz",
+   "date": "2026-12-30T22:22:28Z",
+   "map": "Stronghold v5.0.1",
+   "durationSec": 1830,
+   "aiVersion": "0.18.2",
+   "versionSource": "install date",
+   "aiBonus": 40,
+   "gameId": "2584356be60baec9a99234baf9909c2e",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Hexanio",
+     "rating": 13.65,
+     "uncertainty": 7.04
+    },
+    {
+     "name": "Kicurek",
+     "rating": 15.78,
+     "uncertainty": 4.51
+    },
+    {
+     "name": "maniak323",
+     "rating": 12.49,
+     "uncertainty": 8.03
+    },
+    {
+     "name": "Nusscreme",
+     "rating": 12.94,
+     "uncertainty": 4.35
+    },
+    {
+     "name": "OBB_at_20",
+     "rating": 15.49,
+     "uncertainty": 5.62
+    },
+    {
+     "name": "PainfullySweet",
+     "rating": 20.17,
+     "uncertainty": 2.8
+    },
+    {
+     "name": "Skeety07",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "ZobbyZ",
+     "rating": 10.79,
+     "uncertainty": 7.31
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_22-58-27-432_Riverrun_V1_2026.09.03.sdfz",
+   "date": "2026-12-30T22:58:27Z",
+   "map": "Riverrun_V1",
+   "durationSec": 1860,
+   "aiVersion": "0.18.2",
+   "versionSource": "install date",
+   "aiBonus": 50,
+   "gameId": "938c356b650995f8925812cec3ada38f",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Born2Die",
+     "rating": 32.18,
+     "uncertainty": 2.69
+    },
+    {
+     "name": "CyclopianPvP",
+     "rating": 15.58,
+     "uncertainty": 4.96
+    },
+    {
+     "name": "Kicurek",
+     "rating": 15.78,
+     "uncertainty": 4.51
+    },
+    {
+     "name": "Nusscreme",
+     "rating": 12.94,
+     "uncertainty": 4.35
+    },
+    {
+     "name": "OBB_at_20",
+     "rating": 15.49,
+     "uncertainty": 5.62
+    },
+    {
+     "name": "Skeety07",
+     "rating": 16.67,
+     "uncertainty": 8.33
+    },
+    {
+     "name": "zerothehero66",
+     "rating": 17.77,
+     "uncertainty": 3.39
+    },
+    {
+     "name": "ZobbyZ",
+     "rating": 10.79,
+     "uncertainty": 7.31
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_23-35-10-635_Scylla and Charybdis 1.1_2026.09.03.sdfz",
+   "date": "2026-12-30T23:35:10Z",
+   "map": "Scylla and Charybdis 1.1",
+   "durationSec": 0,
+   "aiVersion": "0.18.3",
+   "versionSource": "install date",
+   "aiBonus": 50,
+   "gameId": "2f95356b7bd273a76465f10f4c19b802",
+   "aiSlots": 8,
+   "result": "unknown",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Ares_1",
+     "rating": 21.16,
+     "uncertainty": 5.77
+    },
+    {
+     "name": "Born2Die",
+     "rating": 32.18,
+     "uncertainty": 2.69
+    },
+    {
+     "name": "Kicurek",
+     "rating": 15.78,
+     "uncertainty": 4.51
+    },
+    {
+     "name": "Nusscreme",
+     "rating": 12.94,
+     "uncertainty": 4.35
+    },
+    {
+     "name": "OBB_at_20",
+     "rating": 15.49,
+     "uncertainty": 5.62
+    },
+    {
+     "name": "Weskir",
+     "rating": 17.49,
+     "uncertainty": 8.02
+    },
+    {
+     "name": "zerothehero66",
+     "rating": 17.77,
+     "uncertainty": 3.39
+    },
+    {
+     "name": "ZobbyZ",
+     "rating": 10.79,
+     "uncertainty": 7.31
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
+  },
+  {
+   "id": "2026-12-30_23-38-31-016_Scylla and Charybdis 1.1_2026.09.03.sdfz",
+   "date": "2026-12-30T23:38:31Z",
+   "map": "Scylla and Charybdis 1.1",
+   "durationSec": 1596,
+   "aiVersion": "0.18.3",
+   "versionSource": "install date",
+   "aiBonus": 50,
+   "gameId": "f795356b09914231315d4a96da732553",
+   "aiSlots": 8,
+   "result": "win",
+   "teammates": [],
+   "opponents": [
+    {
+     "name": "Ares_1",
+     "rating": 21.16,
+     "uncertainty": 5.77
+    },
+    {
+     "name": "Born2Die",
+     "rating": 32.18,
+     "uncertainty": 2.69
+    },
+    {
+     "name": "Flyingdragon",
+     "rating": 10.3,
+     "uncertainty": 4.87
+    },
+    {
+     "name": "Kicurek",
+     "rating": 15.78,
+     "uncertainty": 4.51
+    },
+    {
+     "name": "Nusscreme",
+     "rating": 12.94,
+     "uncertainty": 4.35
+    },
+    {
+     "name": "OBB_at_20",
+     "rating": 15.49,
+     "uncertainty": 5.62
+    },
+    {
+     "name": "Weskir",
+     "rating": 17.49,
+     "uncertainty": 8.02
+    },
+    {
+     "name": "ZobbyZ",
+     "rating": 10.79,
+     "uncertainty": 7.31
+    }
+   ],
+   "vs": "people",
+   "engine": "2026.09.03",
+   "source": "match_data"
   }
  ],
- "updated": "2026-12-30T09:41:57Z"
+ "updated": "2026-12-31T00:14:10Z"
 }
