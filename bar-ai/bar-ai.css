@@ -128,3 +128,6 @@ table.data td.empty { text-align: center; color: var(--ink-3); padding: 28px; }
 @media (max-width: 720px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .bar .bar-nav .nav-sub a { color: var(--ink); }
 .bar .bar-nav .nav-parent { color: var(--ink-2); }
+.lane-link { margin: 0 0 20px; }
+.lane-link img { flex: none; }
+.bar a.bar-link, .bar a.bar-link:hover { color: var(--ink); }

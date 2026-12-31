@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512">
+  <title>Barbariq lane editor</title>
+  <defs><linearGradient id="gl" x1="20" y1="10" x2="100" y2="112" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#FBBF24"/><stop offset="0.55" stop-color="#C2410C"/><stop offset="1" stop-color="#3B1A0E"/></linearGradient></defs>
+  <path d="M60,6 L106.8,33 L106.8,87 L60,114 L13.2,87 L13.2,33 Z" fill="url(#gl)" stroke="url(#gl)" stroke-width="8" stroke-linejoin="round"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round">
+    <path d="M34 84 C44 64, 52 58, 60 40"/>
+    <path d="M60 84 C58 66, 66 56, 86 42" stroke-dasharray="7 7"/>
+  </g>
+  <circle cx="34" cy="84" r="6" fill="#FFFFFF"/>
+  <circle cx="60" cy="40" r="6.5" fill="#2DD4BF" stroke="#FFFFFF" stroke-width="3"/>
+</svg>

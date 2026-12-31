@@ -127,6 +127,10 @@ The version comes from the `version` in Barbariq's AI info, so give each release
 
 To run it daily on Windows, create a task in Task Scheduler that runs `py C:\path\to\Website_RajmanTech\tools\bar-ai\update.py --git`.
 
+### Lane editor
+
+`bar-ai/lanes.html` shows the Barbariq lane editor (how the bots lane on 36 maps) inside the site's header; the editor itself is the folder `bar-ai/lane-editor/`, copied unchanged from QarbarianAI. It needs no server program: visitors' drawings stay in their own browser. To bring it up to date, run `python E:/QarbarianAI/tools/website_editor.py`, then replace `bar-ai/lane-editor/` with the new `lane-editor` folder (keep the folder name) and push.
+
 ### Names on the page
 
 The page lists the in-game names of people who played Barbariq, as the owner asked, but no rank, country, account or chat. Replays are never copied to the website. If somebody doesn't want to be listed, remove their name from `games.json` (or replace it with "Player") and it disappears from the page.

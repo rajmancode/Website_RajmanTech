@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barbariq lane editor: Beyond All Reason lanes on 36 maps</title>
+  <meta name="claude:search" content="The Barbariq lane editor on the RajmanTech Gaming site: a map tool for Beyond All Reason that shows how the Barbariq AI's bots lane on 36 maps, with start positions, metal spots and geothermal vents. Visitors switch maps and teams, drag lanes, pick metal and vents, and copy their drawing as text. Dark site header above a large map editor.">
+  <meta name="description" content="How the Barbariq AI lanes on 36 Beyond All Reason maps. Draw your own lanes, pick metal spots and vents, and copy the result.">
+  <meta name="theme-color" content="#0c1117">
+  <link rel="icon" href="../assets/img/brand/barbariq-lanes.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="bar-ai.css">
+  <style>
+    .lanes-intro { padding: 22px 0 14px; display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 10px 24px; }
+    .lanes-intro h1 { font-size: clamp(28px, 3.4vw, 40px); color: #fff; }
+    .lanes-intro p { color: var(--ink-2); max-width: 760px; margin-top: 6px; }
+    .lanes-intro .alone { font-size: 14px; white-space: nowrap; }
+    .lanes-frame { display: block; width: 100%; height: max(760px, calc(100vh - 190px)); border: 1px solid var(--line); border-radius: 12px; background: #191716; }
+    @media (max-width: 900px) { .lanes-frame { height: 1500px; } }
+    .lanes-wrap { padding-bottom: 40px; }
+  </style>
+</head>
+<body class="bar">
+  <a class="skip" href="#editor">Skip to the editor</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../gaming.html" aria-label="RajmanTech Gaming">
+        <img src="../assets/img/brand/rajmantech-gaming-mark.svg" alt="" width="36" height="36">
+        <span class="wordmark"><span class="w1">RajmanTech</span> <span class="w2 gold">Gaming</span></span>
+      </a>
+      <nav class="nav bar-nav" aria-label="Gaming">
+        <div class="nav-group">
+          <a href="../gaming.html" class="nav-parent" aria-haspopup="true">Gaming <span class="caret" aria-hidden="true">▾</span></a>
+          <div class="nav-sub" role="group" aria-label="Gaming">
+            <a href="../gaming.html#app-logiheim"><img src="../assets/img/apps/logiheim.svg" alt="" width="34" height="34"><span><b>Logiheim</b><small>Norse strategy game</small></span></a>
+            <a href="./"><img src="../assets/img/brand/rajmantech-gaming-mark.svg" alt="" width="34" height="34"><span><b>Barbariq AI</b><small>Beyond All Reason AI · live stats</small></span></a>
+            <a href="lanes.html" aria-current="page"><img src="../assets/img/brand/barbariq-lanes.svg" alt="" width="34" height="34"><span><b>Barbariq lane editor</b><small>Draw lanes on 36 maps</small></span></a>
+          </div>
+        </div>
+        <a href="./">Barbariq stats</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap lanes-wrap">
+    <div class="lanes-intro">
+      <div>
+        <h1>Barbariq lane editor</h1>
+        <p>How Barbariq's bots lane on 36 Beyond All Reason maps: start positions, lanes, and the metal spots and vents each bot takes first. Draw your own lanes too. Your drawing stays in your browser, and "Copy this map as text" gives it to you.</p>
+      </div>
+      <a class="alone" href="lane-editor/index.html">Open on its own ↗</a>
+    </div>
+    <iframe id="editor" class="lanes-frame" src="lane-editor/index.html" title="Barbariq lane editor" allow="clipboard-write"></iframe>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="../index.html">
+        <img src="../assets/img/brand/rajmantech-mark.svg" alt="" width="28" height="28">
+        <span class="wordmark"><span class="w1">Rajman</span><span class="w2">Tech</span></span>
+      </a>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="../index.html#apps">Apps</a>
+        <a href="../gaming.html">Gaming</a>
+        <a href="./">Barbariq stats</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <p class="copy">Beyond All Reason is a free, open-source game by its community. Barbariq is an independent fan project.</p>
+    </div>
+  </footer>
+</body>
+</html>

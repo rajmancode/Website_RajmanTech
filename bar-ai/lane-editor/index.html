@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Barbariq lane editor</title>
+<meta name="claude:search" content="A map editor for the lanes of the Barbariq bots in Beyond All Reason. It shows 36 maps with start positions, metal spots and lanes; one team at a time; you drag the points of a lane, add extra lanes for a start (multilane), pick the metal spots and geothermal vents a bot takes first, write a note per map, and your changes are saved. Dark tool page with one large map and a row of controls, like a route planner.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ec,#191716);--panel:light-dark(#ffffff,#242120);--ink:light-dark(#1c1917,#f3eeea);--dim:light-dark(#5f5750,#b5aba3);--line:light-dark(#d5cdc4,#423c38);--act:light-dark(#a8321f,#ff7a5c);--on:light-dark(#ffffff,#1c1210)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+header,main{max-width:1400px;margin:auto;padding:14px max(16px,2vw)}
+header{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding-bottom:4px}
+h1{font:600 32px/1.05 "Barlow Condensed",Barlow,sans-serif;margin:0}
+button,select,textarea{font:500 16px/1.2 Barlow,system-ui,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:8px 13px}
+button{cursor:pointer}button:disabled{opacity:.42;cursor:default}
+button.on{background:var(--act);border-color:var(--act);color:var(--on)}
+button:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--act);outline-offset:2px}
+.pick{display:flex;gap:6px;flex:1 1 300px}.pick select{flex:1}
+#state{color:var(--dim);font-size:15px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+.team{display:flex}.team button{border-radius:0}.team button:first-child{border-radius:6px 0 0 6px}.team button:last-child{border-radius:0 6px 6px 0;border-left:0}
+.bar{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+#view{overflow:auto;border:1px solid var(--line);background:#111;max-height:82vh;border-radius:6px}
+svg{display:block;user-select:none;-webkit-user-select:none}
+#say{min-height:1.5em;margin:8px 0 0;color:var(--dim)}
+aside h2{font:600 20px/1.2 "Barlow Condensed",Barlow,sans-serif;margin:0 0 8px}
+#list,#spots{display:grid;gap:5px;margin-bottom:16px}
+#list button,#spots button{display:flex;align-items:center;gap:9px;text-align:left;padding:6px 10px}
+#list i,#spots i{width:26px;height:6px;border-radius:3px;flex:none;outline:1px solid #0006}
+#list i.x{background-image:repeating-linear-gradient(90deg,transparent 0 5px,#0009 5px 9px)}
+#list .sel,#spots .sel{border-color:var(--act);box-shadow:inset 0 0 0 1px var(--act)}
+textarea{width:100%;min-height:110px;font-weight:400;resize:vertical}
+label.t{display:block;font-weight:600;margin:0 0 5px}
+ul{margin:14px 0 0;padding-left:20px;color:var(--dim);font-size:15px}li{margin:3px 0}
+.lane{cursor:pointer}.pt{cursor:grab;touch-action:none}.mid{cursor:copy;touch-action:none}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}#view{max-height:70vh}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Barbariq lane editor</h1>
+  <div class="pick"><button id="prev" aria-label="Previous map">‹</button><select id="map" aria-label="Map"></select><button id="next" aria-label="Next map">›</button></div>
+  <div class="team" role="group" aria-label="Team shown"><button id="team1" aria-pressed="true">Team 1</button><button id="team2" aria-pressed="false">Team 2</button></div>
+  <span id="state" role="status">Loading maps</span>
+</header>
+<main>
+  <section>
+    <div class="bar">
+      <button id="add">Add a lane</button>
+      <button id="done" hidden class="on">Finish this lane</button>
+      <button id="kind" disabled>Make it an extra lane</button>
+      <button id="delpt" disabled>Delete point</button>
+      <button id="dellane" disabled>Delete lane</button>
+      <button id="mex">Pick metal and vents</button>
+      <button id="mirror" disabled>Mirror team 1 to team 2</button>
+      <button id="undo" disabled>Undo</button>
+      <button id="redo" disabled>Redo</button>
+      <button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button>
+    </div>
+    <div id="view"><svg id="svg" xmlns="http://www.w3.org/2000/svg" role="application" aria-label="Map with lanes"></svg></div>
+    <p id="say" role="status"></p>
+  </section>
+  <aside>
+    <h2 id="head">Lanes of team 1</h2>
+    <div id="list"></div>
+    <h2>Metal and vents to take first</h2>
+    <div id="spots"></div>
+    <div class="bar"><button id="auto">Auto-pick metal</button><button id="order" disabled>Renumber</button><button id="clear" disabled>Clear team 1</button></div>
+    <label class="t" for="note">Your note for this map</label>
+    <textarea id="note" placeholder="For example: start 3 should hold the hill, start 6 goes with start 5"></textarea>
+    <div class="bar" style="margin-top:8px"><button id="copy">Copy this map as text</button><button id="reset">Back to today's lanes</button></div>
+    <ul>
+      <li>Drag a round point to move a lane. Drag a small + to bend it there.</li>
+      <li>Each start has one main lane. More lanes from it are extra lanes (dashed), that is multilane.</li>
+      <li>Team 1 has starts 0 to 7, team 2 has 8 to 15. Press T to see the other team. The arrows show which way the team walks.</li>
+      <li>Two opponents share a main lane. If you move it for one team, it moves for the other too.</li>
+      <li>Pick metal and vents: tap a start, then its spots in the order that bot should take them. Tap a spot again to take it off.</li>
+      <li>Auto-pick metal gives every spot that is still free to the lane that passes closest, for both teams.</li>
+      <li>Renumber sorts the spots of every start from home outwards. Who gets them does not change.</li>
+      <li>Mirror copies the metal and vents of the team you see to the other one. Its own picks are replaced. Lanes are shared, they stay. Where the two sides of a map differ, a spot goes to the bot of that area.</li>
+      <li>Vents are the triangles. One tap: advanced geothermal at T2. Second tap (star): the special one instead, Armada Prude, Cortex Cerberus, Legion Rampart. Third tap: off.</li>
+      <li>F front, T tech, A air. Red ground: nobody walks there. Yellow: too steep for tanks.</li>
+    </ul>
+  </aside>
+</main>
+<script>
+{
+const $=id=>document.getElementById(id),svg=$('svg'),NS='http://www.w3.org/2000/svg';
+const HUE=['#ff5a4d','#ffc531','#ffffff','#8be04e','#2fd6c0','#4db4ff','#a98bff','#ff7ad1'];
+let maps=[],db=null,cur=null,work={},saved={},sel=-1,pt=-1,adding=null,zoom=1,past=[],future=[],dbReady=false,timers={},hot=null,team=1,mexOf=-2; // mexOf: start whose spots are picked, -1: none yet, -2: not picking
+const store={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}}};
+const parse=s=>(s||'').split(' ').filter(Boolean).map(p=>p.split(',').map(Number)).filter(p=>p.length==2&&p.every(Number.isFinite));
+const fmt=a=>a.map(p=>Math.round(p[0])+','+Math.round(p[1])).join(' ');
+const load=l=>({start:l.start|0,end:Number.isFinite(l.end)?l.end:-1,kind:l.kind=='extra'?'extra':'main',pts:parse(l.pts)});
+// One main lane per start, on both sides. The one that ends at an enemy start stays, the rest are extra lanes. And a start with lanes always has a main one: when it was deleted, the next one
+// takes its place. An extra lane without an end gets the start it leads to.
+const nearest=(m,p,other)=>{let b=-1,d=1400;m.starts.forEach((s,i)=>{const q=Math.hypot(p[0]-s.x,p[1]-s.z);if((i<8)==other&&q<d){d=q;b=i}});return b};
+function oneMain(ls,m){const has=new Set(),take=l=>{has.add(l.start);if(l.end>=0)has.add(l.end)};
+  for(const l of [...ls.filter(l=>l.kind=='main'&&l.end>=0),...ls.filter(l=>l.kind=='main'&&l.end<0)]){
+    if(has.has(l.start)||(l.end>=0&&has.has(l.end))){l.kind='extra';l.end=-1}else take(l)} // of the start it begins at only
+  if(m)for(const l of [...ls.filter(l=>l.kind=='extra'&&l.end>=0),...ls.filter(l=>l.kind=='extra'&&l.end<0)]){
+    if(has.has(l.start))continue;
+    const end=l.end>=0?l.end:nearest(m,l.pts[l.pts.length-1],l.start>7);if(end>=0&&has.has(end))continue;
+    l.kind='main';l.end=end;take(l)}
+  return ls}
+const rivals=l=>W().lanes.filter(x=>x!=l&&x.kind=='main'&&[x.start,x.end].some(i=>i>=0&&(i==l.start||i==l.end))); // main lanes that share a start with it
+const loadMex=o=>{const out={};for(const k in o||{}){const a=parse(String(o[k]));if(+k>=0&&+k<16&&a.length)out[+k]=a}return out};
+const loadGeo=o=>{const out={};for(const k in o||{}){const a=String(o[k]).split(' ').map(s=>{const p=parse(s.replace('!',''))[0];return p&&[p[0],p[1],s.endsWith('!')?1:0]}).filter(Boolean);if(+k>=0&&+k<16&&a.length)out[+k]=a}return out};
+const fmtGeo=a=>a.map(p=>Math.round(p[0])+','+Math.round(p[1])+(p[2]?'!':'')).join(' ');
+const fresh=m=>({lanes:oneMain(m.lanes.map(load),m),mex:loadMex(m.picks),geo:loadGeo(m.ventPicks),note:'',changed:false}); // picks: only in the version for the website (tools/website_editor.py)
+const W=()=>work[cur.slug]||(work[cur.slug]=fresh(cur));
+const plain=w=>({lanes:w.lanes.map(l=>({start:l.start,end:l.end,kind:l.kind,pts:fmt(l.pts)})),mex:Object.fromEntries(Object.entries(w.mex).filter(e=>e[1].length).map(([k,a])=>[k,fmt(a)])),geo:Object.fromEntries(Object.entries(w.geo).filter(e=>e[1].length).map(([k,a])=>[k,fmtGeo(a)])),note:w.note});
+const take=(d,m)=>({lanes:oneMain((Array.isArray(d.lanes)?d.lanes:[]).map(load).filter(l=>l.pts.length>1&&l.start>=0&&l.start<16),m),mex:loadMex(d.mex),geo:loadGeo(d.geo),note:String(d.note||''),changed:true});
+const el=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);(p||svg).append(e);return e};
+const side=i=>i<8?1:2;
+const foe=i=>{const l=W().lanes.find(l=>l.kind=='main'&&l.end>=0&&(l.start==i||l.end==i));if(l)return l.start==i?l.end:l.start;const x=W().lanes.find(x=>x.start==i);return x?nearest(cur,x.pts[x.pts.length-1],i>7):-1}; // without a main lane: where its lanes lead to
+const own=l=>side(l.start)==team?l.start:l.kind=='main'&&l.end>=0?l.end:foe(l.start); // whose lane it is in the team shown, -1: nobody's. An extra lane is for its start and the opponent of that, as in the AI, wherever it ends
+const against=l=>own(l)==l.start?l.end:l.start;
+const color=l=>HUE[own(l)%8];
+const name=l=>'Start '+own(l)+(l.kind=='extra'?' extra lane':against(l)>=0?' against '+against(l):'');
+const both=l=>'Start '+l.start+(l.kind=='extra'?' extra lane':l.end>=0?' to '+l.end:''); // the same for both teams, for the text
+const say=t=>$('say').textContent=t;
+
+function curve(p){ // smooth through all points
+  if(p.length<3)return'M'+p.map(q=>q.join(' ')).join('L');
+  let d='M'+p[0].join(' ');
+  for(let i=0;i<p.length-1;i++){const a=p[i-1]||p[i],b=p[i],c=p[i+1],e=p[i+2]||c;
+    d+='C'+[b[0]+(c[0]-a[0])/7,b[1]+(c[1]-a[1])/7,c[0]-(e[0]-b[0])/7,c[1]-(e[1]-b[1])/7,c[0],c[1]].map(v=>v.toFixed(0)).join(' ')}
+  return d}
+
+function arrow(l,k,g){ // half way, the way the team shown walks
+  const a=side(l.start)==team?l.pts:[...l.pts].reverse(),len=a.slice(1).map((p,i)=>Math.hypot(p[0]-a[i][0],p[1]-a[i][1])),all=len.reduce((x,y)=>x+y,0);
+  for(const part of[.25,.6]){let left=all*part,i=0;while(i<len.length-1&&left>len[i])left-=len[i++];
+    if(!len[i])continue;const f=left/len[i],x=a[i][0]+(a[i+1][0]-a[i][0])*f,y=a[i][1]+(a[i+1][1]-a[i][1])*f,w=Math.atan2(a[i+1][1]-a[i][1],a[i+1][0]-a[i][0])*180/Math.PI;
+    el('path',{d:`M${11*k} 0L${-8*k} ${-9*k}L${-4*k} 0L${-8*k} ${9*k}Z`,transform:`translate(${x} ${y}) rotate(${w})`,fill:color(l),stroke:'#000','stroke-width':1.8*k,'stroke-linejoin':'round'},g)}}
+
+function draw(){
+  if(!cur)return;
+  const w=W(),box=$('view').clientWidth-2,wide=Math.max(280,box*zoom),k=cur.w/wide; // map units per screen pixel
+  svg.setAttribute('viewBox','0 0 '+cur.w+' '+cur.h);svg.setAttribute('width',wide);svg.setAttribute('height',wide*cur.h/cur.w);
+  svg.replaceChildren();
+  el('image',{href:'img/'+cur.slug+'.jpg',width:cur.w,height:cur.h,preserveAspectRatio:'none'});
+  for(const p of parse(cur.metal))el('circle',{cx:p[0],cy:p[1],r:2.6*k,fill:'#fff',stroke:'#000','stroke-width':k});
+  for(const p of parse(cur.geo))el('path',{d:`M${p[0]} ${p[1]-7*k}l${6*k} ${11*k}h${-12*k}z`,fill:'#ff9d1f',stroke:'#000','stroke-width':k});
+  const order=w.lanes.map((l,i)=>i).filter(i=>own(w.lanes[i])>=0).sort((a,b)=>(a==sel)-(b==sel));
+  for(const i of order){const l=w.lanes[i],d=curve(l.pts),on=i==sel,g=el('g',{class:'lane','data-lane':i});
+    el('path',{d,fill:'none',stroke:'#000','stroke-width':(on?10:7)*k,'stroke-linecap':'round',opacity:.75},g);
+    el('path',{d,fill:'none',stroke:color(l),'stroke-width':(on?6:4)*k,'stroke-linecap':'round',...(l.kind=='extra'?{'stroke-dasharray':10*k+' '+9*k}:{})},g);
+    arrow(l,k,g);el('path',{d,fill:'none',stroke:'transparent','stroke-width':26*k},g)}
+  if(adding&&adding.pts.length)el('path',{d:curve(adding.pts),fill:'none',stroke:HUE[adding.start%8],'stroke-width':6*k,'stroke-dasharray':adding.kind=='extra'?10*k+' '+9*k:'none'});
+  cur.starts.forEach((s,i)=>{const g=el('g',{'data-start':i,style:'cursor:pointer'});
+    if(side(i)!=team){el('circle',{cx:s.x,cy:s.z,r:24*k,fill:'transparent'},g);el('circle',{cx:s.x,cy:s.z,r:8*k,fill:'#1c1917',stroke:'#c9c2bb','stroke-width':1.5*k,opacity:.8},g);
+      const t=el('text',{x:s.x,y:s.z+3.5*k,'text-anchor':'middle','font-size':10*k,'font-weight':600,fill:'#e8e2dc','font-family':'Barlow,sans-serif'},g);t.textContent=i;return}
+    el('circle',{cx:s.x,cy:s.z,r:24*k,fill:'transparent'},g);
+    el('circle',{cx:s.x,cy:s.z,r:12*k,fill:s.role=='F'?HUE[i%8]:'#c9c2bb',stroke:'#000','stroke-width':2*k},g);
+    const t=el('text',{x:s.x,y:s.z+4.5*k,'text-anchor':'middle','font-size':13*k,'font-weight':600,fill:'#000','font-family':'Barlow,sans-serif'},g);t.textContent=i;
+    if(s.role!='F'){const r=el('text',{x:s.x,y:s.z-16*k,'text-anchor':'middle','font-size':14*k,'font-weight':600,fill:'#fff',stroke:'#000','stroke-width':3*k,'paint-order':'stroke','font-family':'Barlow,sans-serif'},g);r.textContent=s.role=='T'?'Tech':s.role=='A'?'Air':s.role}});
+  for(const s in w.mex)if(side(+s)==team)w.mex[s].forEach((p,i)=>{const dim=mexOf>=0&&mexOf!=+s,g=el('g',{opacity:dim?.45:1,'pointer-events':'none'});
+    el('circle',{cx:p[0],cy:p[1],r:9.5*k,fill:HUE[s%8],stroke:'#000','stroke-width':1.8*k},g);
+    const t=el('text',{x:p[0],y:p[1]+4*k,'text-anchor':'middle','font-size':11.5*k,'font-weight':600,fill:'#000','font-family':'Barlow,sans-serif'},g);t.textContent=i+1});
+  for(const s in w.geo)if(side(+s)==team)w.geo[s].forEach((p,i)=>{const dim=mexOf>=0&&mexOf!=+s,g=el('g',{opacity:dim?.45:1,'pointer-events':'none'}),x=p[0],y=p[1];
+    el('path',{d:`M${x} ${y-16*k}l${15*k} ${26*k}h${-30*k}z`,fill:HUE[s%8],stroke:p[2]?'#fff':'#000','stroke-width':(p[2]?3:1.8)*k,'stroke-linejoin':'round'},g);
+    const t=el('text',{x,y:y+6*k,'text-anchor':'middle','font-size':(p[2]?15:11.5)*k,'font-weight':600,fill:'#000','font-family':'Barlow,sans-serif'},g);t.textContent=p[2]?'\u2605':i+1});
+  if(mexOf>-2)parse(cur.geo).forEach((p,i)=>{const g=el('g',{'data-vent':i,style:'cursor:pointer'}),x=p[0],y=p[1];
+    if(!Object.keys(w.geo).some(s=>side(+s)==team&&w.geo[s].some(q=>same(p,q))))el('path',{d:`M${x} ${y-11*k}l${10*k} ${18*k}h${-20*k}z`,fill:'#ff9d1f',stroke:'#000','stroke-width':1.8*k},g);
+    el('circle',{cx:x,cy:y,r:18*k,fill:'transparent'},g)});
+  if(mexOf>-2)parse(cur.metal).forEach((p,i)=>{const g=el('g',{'data-metal':i,style:'cursor:pointer'});
+    if(!Object.keys(w.mex).some(s=>side(+s)==team&&w.mex[s].some(q=>same(p,q))))el('circle',{cx:p[0],cy:p[1],r:6*k,fill:'#fff',stroke:'#000','stroke-width':1.8*k},g);
+    el('circle',{cx:p[0],cy:p[1],r:13*k,fill:'transparent'},g)});
+  if(mexOf>-2)svg.querySelectorAll('[data-start]').forEach(g=>{if(side(+g.dataset.start)==team){g.firstChild.setAttribute('r',12*k);svg.append(g)}}); // above the spots around them
+  if(mexOf>=0)el('circle',{cx:cur.starts[mexOf].x,cy:cur.starts[mexOf].z,r:18*k,fill:'none',stroke:'#fff','stroke-width':3*k});
+  const l=w.lanes[sel];
+  if(l&&!adding&&mexOf==-2){
+    l.pts.forEach((p,i)=>{if(i){const a=l.pts[i-1],x=(a[0]+p[0])/2,y=(a[1]+p[1])/2;if(Math.hypot(a[0]-p[0],a[1]-p[1])<50*k)return;
+      const g=el('g',{class:'mid','data-mid':i});el('circle',{cx:x,cy:y,r:18*k,fill:'transparent'},g);el('circle',{cx:x,cy:y,r:8*k,fill:'#1c1917',stroke:'#fff','stroke-width':1.5*k},g);el('path',{d:`M${x-4*k} ${y}h${8*k}M${x} ${y-4*k}v${8*k}`,stroke:'#fff','stroke-width':1.8*k},g)}});
+    l.pts.forEach((p,i)=>{const g=el('g',{class:'pt','data-pt':i});el('circle',{cx:p[0],cy:p[1],r:22*k,fill:'transparent'},g);
+      el('circle',{cx:p[0],cy:p[1],r:(i==pt?11:8.5)*k,fill:i==pt?'#1c1917':'#fff',stroke:i==pt?'#fff':'#1c1917','stroke-width':2.5*k},g)})}
+}
+
+const same=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1])<40;
+const role=i=>({T:' (Tech)',A:' (Air)'})[cur.starts[i].role]||'';
+function spots(){
+  const w=W(),box=$('spots');box.replaceChildren();
+  const have=cur.starts.map((s,i)=>i).filter(i=>side(i)==team&&(i==mexOf||(w.mex[i]||[]).length||(w.geo[i]||[]).length));
+  have.forEach(i=>{const n=(w.mex[i]||[]).length,b=document.createElement('button'),c=document.createElement('i'),s=document.createElement('span');
+    c.style.backgroundColor=HUE[i%8];const v=w.geo[i]||[],y=v.filter(p=>p[2]).length;s.textContent='Start '+i+role(i)+': '+n+(n==1?' spot':' spots')+(v.length?', '+v.length+(v.length==1?' vent':' vents')+(y?' ('+y+' special)':''):'');b.append(c,s);if(i==mexOf)b.className='sel';b.onclick=()=>mexStart(i);box.append(b)});
+  if(!have.length)box.textContent='None picked. The bots choose for themselves.';
+  $('order').disabled=!Object.values(w.mex).some(a=>a.length>1);
+  $('clear').textContent='Clear team '+team;$('clear').disabled=!cur.starts.some((s,i)=>side(i)==team&&((w.mex[i]||[]).length||(w.geo[i]||[]).length));
+  $('mirror').textContent='Mirror team '+team+' to team '+(3-team);$('mirror').disabled=!cur.starts.some((s,i)=>side(i)==team&&((w.mex[i]||[]).length||(w.geo[i]||[]).length));
+  $('mex').className=mexOf>-2?'on':'';$('mex').textContent=mexOf>-2?'Done picking':'Pick metal and vents';
+}
+function mexStart(i){adding=null;sel=-1;pt=-1;mexOf=i;all();say(i<0?'Tap a start of team '+team+'.':'Start '+i+role(i)+': tap its metal spots and vents, the first one first. Tap another start to go on with that one.')}
+function mexTap(i){
+  const p=parse(cur.metal)[i],w=W();if(mexOf<0)return say('First tap a start of team '+team+'.');
+  before();const a=w.mex[mexOf]||(w.mex[mexOf]=[]),had=a.findIndex(q=>same(p,q));let from=-1;
+  if(had>=0)a.splice(had,1);else{for(const s in w.mex)if(side(+s)==team&&+s!=mexOf){const j=w.mex[s].findIndex(q=>same(p,q));if(j>=0){w.mex[s].splice(j,1);from=+s}}a.push(p)}
+  touch();all();say(had>=0?'Taken off start '+mexOf+'.':'Spot '+a.length+' of start '+mexOf+(from>=0?', taken over from start '+from:'')+'.')}
+
+// The way the map is mirrored: turned round its middle (corner to corner), left to right, top to bottom or over a diagonal, the one that fits its metal and starts best. Every start gets one of the other side.
+// Some maps are no exact mirror image (Carrot Mountains: half of the metal is 365 or more beside the mirrored place), mirrorPicks copes with that.
+function mirrorOf(m){
+  const st=m.starts.map(s=>[s.x,s.z]),mx=parse(m.metal),mid=a=>a.sort((x,y)=>x-y)[a.length>>1],dist=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1]);let best=null;
+  for(const[name,f]of[['corner to corner',p=>[m.w-p[0],m.h-p[1]]],['left to right',p=>[m.w-p[0],p[1]]],['top to bottom',p=>[p[0],m.h-p[1]]],
+    ['along the diagonal',p=>[m.w-p[1]*m.w/m.h,m.h-p[0]*m.h/m.w]],['along the diagonal',p=>[p[1]*m.w/m.h,p[0]*m.h/m.w]]]){ // the bases in two corners: over the line between the other two (Thermal Shock)
+    const to=Array(16);for(const n of[0,8]){const all=st.slice(8-n,16-n);pairUp(st.slice(n,n+8).map(f),all).forEach((q,i)=>to[n+i]=8-n+all.indexOf(q))}
+    const off=mid(mx.map(p=>Math.min(...mx.map(q=>dist(f(p),q)))))+mid(st.map((p,i)=>dist(f(p),st[to[i]])));
+    if(!best||off<best.off)best={name,f,off,other:i=>to[i]}}
+  return best}
+// Each place its own counterpart, so that all of them together are as close as possible to the mirrored places (Hungarian method). The root of the way: good matches stay, the odd one out moves.
+function pairUp(goal,all){
+  const n=goal.length,m=all.length;if(!n||m<n)return goal.map(()=>null);
+  const cost=(i,k)=>Math.hypot(goal[i][0]-all[k][0],goal[i][1]-all[k][1])**.5,u=Array(n+1).fill(0),v=Array(m+1).fill(0),who=Array(m+1).fill(0),way=Array(m+1).fill(0);
+  for(let i=1;i<=n;i++){who[0]=i;let k0=0;const least=Array(m+1).fill(Infinity),done=Array(m+1).fill(false);
+    do{done[k0]=true;const i0=who[k0];let d=Infinity,k1=0;
+      for(let k=1;k<=m;k++)if(!done[k]){const c=cost(i0-1,k-1)-u[i0]-v[k];if(c<least[k]){least[k]=c;way[k]=k0}if(least[k]<d){d=least[k];k1=k}}
+      for(let k=0;k<=m;k++)if(done[k]){u[who[k]]+=d;v[k]-=d}else least[k]-=d;
+      k0=k1}while(who[k0]);
+    do{const k1=way[k0];who[k0]=who[k1];k0=k1}while(k0)}
+  const out=goal.map(()=>null);for(let k=1;k<=m;k++)if(who[k])out[who[k]-1]=all[k-1];return out}
+// Points along the curve that is drawn, and how far a place is from it (0) and how far along (1).
+function along(p){const out=[p[0]];
+  for(let i=0;i<p.length-1;i++){const a=p[i-1]||p[i],b=p[i],c=p[i+1],e=p[i+2]||c,c1=[b[0]+(c[0]-a[0])/7,b[1]+(c[1]-a[1])/7],c2=[c[0]-(e[0]-b[0])/7,c[1]-(e[1]-b[1])/7];
+    for(let k=1;k<=8;k++){const t=k/8,q=1-t;out.push([0,1].map(j=>q*q*q*b[j]+3*q*q*t*c1[j]+3*q*t*t*c2[j]+t*t*t*c[j]))}}
+  return out}
+function onWay(p,way){let best=[Infinity,0],gone=0;
+  for(let i=0;i<way.length-1;i++){const a=way[i],dx=way[i+1][0]-a[0],dz=way[i+1][1]-a[1],len=Math.hypot(dx,dz)||1,t=Math.max(0,Math.min(1,((p[0]-a[0])*dx+(p[1]-a[1])*dz)/len/len)),off=Math.hypot(p[0]-a[0]-t*dx,p[1]-a[1]-t*dz);
+    if(off<best[0])best=[off,gone+t*len];gone+=len}
+  return[best[0],best[1]>gone-1?gone+best[0]:best[1]]} // beyond the end: further on
+// Who gets a spot, tuned with the picks made by hand on All That Glitters (88% the same start, 97% the same order): the start right beside it, TECH and AIR what is around them and closest to them,
+// else the main lane that passes closest. Extra lanes do not count. In the order of the way from home to the enemy.
+const HOME=300,ROUND={T:1200,A:1000};
+function autoOf(n){
+  const st=cur.starts,mine=st.map((s,i)=>i).filter(i=>side(i)==n),ways={};
+  for(const l of W().lanes)if(l.kind=='main')for(const[i,pts]of[[l.start,l.pts],[l.end,[...l.pts].reverse()]])if(i>=0&&side(i)==n)ways[i]=along(pts);
+  return parse(cur.metal).map(p=>{const d=i=>Math.hypot(p[0]-st[i].x,p[1]-st[i].z),near=mine.reduce((a,b)=>d(b)<d(a)?b:a);let best=null;
+    const add=(cost,i,s)=>{if(!best||cost<best.cost)best={p,cost,i,s}};
+    for(const i of mine){if(ways[i]){const[off,s]=onWay(p,ways[i]);add(off,i,s>1?s:d(i)); /* behind the start: by distance, those at home come first */if(d(i)<HOME)add(.3*d(i),i,.3*d(i))}
+      else if(i==near&&d(i)<(ROUND[st[i].role]||1000))add(.3*d(i),i,d(i))}
+    return best}).filter(Boolean)}
+// How far on its way a place comes for that start: along its main lane, TECH and AIR by distance. Behind the start by distance as well.
+function rank(i,p,way){const d=Math.hypot(p[0]-cur.starts[i].x,p[1]-cur.starts[i].z);if(!way)return d;if(d<HOME)return .3*d;const s=onWay(p,way)[1];return s>1?s:d}
+function wayOf(i){const l=W().lanes.find(l=>l.kind=='main'&&(l.start==i||l.end==i));return l?along(l.start==i?l.pts:[...l.pts].reverse()):null}
+function renumber(){
+  const w=W();before();let moved=0;
+  for(const key of['mex','geo'])for(const s in w[key]){const way=wayOf(+s),old=w[key][s],now=old.map(p=>[rank(+s,p,way),p]).sort((a,b)=>a[0]-b[0]).map(e=>e[1]);
+    moved+=now.filter((p,i)=>p!=old[i]).length;w[key][s]=now}
+  if(!moved){past.pop();rows();spots();return say('The numbers are in order already.')}
+  touch();all();say(moved+' numbers changed, for both teams: from home outwards along the lane. Every spot stays with its start. Undo takes it back.')}
+function autoPick(){
+  const w=W();before();let count=0;
+  for(const n of[1,2]){const has=Object.keys(w.mex).filter(s=>side(+s)==n).flatMap(s=>w.mex[s]),all=autoOf(n),at=new Map(all.map(e=>[e.p.join(),e.s]));
+    for(const e of all.filter(e=>!has.some(q=>same(q,e.p))).sort((a,b)=>a.s-b.s)){ // what is picked stays, the others go between them
+      const list=w.mex[e.i]||(w.mex[e.i]=[]);let k=list.length;while(k>0&&(at.get(list[k-1].join())??-1)>e.s)k--;list.splice(k,0,e.p);count++}}
+  if(!count){past.pop();rows();spots();return say('Every spot is picked already. Clear a team first to start over.')}
+  touch();all();say(count+' metal spots picked for both teams, by lane and from home outwards. Change them with Pick metal and vents. Undo takes it back.')}
+function clearPicks(){before();const w=W();for(const key of['mex','geo'])for(const s in w[key])if(side(+s)==team)delete w[key][s];touch();all();say('Picks of team '+team+' cleared. Undo brings them back.')}
+// A spot with an exact counterpart (EXACT) is copied. The other places of the metal on the map go by area: to the start whose spot, mirrored, is closest. Is that one not picked, then it stays free.
+// So a team that has picked everything has everything on the other side too. Numbers: as on the side copied from.
+const EXACT=250;
+function mirrorPicks(){
+  const w=W(),m=mirrorOf(cur),to=3-team,dist=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1]);before();let count=0,area=0,free=0,vents=0;
+  const at=i=>[cur.starts[i].x,cur.starts[i].z],goalOf=(s,p)=>{const a=at(s),b=at(m.other(s)),c=m.f(a),q=m.f(p),part=Math.max(0,1-dist(p,a)/2500); // the starts are no exact mirror images: close to one what counts is the place beside it
+    return[q[0]+(b[0]-c[0])*part,q[1]+(b[1]-c[1])*part]};
+  const mine=cur.starts.map((s,i)=>i).filter(i=>side(i)==team);
+  for(const[key,all]of[['mex',parse(cur.metal)],['geo',parse(cur.geo)]]){
+    const from=mine.flatMap(s=>(w[key][s]||[]).map((p,k)=>({s,k,p,goal:goalOf(s,p)}))),pairs=pairUp(from.map(e=>e.goal),all),out={},used=new Set();
+    const give=(o,q,k,off,flag)=>{(out[o]||(out[o]=[])).push({k,off,q:key=='geo'?[q[0],q[1],flag]:[q[0],q[1]]});used.add(q);count++;if(key=='geo')vents++};
+    from.forEach((e,i)=>{const q=pairs[i];if(q&&(key=='geo'||dist(e.goal,q)<=EXACT))give(m.other(e.s),q,e.k,0,e.p[2])});
+    if(key=='mex'&&from.length){
+      const bare=all.filter(p=>!from.some(e=>same(e.p,p))).map(p=>({goal:goalOf(mine.reduce((a,b)=>dist(p,at(b))<dist(p,at(a))?b:a),p)}));
+      for(const q of all){if(used.has(q))continue;
+        const near=a=>a.reduce((x,y)=>dist(y.goal,q)<dist(x.goal,q)?y:x),home=mine.find(s=>dist(q,at(m.other(s)))<300&&from.some(e=>e.s==s)),e=home==null?near([...from,...bare]):near(from.filter(e=>e.s==home));
+        if(e.s==null){free++;continue}
+        area++;give(m.other(e.s),q,e.k,dist(e.goal,q))}}
+    for(const s in w[key])if(side(+s)==to)delete w[key][s];
+    for(const o in out)w[key][o]=out[o].sort((a,b)=>a.k-b.k||a.off-b.off).map(e=>e.q)}
+  if(!count){past.pop();return say('Team '+team+' has no picks to copy.')}
+  touch();show(to);say(count-vents+' metal spots'+(vents?' and '+vents+' vents':'')+' copied to team '+to+', mirrored '+m.name+'.'+(area?' The two sides are not quite the same here, so '+area+' of them went to the bot of that area. Have a look at those.':'')+' Undo takes it back.')}
+
+function ventTap(i){
+  const p=parse(cur.geo)[i],w=W();if(mexOf<0)return say('First tap a start of team '+team+'.');
+  before();const a=w.geo[mexOf]||(w.geo[mexOf]=[]),had=a.findIndex(q=>same(p,q));let from=-1,text;
+  if(had<0){for(const s in w.geo)if(side(+s)==team&&+s!=mexOf){const j=w.geo[s].findIndex(q=>same(p,q));if(j>=0){w.geo[s].splice(j,1);from=+s}}
+    a.push([p[0],p[1],0]);text='Vent of start '+mexOf+(from>=0?', taken over from start '+from:'')+': advanced geothermal at T2. Tap again for the special one.'}
+  else if(!a[had][2]){a[had][2]=1;text='Vent of start '+mexOf+': the special one at T2 (Prude, Cerberus or Rampart). Tap again to take it off.'}
+  else{a.splice(had,1);text='Vent taken off start '+mexOf+'.'}
+  touch();all();say(text)}
+
+function rows(){
+  const w=W(),box=$('list');box.replaceChildren();$('head').textContent='Lanes of team '+team;
+  const mine=w.lanes.map((l,i)=>i).filter(i=>own(w.lanes[i])>=0).sort((a,b)=>own(w.lanes[a])-own(w.lanes[b])||(w.lanes[a].kind=='extra')-(w.lanes[b].kind=='extra')||a-b);
+  mine.forEach(i=>{const l=w.lanes[i],b=document.createElement('button'),c=document.createElement('i'),s=document.createElement('span');
+    c.style.backgroundColor=color(l);if(l.kind=='extra')c.className='x';s.textContent=name(l);b.append(c,s);if(i==sel)b.className='sel';b.onclick=()=>pick(i);box.append(b)});
+  if(!mine.length)box.textContent='No lanes yet. Press Add a lane.';
+  const bare=cur.starts.map((s,i)=>i).filter(i=>side(i)==team&&cur.starts[i].role=='F'&&!w.lanes.some(l=>l.kind=='main'&&own(l)==i));
+  if(mine.length&&bare.length){const p=document.createElement('span');p.textContent='No main lane: start '+bare.join(', ')+'.';box.append(p)}
+  const l=w.lanes[sel];
+  $('kind').disabled=$('dellane').disabled=!l||!!adding;$('kind').textContent=l&&l.kind=='extra'?'Make it a main lane':'Make it an extra lane';
+  $('delpt').disabled=!l||pt<0||l.pts.length<3||!!adding;$('undo').disabled=!past.length;$('redo').disabled=!future.length;
+  $('add').textContent=adding?'Cancel':'Add a lane';$('done').hidden=!adding||adding.pts.length<2;
+}
+function names(){const v=$('map').value;[...$('map').options].forEach(o=>{const m=maps.find(x=>x.slug==o.value);o.textContent=m.name+(work[m.slug]&&work[m.slug].changed?'  (changed)':'')});$('map').value=v}
+const all=()=>{draw();rows();spots()};
+function show(n){ // the team to look at
+  team=n;store.set('lanes-team',n);adding=null;const l=W().lanes[sel];if(l&&own(l)<0){sel=-1;pt=-1}
+  for(const i of[1,2]){$('team'+i).className=i==n?'on':'';$('team'+i).setAttribute('aria-pressed',i==n)}
+  const v=$('view'),z=cur.starts.filter((s,i)=>side(i)==n).reduce((a,s,i,b)=>a+s.z/b.length,0),h=svg.getBoundingClientRect().height;v.scrollTop=z/cur.h*h-v.clientHeight/2;
+  if(mexOf>-2)return mexStart(-1);
+  all();say(sel>=0?name(W().lanes[sel])+': drag the round points, or a + to bend it.':'Team '+n+'. Tap a lane to change it, or press Add a lane.')}
+function pick(i){sel=i;pt=-1;adding=null;mexOf=-2;all();say(i<0?'Tap a lane to change it.':name(W().lanes[i])+': drag the round points, or a + to bend it.')}
+const copyOf=w=>JSON.parse(JSON.stringify({lanes:w.lanes,mex:w.mex,geo:w.geo,note:w.note}));
+function before(){past.push(copyOf(W()));if(past.length>80)past.shift();future=[]}
+function restore(s){const w=W();w.lanes=s.lanes;w.mex=s.mex;w.geo=s.geo;w.note=s.note;$('note').value=w.note;sel=Math.min(sel,w.lanes.length-1);pt=-1;touch();all()}
+
+function touch(){ // changed: keep here at once, in the database a moment later
+  const w=W(),slug=cur.slug;w.changed=true;store.set('lanes:'+slug,JSON.stringify(plain(w)));names();
+  if(parent!=window)try{parent.postMessage({type:'barbariq-lanes',slug,map:cur.name,drawing:plain(w)},location.origin)}catch{} // on a website, in a frame of the same site: it can keep the drawings
+  clearTimeout(timers[slug]);$('state').textContent=db?'Saving':'Kept in this browser';timers[slug]=setTimeout(()=>send(slug),700)}
+async function send(slug){
+  if(!db||!dbReady)return;
+  const m=maps.find(x=>x.slug==slug),body={map:m.name,...plain(work[slug])},text=JSON.stringify(body);
+  if(saved[slug]==text){$('state').textContent='Saved';return}
+  try{await db.doc('lanes/'+slug).set(body);saved[slug]=text;$('state').textContent='Saved'}
+  catch{$('state').textContent='Not saved online. Use Copy this map as text'}}
+
+function open(slug){
+  cur=maps.find(m=>m.slug==slug)||maps[0];$('map').value=cur.slug;store.set('lanes-map',cur.slug);sel=-1;pt=-1;adding=null;mexOf=-2;past=[];future=[];zoom=1;
+  $('note').value=W().note;all();say('Tap a lane to change it, or press Add a lane.')}
+
+const at=e=>{const r=svg.getBoundingClientRect();return[Math.max(0,Math.min(cur.w,(e.clientX-r.left)/r.width*cur.w)),Math.max(0,Math.min(cur.h,(e.clientY-r.top)/r.height*cur.h))]};
+let drag=null;
+svg.addEventListener('pointerdown',e=>{
+  const p=e.target.closest('[data-pt]'),m=e.target.closest('[data-mid]');
+  if(adding||mexOf>-2||(!p&&!m))return;
+  e.preventDefault();const l=W().lanes[sel];before();
+  if(m){pt=+m.dataset.mid;l.pts.splice(pt,0,at(e))}else pt=+p.dataset.pt;
+  drag={moved:!!m};svg.setPointerCapture(e.pointerId);all()});
+svg.addEventListener('pointermove',e=>{if(!drag)return;drag.moved=true;W().lanes[sel].pts[pt]=at(e);draw()});
+const drop=()=>{if(!drag)return;const moved=drag.moved;drag=null;if(moved)touch();else past.pop();all()};
+svg.addEventListener('pointerup',drop);svg.addEventListener('pointercancel',drop);
+let skip=0;
+svg.addEventListener('click',e=>{
+  const s=e.target.closest('[data-start]'),l=e.target.closest('[data-lane]');
+  if(mexOf>-2){const m=e.target.closest('[data-metal]');
+    const v=e.target.closest('[data-vent]');
+    if(m)return mexTap(+m.dataset.metal);
+    if(v)return ventTap(+v.dataset.vent);
+    if(s)return side(+s.dataset.start)==team?mexStart(+s.dataset.start):say('That start is team '+(3-team)+". Press T to pick for that team.");return}
+  if(adding){
+    if(adding.start<0){if(!s||side(+s.dataset.start)!=team)return say('First tap the start of team '+team+' the lane belongs to.');
+      const i=+s.dataset.start;if(cur.starts[i].role!='F')return say('Start '+i+role(i)+' has no lane, only fronts walk one. Tap the start of a front.');
+      adding.start=i;adding.kind=W().lanes.some(x=>own(x)==i&&x.kind=='main')?'extra':'main';adding.pts=[[cur.starts[i].x,cur.starts[i].z]];say('Now tap the way of the lane, point by point. Tap an enemy start to end it there.');return all()}
+    if(s&&side(+s.dataset.start)!=team){const i=+s.dataset.start;adding.pts.push([cur.starts[i].x,cur.starts[i].z]);adding.end=i;return finish()}
+    adding.pts.push(at(e));return all()}
+  if(e.target.closest('[data-pt],[data-mid]'))return;
+  if(l)pick(+l.dataset.lane);else if(s){const i=W().lanes.findIndex(x=>x.start==+s.dataset.start||x.end==+s.dataset.start||own(x)==+s.dataset.start);if(i>=0)pick(i)}else if(sel>=0)pick(-1)});
+function finish(){if(!adding||adding.pts.length<2)return;before();const me=adding.start,rival=foe(me);
+  if(adding.end>=0&&rival>=0&&adding.end!=rival&&W().lanes.some(l=>l.kind=='main'&&(l.start==me||l.end==me))){adding.kind='extra';adding.end=-1} // to a neighbour of the opponent: it stays the lane of the one it was drawn for
+  if(adding.end>=0&&adding.start>adding.end)[adding.start,adding.end,adding.pts]=[adding.end,adding.start,adding.pts.reverse()]; // kept from the lower start on
+  W().lanes.push(adding);const i=W().lanes.length-1,l=adding,old=l.kind=='main'?rivals(l):[];adding=null;if(old.length)l.kind='extra';touch();pick(i);
+  if(old.length)say(name(old[0])+' is there already, and each start has one main lane. So this is an extra lane. Press Make it a main lane to swap them.')}
+
+$('add').onclick=()=>{if(adding){adding=null;all();return say('Cancelled.')}adding={start:-1,end:-1,kind:'main',pts:[]};sel=-1;mexOf=-2;all();say('Tap the start of team '+team+' the lane belongs to.')};
+$('done').onclick=finish;
+$('mirror').onclick=mirrorPicks;$('auto').onclick=autoPick;$('order').onclick=renumber;$('clear').onclick=clearPicks;
+$('mex').onclick=()=>mexOf>-2?pick(-1):mexStart(-1);
+// Makes an extra lane the main one of the start in view. When it leads to an enemy that has its main lane with somebody else, it is led to the enemy of the main lane before: else that enemy
+// had two main lanes and the other one none (Cells, start 7 to 14). The lanes in its way become extra lanes. False: nobody is left it could lead to.
+function makeMain(l){
+  const me=own(l),fromMe=l.start==me,mainOf=i=>W().lanes.find(x=>x!=l&&x.kind=='main'&&(x.start==i||x.end==i)),old=mainOf(me),last=l.pts.length-1;
+  const before=old?(old.start==me?old.end:old.start):-1;let foe=fromMe?(l.end>=0?l.end:nearest(cur,l.pts[last],l.start>7)):l.start,led=false;
+  if(foe<0)foe=before;const theirs=foe>=0?mainOf(foe):null;
+  if(theirs&&theirs!=old){if(before<0)return null;foe=before;led=true;l.pts[fromMe?last:0]=[cur.starts[foe].x,cur.starts[foe].z]}
+  if(fromMe)l.end=foe;else{l.start=foe;l.end=me;if(nearest(cur,l.pts[last],me<8)!=me){l.pts[last]=[cur.starts[me].x,cur.starts[me].z];led=true}} // drawn for the other team, to a neighbour of ours: it is ours now
+  l.kind='main';const others=rivals(l);others.forEach(x=>x.kind='extra');return{led,foe,others:others.length}}
+$('kind').onclick=()=>{before();const l=W().lanes[sel],toMain=l.kind=='extra',me=own(l),next=toMain?l:W().lanes.find(x=>x!=l&&x.kind=='extra'&&own(x)==me);
+  if(!next){past.pop();return say('A start needs one main lane. Draw a second lane first, then you can swap them.')}
+  const done=makeMain(next);if(!done){past.pop();return say('The start this lane leads to has a main lane with another one already. Make that one an extra lane first.')}
+  if(!toMain)l.kind='extra';touch();all();
+  say(name(next)+' is the main lane now.'+(done.others?' The one before is an extra lane.':'')+(done.led?' It goes from start '+me+' to start '+done.foe+' now, the start beside it has its own main lane.':''))};
+const delpt=()=>{const l=W().lanes[sel];if(!l||pt<0||l.pts.length<3)return;before();l.pts.splice(pt,1);pt=-1;touch();all()};
+$('delpt').onclick=delpt;
+$('dellane').onclick=()=>{before();const w=W(),gone=w.lanes.splice(sel,1)[0],mains=w.lanes.filter(l=>l.kind=='main').length;oneMain(w.lanes,cur);sel=-1;pt=-1;touch();all();
+  say(gone.kind=='main'&&w.lanes.filter(l=>l.kind=='main').length>mains?'Lane deleted. The extra lane of that start is its main lane now. Undo brings it back.':'Lane deleted. Undo brings it back.')};
+$('undo').onclick=()=>{if(past.length){future.push(copyOf(W()));restore(past.pop())}};
+$('redo').onclick=()=>{if(future.length){past.push(copyOf(W()));restore(future.pop())}};
+$('reset').onclick=()=>{before();const w=W();w.lanes=oneMain(cur.lanes.map(load),cur);sel=-1;pt=-1;touch();all();say("Today's lanes are back. Undo brings yours back.")};
+$('in').onclick=()=>{zoom=Math.min(4,zoom*1.35);draw()};$('out').onclick=()=>{zoom=Math.max(1,zoom/1.35);draw()};
+$('map').onchange=()=>open($('map').value);
+const step=d=>open(maps[(maps.indexOf(cur)+d+maps.length)%maps.length].slug);
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+$('team1').onclick=()=>show(1);$('team2').onclick=()=>show(2);
+$('note').oninput=()=>{W().note=$('note').value;touch()};
+$('copy').onclick=async()=>{const w=W(),t=cur.name+'\n'+w.lanes.map(l=>both(l)+': '+fmt(l.pts)).join('\n')+Object.entries(w.mex).filter(e=>e[1].length).map(([s,a])=>'\nMetal spots of start '+s+': '+fmt(a)).join('')+Object.entries(w.geo).filter(e=>e[1].length).map(([s,a])=>'\nVents of start '+s+' (! special): '+fmtGeo(a)).join('')+(w.note?'\nNote: '+w.note:'');
+  try{await navigator.clipboard.writeText(t);say('Copied. Paste it into the chat.')}catch{$('note').focus();say('Copying was refused by the browser.')}};
+addEventListener('keydown',e=>{if(/TEXTAREA|SELECT/.test(e.target.tagName))return;
+  if((e.ctrlKey||e.metaKey)&&e.key=='z'){e.preventDefault();$(e.shiftKey?'redo':'undo').click()}
+  else if((e.ctrlKey||e.metaKey)&&e.key=='y'){e.preventDefault();$('redo').click()}
+  else if((e.key=='t'||e.key=='T')&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&cur)show(3-team);
+  else if(e.key=='Delete'||e.key=='Backspace')delpt();else if(e.key=='Escape'&&mexOf>-2)pick(-1);else if(e.key=='Escape'&&adding)$('add').click();else if(e.key=='Enter'&&adding)finish()});
+const seen=new ResizeObserver(()=>draw());seen.observe($('view'));
+
+function begin(){for(const m of maps){const t=store.get('lanes:'+m.slug);if(t)try{work[m.slug]=take(JSON.parse(t),m)}catch{}}
+  $('map').replaceChildren(...maps.map(m=>new Option(m.name,m.slug)));const ask=new URLSearchParams(location.search); // ?map=otago-1-43&team=2
+  names();open((hot&&hot.map)||ask.get('map')||store.get('lanes-map')||maps[0].slug);show(((hot&&hot.team)||ask.get('team')||store.get('lanes-team'))==2?2:1);online()}
+async function online(){
+  const late=setTimeout(()=>{if(!dbReady)$('state').textContent='Kept in this browser'},10000);
+  try{db=window.claude?await claude.use('db'):null}catch{db=null}
+  if(!db){clearTimeout(late);$('state').textContent='Kept in this browser. Use Copy this map as text';return}
+  try{const got=await db.collection('lanes').get();
+    got.docs.forEach(s=>{const d=s.data(),m=maps.find(x=>x.slug==s.id);if(!m||!d)return;const w=take(d,m);saved[s.id]=JSON.stringify({map:m.name,...plain(w)});if(!store.get('lanes:'+s.id)&&!(work[s.id]&&work[s.id].changed))work[s.id]=w});
+    dbReady=true;clearTimeout(late);
+    for(const k in work)if(work[k].changed&&saved[k]!=JSON.stringify({map:maps.find(x=>x.slug==k).name,...plain(work[k])}))await send(k);
+    $('state').textContent='Changes are saved as you draw';names();$('note').value=W().note;all()}
+  catch{clearTimeout(late);$('state').textContent='Kept in this browser. Use Copy this map as text'}}
+window.claude?.hot?.snapshot(()=>({map:cur&&cur.slug,team}));
+const boot=async d=>{hot=d;try{maps=await(await fetch('maps.json')).json();begin()}catch{$('state').textContent='The maps did not load. Reload the page.'}};
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
