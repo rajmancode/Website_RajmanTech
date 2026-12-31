@@ -126,3 +126,5 @@ table.data td.empty { text-align: center; color: var(--ink-3); padding: 28px; }
 .kpis { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 .kpi.big { grid-row: auto; }
 @media (max-width: 720px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.bar .bar-nav .nav-sub a { color: var(--ink); }
+.bar .bar-nav .nav-parent { color: var(--ink-2); }

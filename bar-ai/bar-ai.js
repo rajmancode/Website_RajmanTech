@@ -76,12 +76,15 @@
     .then(([gd, vd, cfg]) => start(gd, vd, cfg))
     .catch((e) => { $("kpis").innerHTML = '<p class="load-error">The stats couldn\'t be loaded (' + esc(e.message) + "). Open this page through the web server, not as a file.</p>"; });
 
-  let RATED = false, CURRENT = null;
+  let RATED = false, CURRENT = null, HAS_BONUS = false;
+  const bonusTxt = (b) => (ok(b) ? (b > 0 ? "+" : "") + b + "%" : "–");
 
   function start(gd, vd, cfg) {
     const games = (gd.games || []).slice().sort((a, b) => a.date.localeCompare(b.date));
     const { ai, n } = rate(games);
     RATED = n > 0; CURRENT = ai;
+    HAS_BONUS = games.some((g) => ok(g.aiBonus));
+    $("settings").hidden = !HAS_BONUS;
     const seen = [...new Set((vd.versions || []).map((v) => v.version).concat(games.map((g) => g.aiVersion || "unknown")))];
     const notes = new Map((vd.versions || []).map((v) => [v.version, v]));
     const versions = seen.map((v) => ({
@@ -116,6 +119,7 @@
       renderChart(games, versions, gs);
       renderPlayers(gs, cfg.minGamesForPlayerTable || 1);
       renderMaps(gs);
+      if (HAS_BONUS) renderSettings(gs);
       renderVersions(gs, versions, state);
       renderGames(gs, shown, name);
     }
@@ -333,6 +337,28 @@
     ], rows, "games");
   }
 
+  // ---------- by setting (the bonus Barbariq was set to) ----------
+  function renderSettings(gs) {
+    const by = new Map();
+    for (const g of gs.filter((x) => ok(x.aiBonus))) {
+      const e = by.get(g.aiBonus) || [];
+      e.push(g); by.set(g.aiBonus, e);
+    }
+    const rows = [...by.entries()].map(([b, list]) => {
+      const r = record(list), rd = r.dec.filter((g) => ok(g.pAI));
+      return { bonus: b, games: list.length, wins: r.w, losses: r.l, winp: r.rate,
+        expp: rd.length ? rd.reduce((t, g) => t + g.pAI, 0) / rd.length : null, med: r.medWin };
+    });
+    table($("t-settings"), [
+      { k: "bonus", t: "Set to", f: (r) => `<b>${bonusTxt(r.bonus)}</b>` },
+      { k: "games", t: "Games", num: true },
+      { k: "wins", t: "Won–lost", num: true, f: (r) => `${r.wins}–${r.losses}` },
+      { k: "winp", t: "Win %", num: true, f: (r) => bar(r.winp) },
+      { k: "expp", t: "Expected win %", num: true, f: (r) => pct(r.expp) },
+      { k: "med", t: "Median time to win", num: true, f: (r) => mins(r.med) },
+    ], rows, "bonus", false);
+  }
+
   // ---------- versions ----------
   function renderVersions(gs, versions, state0) {
     const rows = versions.map((v) => {
@@ -366,7 +392,7 @@
   function renderGames(gs, shown, name) {
     const rows = gs.slice().reverse().slice(0, shown).map((g) => ({
       date: g.date, map: g.map, g, pAI: g.pAI, result: g.result, change: ok(g.pAI) && counted(g) ? g.post.mu - g.pre.mu : null,
-      version: g.aiVersion, dur: g.durationSec,
+      version: g.aiVersion, dur: g.durationSec, bonus: g.aiBonus,
     }));
     const sides = (g) => {
       const hs = humans(g.opponents), ais = g.opponents.filter((o) => o.ai);
@@ -379,7 +405,8 @@
       { k: "sides", t: "Sides", f: (r) => sides(r.g) },
       { k: "opp", t: "Opponents", f: (r) => `<span class="opps">${humans(r.g.opponents).map((o) => esc(o.name) + (ok(o.rating) ? ` <span class="muted">${r1(o.rating)}</span>` : "")).join(", ") || '<span class="muted">Barbarian AI test match</span>'}</span>` },
       { k: "result", t: "Result", f: (r) => `<span class="res ${r.result}">${RESULT[r.result] || r.result}</span>` },
-      { k: "pAI", t: "Barbariq chance", num: true, f: (r) => pct(r.pAI) },
+      ...(HAS_BONUS ? [{ k: "bonus", t: "Set to", num: true, f: (r) => bonusTxt(r.bonus), h: "The bonus Barbariq was set to in the lobby" }] : []),
+      { k: "pAI", t: "Predicted chance", num: true, f: (r) => pct(r.pAI), h: "Barbariq's chance to win from the ratings before the game" },
       { k: "change", t: "Rating", num: true, f: (r) => `<span class="${r.change > 0 ? "up" : r.change < 0 ? "down" : ""}">${sign(r.change)}</span>` },
       { k: "version", t: "Version", f: (r) => esc(verName(r.version)) + (r.g.versionSource === "install date" ? ' <span class="few" title="Worked out from what was installed at the time; the replay doesn\'t name the version">≈</span>' : "") },
       { k: "dur", t: "Length", num: true, f: (r) => mins(r.dur) },

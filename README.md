@@ -110,7 +110,7 @@ py tools/bar-ai/import_match_data.py "E:/QarbarianAI/<folder>/matches.json"
 git add bar-ai/data && git commit -m "Barbariq stats" && git push
 ```
 
-A new Barbariq release goes through `python E:/QarbarianAI/tools/release.py 0.13.0 "What changed."`; the next import brings the new version and its note to the page. Versions marked ≈ on the page were worked out from the install date (games in server rooms don't record the AI's version).
+If `matches.json` has a `bonus` per match (the % Barbariq was set to in the lobby), the page shows it for every game and adds a "By setting" table. A new Barbariq release goes through `python E:/QarbarianAI/tools/release.py 0.13.0 "What changed."`; the next import brings the new version and its note to the page. Versions marked ≈ on the page were worked out from the install date (games in server rooms don't record the AI's version).
 
 **From the replays instead (optional).** `tools/bar-ai/update.py` reads the replay files (`.sdfz`) in `%LOCALAPPDATA%/Programs/Beyond-All-Reason/data/demos` and takes the map, every player's rating, Barbariq's version, the winner and the length straight from each replay. A game already imported from `matches.json` is replaced by the fuller one from its replay. It needs only Python 3.
 

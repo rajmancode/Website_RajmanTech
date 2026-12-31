@@ -27,7 +27,13 @@
       </button>
       <nav id="nav" class="nav">
         <a href="index.html#apps">Apps</a>
-        <a href="gaming.html" aria-current="page">Gaming</a>
+        <div class="nav-group">
+          <a href="gaming.html" class="nav-parent" aria-current="page" aria-haspopup="true">Gaming <span class="caret" aria-hidden="true">▾</span></a>
+          <div class="nav-sub" role="group" aria-label="Gaming">
+            <a href="gaming.html#app-logiheim"><img src="assets/img/apps/logiheim.svg" alt="" width="34" height="34"><span><b>Logiheim</b><small>Norse strategy game</small></span></a>
+            <a href="bar-ai/"><img src="assets/img/brand/rajmantech-gaming-mark.svg" alt="" width="34" height="34"><span><b>Barbariq AI</b><small>Beyond All Reason AI · live stats</small></span></a>
+          </div>
+        </div>
         <a href="index.html#services">Services</a>
         <a href="index.html#about">About</a>
         <a href="index.html#contact" class="nav-cta">Contact</a>

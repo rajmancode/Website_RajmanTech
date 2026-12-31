@@ -51,6 +51,7 @@ def convert(m, short_minutes):
         "durationSec": round(minutes * 60),
         "aiVersion": m.get("version") or "unknown",
         "versionSource": m.get("version_source"),
+        "aiBonus": m.get("bonus"),  # the % Barbariq was set to in the lobby, if match_data.py records it
         "gameId": m.get("game_id"),
         "aiSlots": int(m.get("barbariq") or 1),
         "result": result,
