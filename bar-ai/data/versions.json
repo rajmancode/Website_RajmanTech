@@ -59,6 +59,61 @@
    "version": "0.12.0",
    "firstSeen": "2026-12-30T05:58:00Z",
    "notes": "All-in attacks count the defences at the end of the lane and follow the lane. Upgrades are planned per start position with construction turrets nearby, and spare towers fly to the front."
+  },
+  {
+   "version": "0.13.0",
+   "firstSeen": "2026-12-30T11:07:46Z",
+   "notes": "On maps with few extractors Air helps Tech to a faster T2 lab, and Tech upgrades its own extractors first. Gremlins hunt groups of converters inside enemy bases, and unused construction turrets fly to the front."
+  },
+  {
+   "version": "0.14.0",
+   "firstSeen": "2026-12-30T13:53:06Z",
+   "notes": "Commanders fire their D-gun with energy the whole team sends them, and wait for their army before they walk to the middle. A Front that lost everything builds a new lab with whatever constructors it has left, Tech upgrades its first extractors before anything else, and units shoot at walls that are in their way."
+  },
+  {
+   "version": "0.15.0",
+   "firstSeen": "2026-12-30T14:29:45Z",
+   "notes": "Commanders cloak when T2 or T3 units come near, walk up to them and fire the D-gun. Transports no longer drop towers in the eco base, construction turrets only fly to lines that hold, resurrection bots work from home outwards, and Kings Assault has new, evenly spread lanes."
+  },
+  {
+   "version": "0.16.0",
+   "firstSeen": "2026-12-30T16:04:27Z",
+   "notes": "Commanders aim the D-gun at where the enemies will be, along the line with the most enemy metal, and keep moving. Fronts build more resurrection bots, Air leaves the Fronts' metal spots alone, bombers wait for the last one from the plant, and Legion opens with a few small gunships on extractors instead of a bombing run."
+  },
+  {
+   "version": "0.16.1",
+   "firstSeen": "2026-12-30T17:12:55Z",
+   "notes": "Geothermal vents are only planned by our own rules: constructors no longer walk across the map to vents of team mates, or order the same one again and again. Barbariq also loads again on older engine versions."
+  },
+  {
+   "version": "0.17.0",
+   "firstSeen": "2026-12-30T18:21:16Z",
+   "notes": "When a Front is wiped out, the one beside it takes over its lane and Tech builds an army for it until the lane is held. The lane, and T2 constructors, only go back once its owner is strong enough again. Metal spots and vents can be picked per start for each map."
+  },
+  {
+   "version": "0.17.1",
+   "firstSeen": "2026-12-30T19:03:09Z",
+   "notes": "Early raiders skip metal spots they can see are empty, shoot at an extractor in range all together and while moving, stay out of the range of laser towers and out of the explosion, and stay until it is gone. A lane that was taken over goes back at once when its owner is ready."
+  },
+  {
+   "version": "0.18.0",
+   "firstSeen": "2026-12-30T20:08:49Z",
+   "notes": "All That Glitters has lanes, metal spots and vents picked by hand. A Front builds an extractor for the Front beside it when it lies on its way, tells the owner and hands it over."
+  },
+  {
+   "version": "0.18.1",
+   "firstSeen": "2026-12-30T21:35:38Z",
+   "notes": "Commanders who wait for their army build solars, towers and extractors close by instead of standing still. Air upgrades all its extractors before its first advanced converter. Gremlins leave upgraded extractors for last and are no longer drawn on the map."
+  },
+  {
+   "version": "0.18.2",
+   "firstSeen": "2026-12-30T22:08:50Z",
+   "notes": "No more plasma guns, pop-up guns and heavy lasers beside radars and T2 factories in the back, where they reach nobody. The front line still gets its own."
+  },
+  {
+   "version": "0.18.3",
+   "firstSeen": "2026-12-30T23:17:43Z",
+   "notes": "Extra lanes run from a bot's own base to its own opponent. On 17 maps some began or ended at a neighbour's base."
   }
  ]
 }
