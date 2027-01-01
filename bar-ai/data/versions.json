@@ -114,6 +114,51 @@
    "version": "0.18.3",
    "firstSeen": "2026-12-30T23:17:43Z",
    "notes": "Extra lanes run from a bot's own base to its own opponent. On 17 maps some began or ended at a neighbour's base."
+  },
+  {
+   "version": "0.19.0",
+   "firstSeen": "2026-12-31T04:36:23Z",
+   "notes": "Lanes and metal spots drawn by the owner on eight maps. A Front stuns the only anti-nuke in the way with an EMP missile and the nuke of the Eco AI goes through; nukes may fly over anti-nukes. The first factory stands exactly where it is planned, at the closest place its units get out. A construction turret instead of wasted energy at the start. Constructors are asked less often: less computing time."
+  },
+  {
+   "version": "0.19.1",
+   "firstSeen": "2026-12-31T06:09:06Z",
+   "notes": "The Eco AI puts construction turrets on free ground around its T2 factory when their strip has no room. On some maps it had none at all and sat on full storages."
+  },
+  {
+   "version": "0.20.0",
+   "firstSeen": "2026-12-31T07:45:34Z",
+   "notes": "The commander builds without a pause at the start: the next order is always queued, solar and factory go within his reach, and he takes every extractor he reaches from where he stands right after the factory. The first factory stands 2.4 seconds sooner on average, no more rocks to clear away under it."
+  },
+  {
+   "version": "0.21.0",
+   "firstSeen": "2026-12-31T10:31:44Z",
+   "notes": "Better start places: a commander starts where the first minutes give the most metal, counting what the extractors make, what they cost and the time lost walking. He only moves away from the marked place when it pays off. Factories no longer stand with their door right behind a metal spot, where our own extractor shut the constructors in."
+  },
+  {
+   "version": "0.22.0",
+   "firstSeen": "2026-12-31T12:37:52Z",
+   "notes": "Lanes, extra lanes, metal and vents for every start on all 36 maps are drawn by hand now, 28 of them new in this version. Metal at minute 10 is 2.5% higher in tests, most for the Tech and Air bots."
+  },
+  {
+   "version": "0.23.0",
+   "firstSeen": "2026-12-31T23:07:50Z",
+   "notes": "From the matches against people on 31 December. The start places follow the lobby's own boxes (on Glitters, Thermal Shock and Smolders the bots stood anywhere). Who is walled in by our own buildings gets out again. Nukes go through a single anti-nuke with a Paralyzer that keeps a missile for it, or with a spy that sneaks up to it, and leave as soon as they are ready. Artillery stops after one shot at nothing, Starfall waits for its shells, Gremlins shoot what one shot destroys. Wind turbines on windy maps, AIR builds one fusion instead of solars and no more build power than it can use, wrecks are eaten before own towers, T2 constructors walk towards their transport, the T3 factory finds a place. Hotlips start 2 and 10 begin with bots. The extra lanes show dotted for the host. "
+  },
+  {
+   "version": "0.24.0",
+   "firstSeen": "2027-01-01T00:46:05Z",
+   "notes": "From matches against people on Riverrun, Swirly Rock and Carrot Mountains. Units walk to the front along the lane that was drawn for them, and groups of them walk the extra lanes. A Front that takes over the lane of a fallen team mate gathers, clears the corner first and then the lane, and gives it back only when the base is clear; the box under the map shows it. One fusion at a time, also those the core plans. On maps with few extractors two Fronts side by side share a T2 factory from minute 6 until each can pay for its own. Piled up metal becomes energy and build power earlier. The T2 factory of the Tech bot stays close to its first one. Bedbugs run in without a stun, or sneak to the extractors of the enemy's economy. Main lanes are drawn solid with clear arrows for the host. Swirly Rock start 6 and 14 begin with bots."
+  },
+  {
+   "version": "0.24.1",
+   "firstSeen": "2027-01-01T01:04:14Z",
+   "notes": "From the Mescaline match: T2 constructors upgrade the first extractors before all other work, also while energy is low, instead of helping with wind turbines. One that comes from the Tech bot goes straight to an extractor, not to the factory."
+  },
+  {
+   "version": "0.24.2",
+   "firstSeen": "2027-01-01T11:07:24Z",
+   "notes": "The Air bot no longer builds a second T1 aircraft plant. Two Fronts share a T2 factory only on the maps with the least metal (Otago, Mescaline, Nuclear Winter, Stronghold, Hotlips), and only after both have upgraded their extractors with the constructor from the Tech bot. The one that helps pays at most half of the factory."
   }
  ]
 }
