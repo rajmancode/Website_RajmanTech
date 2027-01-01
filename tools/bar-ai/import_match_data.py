@@ -6,7 +6,8 @@ match_data.py (in the QarbarianAI project) writes matches.json: one entry per
 match, with the map, the result, the length, Barbariq's version and the people
 on each side with their rating at the time. This copies those matches into
 bar-ai/data/games.json, and the changelog (versions.json next to it, if there)
-into bar-ai/data/versions.json, so the stats page shows them.
+into bar-ai/data/versions.json, and bonus_ratings.json (what Barbariq is worth at
+each bonus) if it is there, so the stats page shows them.
 
     py tools/bar-ai/import_match_data.py "E:/QarbarianAI/<folder>/matches.json"
 
@@ -90,6 +91,12 @@ def main():
     GAMES.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     people = sum(g["vs"] == "people" for g in data["games"])
     print("%d new match(es), %d refreshed; %d in all, %d against people." % (added, updated, len(data["games"]), people))
+
+    worth = Path(sys.argv[1]).with_name("bonus_ratings.json")
+    if worth.exists():
+        json.loads(worth.read_text(encoding="utf-8"))  # must be valid before it goes on the site
+        (ROOT / "bar-ai" / "data" / "bonus_ratings.json").write_text(worth.read_text(encoding="utf-8"), encoding="utf-8")
+        print("Copied bonus_ratings.json.")
 
     changelog = Path(sys.argv[1]).with_name("versions.json")
     if changelog.exists():

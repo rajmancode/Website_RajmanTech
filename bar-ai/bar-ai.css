@@ -131,3 +131,16 @@ table.data td.empty { text-align: center; color: var(--ink-3); padding: 28px; }
 .lane-link { margin: 0 0 20px; }
 .lane-link img { flex: none; }
 .bar a.bar-link, .bar a.bar-link:hover { color: var(--ink); }
+.worth-pick { display: inline-flex; align-items: center; gap: 8px; color: var(--ink-2); font-size: 14px; }
+.worth-pick select { font: 500 15px/1.2 var(--font-body); color: var(--ink); background: #070a0d; border: 1px solid var(--line-2); border-radius: 8px; padding: 9px 10px; min-height: 40px; max-width: 100%; }
+.worth-pick select:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(232,196,106,.2); }
+.worth-note { color: var(--ink-2); font-size: 15px; margin: 0 0 14px; }
+.worth-table { margin-top: 16px; }
+#worth-chart { width: 100%; display: block; }
+#worth-chart .grid { stroke: rgba(169,184,201,.1); }
+#worth-chart .axis { fill: var(--ink-3); font: 12px var(--font-body); }
+#worth-chart .band { fill: rgba(232,196,106,.13); }
+#worth-chart .line { stroke: var(--gold); stroke-width: 2.5; }
+#worth-chart .line.est { stroke-dasharray: 5 5; opacity: .6; }
+#worth-chart .dot { fill: var(--gold); stroke: #0c1117; stroke-width: 2; }
+#worth-chart .dot.est { fill: #0c1117; stroke: var(--gold); }

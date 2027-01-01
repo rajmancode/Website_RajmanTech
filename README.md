@@ -97,6 +97,7 @@ The page works everything out from three files in `bar-ai/data/`:
 |---|---|
 | `games.json` | Every match, written by the two scripts below |
 | `versions.json` | Barbariq's changelog, copied from QarbarianAI's `versions.json` |
+| `bonus_ratings.json` | What Barbariq is worth at each bonus, in all and per map, from QarbarianAI (shown in "What Barbariq is worth at each bonus") |
 | `config.json` | The AI's names as they appear in games (`aiNames`), the page title, extra replay folders, and the 5-minute rule |
 
 Counted games follow the QarbarianAI rules: a match needs a winner and at least 5 minutes of game time. Matches against the Barbarian AI are shown for comparison but kept out of the ratings and the player table.

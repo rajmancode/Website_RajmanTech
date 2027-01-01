@@ -72,8 +72,8 @@
 
   // ---------- load ----------
   const load = (f) => fetch("data/" + f, { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error(f); return r.json(); });
-  Promise.all([load("games.json"), load("versions.json").catch(() => ({})), load("config.json").catch(() => ({}))])
-    .then(([gd, vd, cfg]) => start(gd, vd, cfg))
+  Promise.all([load("games.json"), load("versions.json").catch(() => ({})), load("config.json").catch(() => ({})), load("bonus_ratings.json").catch(() => null)])
+    .then(([gd, vd, cfg, br]) => { start(gd, vd, cfg); if (br && Array.isArray(br.per_bonus)) worth(br); })
     .catch((e) => { $("kpis").innerHTML = '<p class="load-error">The stats couldn\'t be loaded (' + esc(e.message) + "). Open this page through the web server, not as a file.</p>"; });
 
   let RATED = false, CURRENT = null, HAS_BONUS = false;
@@ -416,5 +416,65 @@
       { k: "dur", t: "Length", num: true, f: (r) => mins(r.dur) },
     ], rows, "date");
     $("more-games").hidden = gs.length <= shown;
+  }
+
+  // ---------- what Barbariq is worth at each bonus (bonus_ratings.json from QarbarianAI) ----------
+  function worth(br) {
+    const sec = $("worth");
+    sec.hidden = false;
+    const maps = Object.entries(br.per_map || {}).sort((a, b) => b[1].matches - a[1].matches || a[0].localeCompare(b[0]));
+    const sel = $("worth-map");
+    sel.innerHTML = `<option value="">All maps (${br.matches} matches)</option>` +
+      maps.map(([m, v]) => `<option value="${esc(m)}">${esc(m)} (${v.matches})</option>`).join("");
+    const show = () => {
+      const m = sel.value, d = m ? br.per_map[m] : br;
+      const rows = (d.per_bonus || []).slice().sort((a, b) => a.bonus - b.bonus);
+      const note = $("worth-note");
+      if (m) {
+        const sh = d.shift, few = d.matches < 4 || Math.abs(sh) < 1;
+        note.textContent = `${d.matches} match${d.matches === 1 ? "" : "es"} on this map, ${d.won} won, average opponent ${r1(d.average_opponent)}. ` +
+          `Barbariq is worth ${Math.abs(sh).toFixed(1)} ${sh >= 0 ? "more" : "less"} here than on an average map` +
+          (few ? ", which means little yet with so few matches." : ".");
+      } else {
+        note.textContent = `Worked out from ${br.matches} matches against people, all versions of Barbariq together.`;
+      }
+      worthChart(rows);
+      table($("t-worth"), [
+        { k: "bonus", t: "Bonus", f: (r) => `<b>${r.bonus > 0 ? "+" : ""}${r.bonus}%</b>` },
+        { k: "expected", t: "Rating for an even match", num: true, f: (r) => `<b>${r1(r.expected)}</b>` + (r.played ? "" : ' <span class="muted" title="Not played at this bonus yet: continues the line of the others">estimate</span>') },
+        { k: "low", t: "Likely range", num: true, f: (r) => `${r1(r.low)} – ${r1(r.high)}` },
+        { k: "matches", t: "Matches", num: true, f: (r) => (r.matches ? String(r.matches) : "–") },
+        ...(m ? [] : [
+          { k: "won", t: "Won", num: true, f: (r) => (r.matches ? `${r.won} of ${r.matches}` : "–") },
+          { k: "average_opponent", t: "Average opponent", num: true, f: (r) => r1(r.average_opponent) },
+        ]),
+      ], rows.map((r) => ({ ...r, games: r.matches })), "bonus", false);
+    };
+    sel.addEventListener("change", show);
+    let rz; window.addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(show, 150); });
+    show();
+  }
+  function worthChart(rows) {
+    const svg = $("worth-chart");
+    const W = svg.clientWidth || 800, H = Math.max(220, Math.min(340, W * 0.38));
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`); svg.style.height = H + "px";
+    if (!rows.length) { svg.innerHTML = ""; return; }
+    const pad = { l: 44, r: 16, t: 16, b: 34 };
+    const lo = Math.floor(Math.min(...rows.map((r) => r.low)) / 5) * 5, hi = Math.ceil(Math.max(...rows.map((r) => r.high)) / 5) * 5;
+    const b0 = rows[0].bonus, b1 = rows[rows.length - 1].bonus;
+    const x = (b) => pad.l + ((b - b0) / (b1 - b0 || 1)) * (W - pad.l - pad.r);
+    const y = (v) => pad.t + (1 - (v - lo) / (hi - lo || 1)) * (H - pad.t - pad.b);
+    let out = "";
+    for (let v = lo; v <= hi; v += 5) out += `<line class="grid" x1="${pad.l}" x2="${W - pad.r}" y1="${y(v)}" y2="${y(v)}"/><text class="axis" x="${pad.l - 8}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
+    rows.forEach((r) => { out += `<text class="axis" x="${x(r.bonus)}" y="${H - 12}" text-anchor="middle">${r.bonus > 0 ? "+" : ""}${r.bonus}%</text>`; });
+    out += `<polygon class="band" points="${rows.map((r) => `${x(r.bonus)},${y(r.high)}`).join(" ")} ${rows.slice().reverse().map((r) => `${x(r.bonus)},${y(r.low)}`).join(" ")}"/>`;
+    for (let i = 1; i < rows.length; i++) {
+      const a = rows[i - 1], b = rows[i];
+      out += `<line class="${a.played && b.played ? "line" : "line est"}" x1="${x(a.bonus)}" y1="${y(a.expected)}" x2="${x(b.bonus)}" y2="${y(b.expected)}"/>`;
+    }
+    rows.forEach((r) => {
+      out += `<circle class="${r.played ? "dot" : "dot est"}" cx="${x(r.bonus)}" cy="${y(r.expected)}" r="${r.played ? 5 : 4}"><title>${r.bonus > 0 ? "+" : ""}${r.bonus}%: ${r1(r.expected)} (${r1(r.low)}–${r1(r.high)})${r.played ? `, ${r.matches} matches` : ", not played yet"}</title></circle>`;
+    });
+    svg.innerHTML = out;
   }
 }
